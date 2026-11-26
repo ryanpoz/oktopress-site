@@ -28,11 +28,11 @@ const feats = [
 <Base title="Features: art checks, leads, quotes, approvals and deposits" description="OKtoPress features for small print shops: art checker, lead generation, quote generation, signed approvals and Stripe deposits (coming soon).">
 <header class="phero w"><p class="k">Features</p><h1>Everything before the job starts.</h1>
   <p class="lede">OKtoPress owns the pre-job step for small screen print, embroidery, DTF and sign shops: art upload, quote, signed proof and deposit. It sits alongside your existing shop software.</p>
-  <div class="ctas"><a class="btn lg" href={SITE.signup}>Start free</a><a class="btn ghost lg" href="/dpi-checker" data-pass-src>Try the art checker →</a></div></header>
+  <div class="ctas"><a class="btn lg" href={SITE.signup}>Start free</a><a class="btn ghost lg" href="/dpi-checker" data-pass-src>Try the quote machine →</a></div></header>
 <section class="sec tight w">
   {feats.map((c, i) => (
     <article class="feat" id={c.id}><div class="ft"><p class="k">{c.k}</p><h3>{c.title}</h3><p>{c.copy}</p><ul>{c.bullets.map((b) => <li>{b}</li>)}</ul>
-      {c.link && <p style="margin-top:14px"><a href="/dpi-checker" data-pass-src>Try the art checker →</a></p>}
+      {c.link && <p style="margin-top:14px"><a href="/dpi-checker" data-pass-src>Try the quote machine →</a></p>}
       {c.id === 'embed' && <p style="margin-top:14px"><a href="/for-shops">Install guide →</a></p>}</div>
       <figure class="frame"><img src={c.src} width="1200" height="900" alt={c.alt} loading={i ? 'lazy' : 'eager'}></figure></article>
   ))}
