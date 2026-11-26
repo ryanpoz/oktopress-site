@@ -7,10 +7,10 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
 const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'OKtoPress', url: SITE.url };
 const f = (n: string) => `/images/features/${n}.webp`;
 const feats = [
-  { k: '01 / Art checker', t: 'Art checker', p: 'DPI at print size, ink colour count and low-res warnings, with a report your customer can read.', src: f('art-checker-report'), alt: 'Art check report showing a low-resolution warning and a 2-colour ink estimate' },
-  { k: '02 / Lead generation', t: 'Lead generation', p: 'Customers leave their details to see an instant price range. You get an alert, a Leads list and CSV export.', src: f('lead-gen-price-range'), alt: 'Customer sees a rough price range of $615 to $755 for 48 tees. Example data for illustration' },
-  { k: '03 / Quote generation', t: 'Quote generation', p: 'Your questions and your price rules. Turn a lead into a quote in one click and email the customer a link.', src: f('quote-editor'), alt: 'Quote editor with line items, setup fees, tax and turnaround date. Example data for illustration' },
-  { k: '04 / Approvals', t: 'Approvals', p: 'Customers approve by typed name. You keep a timestamped, tamper-evident record for proof disputes.', src: f('approvals-typed-name-record'), alt: 'Customer approves by typing their name, above the shop’s timestamped approval record. Example data for illustration' },
+  { k: '01 / Art checker', t: 'Art checker', p: 'DPI at print size, ink colour count and low-res warnings, with a report your customer can read.', src: f('art-checker-report'), alt: 'Art check report for shirt-design.jpg showing a 33.3 DPI low-resolution warning at 12 inches and a 2-colour ink estimate. Example data for illustration' },
+  { k: '02 / Lead generation', t: 'Lead generation', p: 'Customers leave their details to see an instant price range. You get an alert, a Leads list and CSV export.', src: f('lead-gen-price-range'), alt: 'Customer sees a rough price range of $660 to $815 CAD for 48 tees for Example Print Co. Example data for illustration' },
+  { k: '03 / Quote generation', t: 'Quote generation', p: 'Your questions and your price rules. Turn a lead into a quote in one click and email the customer a link.', src: f('quote-editor'), alt: 'Quote editor for Example Print Co. with line items, setup fees, tax and turnaround date. Example data for illustration' },
+  { k: '04 / Approvals', t: 'Approvals', p: 'Customers approve by typed name. You keep a timestamped, tamper-evident record for proof disputes.', src: f('approvals-typed-name-record'), alt: 'Customer approves by typing their name, beside the shop’s timestamped approval record. Example data for illustration' },
 ];
 ---
 <Base home title="OKtoPress: Turn your website into a quote machine" jsonld={[org, web]}>
@@ -20,7 +20,7 @@ const feats = [
   <div class="ctas"><a class="btn lg" href={SITE.signup}>Start free</a><a class="btn ghost lg" href="/dpi-checker" data-pass-src>Try the quote machine →</a></div>
   <div class="specrow"><div><span>01</span>Art check</div><div><span>02</span>Lead</div><div><span>03</span>Quote</div><div><span>04</span>Signed approval</div></div>
   <div class="stage v3"><svg class="swipe" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="ink" x1="0" x2="1"><stop offset="0" stop-color="#C2412D" stop-opacity="0"/><stop offset=".15" stop-color="#C2412D"/><stop offset=".85" stop-color="#E0583F"/><stop offset="1" stop-color="#E0583F" stop-opacity="0"/></linearGradient></defs><path class="sw" d="M20 150 C 220 70, 420 190, 620 120 S 1000 60, 1180 110 L1180 170 C 980 140, 820 210, 620 180 S 220 200, 20 200 Z" fill="url(#ink)"/></svg>
-  <figure class="frame main"><img src="/images/ui/ui-leads.webp" width="2000" height="1046" alt="Leads list in OKtoPress for Example Print Co. Example data for illustration"></figure><figure class="frame float"><img src="/images/ui/ui-checker.webp" width="2000" height="1008" alt="Customer art check report"></figure></div>
+  <figure class="frame main"><img src="/images/ui/ui-leads.webp" width="2000" height="1046" alt="Leads list in OKtoPress for Example Print Co. Example data for illustration"></figure><figure class="frame float"><img src="/images/ui/ui-checker.webp" width="2000" height="1008" alt="Customer art check report for Example Print Co., showing a low-resolution warning. Example data for illustration"></figure></div>
   <p class="fine">Works alongside your existing shop software. Built in Nelson, BC.</p>
 </header>
 <section class="sec w"><p class="k">The journey</p><h2>From uploaded art to signed approval.</h2><Journey /></section>
