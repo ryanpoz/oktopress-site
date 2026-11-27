@@ -8,6 +8,7 @@
     { "source": "/blog/:path+", "destination": "/guides", "statusCode": 308 },
     { "source": "/blog/:path+/", "destination": "/guides", "statusCode": 308 },
     { "source": "/blog/", "destination": "/guides", "statusCode": 308 },
-    { "source": "/blog", "destination": "/guides", "statusCode": 308 }
+    { "source": "/blog", "destination": "/guides", "statusCode": 308 },
+    { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "statusCode": 308 }
   ]
 }
