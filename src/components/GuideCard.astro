@@ -1,0 +1,14 @@
+---
+import { fmt, readingTime, tagName, type Guide } from '../site';
+interface Props { g: Guide; cta?: boolean; level?: 2 | 3 }
+const { g, cta = false, level = 3 } = Astro.props;
+const d = g.data; const updated = d.updatedDate && d.updatedDate > d.pubDate;
+const H = level === 2 ? 'h2' : 'h3';
+---
+<article class={`gcard${d.type === 'article' ? ' quiet' : ''}`}>
+  <p class="gtag"><a href={`/guides/${d.tag}`}>{tagName(d.tag)}</a>{d.type === 'article' && <span> · Article</span>}{d.draft && <span> · DRAFT</span>}</p>
+  <H class="gtitle"><a href={`/guides/${g.id}`}>{d.title}</a></H>
+  <p class="gsum">{d.summary}</p>
+  <p class="post-meta">{updated ? 'Updated' : 'Published'} <time datetime={(updated ? d.updatedDate! : d.pubDate).toISOString().slice(0, 10)}>{fmt(updated ? d.updatedDate! : d.pubDate)}</time> · {readingTime(g.body)} min read</p>
+  {cta && <p class="gcta"><a href={`/guides/${g.id}`}>Read the guide →</a></p>}
+</article>

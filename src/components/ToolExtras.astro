@@ -1,0 +1,10 @@
+---
+// Related guides (published guides whose relatedTools include this tool) and the numbered Sources list for a tool page.
+import { getGuides, guidesForTool } from '../site';
+import type { ToolSlug } from '../taxonomy';
+interface Props { tool: ToolSlug; sources: { text: string; url?: string }[] }
+const { tool, sources } = Astro.props;
+const related = guidesForTool(tool, await getGuides());
+---
+{related.length > 0 && <section class="related-guides"><h2>Related guides</h2><ul>{related.map((g) => <li><a href={`/guides/${g.id}?src=${tool}`}>{g.data.title}</a><br><span class="muted small">{g.data.summary}</span></li>)}</ul><p><a href={`/guides?src=${tool}`}>All guides →</a></p></section>}
+{sources.length > 0 && <section class="sources" id="sources"><h2>Sources</h2><ol>{sources.map((s, i) => <li id={`source-${i + 1}`}>{s.text}{s.url && <> <a href={s.url} rel="noopener">{new URL(s.url).hostname.replace(/^www\./, '')}</a></>}</li>)}</ol></section>}

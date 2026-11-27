@@ -3,11 +3,12 @@ import '../styles/fonts.css';
 import '../styles/global.css';
 import { SITE } from '../site';
 import Nav from '../components/Nav.astro';
-interface Props { home?: boolean; title: string; description?: string; type?: string; jsonld?: object[]; noindex?: boolean }
-const { home = false, title, description = SITE.description, type = 'website', jsonld = [], noindex = false } = Astro.props;
+interface Props { home?: boolean; title: string; description?: string; type?: string; jsonld?: object[]; noindex?: boolean; robots?: string; suffix?: boolean }
+const { home = false, title, description = SITE.description, type = 'website', jsonld = [], noindex = false, robots, suffix = true } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/', SITE.url).href;
 const image = new URL('/og.png', SITE.url).href;
-const fullTitle = title.includes('OKtoPress') ? title : `${title} | OKtoPress`;
+const fullTitle = title.includes('OKtoPress') || !suffix ? title : `${title} | OKtoPress`;
+const robotsContent = robots ?? (noindex ? 'noindex' : undefined);
 const path = Astro.url.pathname;
 const cur = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : undefined;
 ---
@@ -18,13 +19,13 @@ const cur = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : u
 <title>{fullTitle}</title>
 <meta name="description" content={description}>
 <link rel="canonical" href={canonical}>
-{noindex && <meta name="robots" content="noindex">}
+{robotsContent && <meta name="robots" content={robotsContent}>}
 <meta property="og:type" content={type}><meta property="og:site_name" content="OKtoPress">
 <meta property="og:title" content={fullTitle}><meta property="og:description" content={description}>
 <meta property="og:url" content={canonical}><meta property="og:image" content={image}>
 <meta name="twitter:card" content="summary_large_image"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="OKtoPress: Is your art OK to press?"><meta name="twitter:title" content={fullTitle}><meta name="twitter:description" content={description}><meta name="twitter:image" content={image}>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="icon" href="/favicon-16.png" sizes="16x16" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0F0F10">
-<link rel="alternate" type="application/rss+xml" title="OKtoPress blog" href="/rss.xml">
+<link rel="alternate" type="application/rss+xml" title="OKtoPress guides" href="/rss.xml">
 <link rel="preload" href="/fonts/InterTight-600.woff2" as="font" type="font/woff2" crossorigin>
 {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 </head>
@@ -36,7 +37,7 @@ const cur = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : u
 </div>) : <Nav />}
 <main><slot /></main>
 <footer class="foot w"><div class="fl"><a class="logo" href="/"><img src="/brand/okp-icon-mono.svg" alt="" width="24" height="24">OKtoPress</a><p>Software for small print shops. Built in Nelson, BC.</p></div>
-  <nav class="flinks" aria-label="Footer"><a href="/features">Features</a><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/dpi-checker">Art checker</a><a href="/for-shops">Install</a><a href="/blog">Blog</a><a href={SITE.login}>Log in</a><a href="/rss.xml">RSS</a><a href="/privacy">Privacy</a></nav>
+  <nav class="flinks" aria-label="Footer"><a href="/features">Features</a><a href="/how-it-works">How it works</a><a href="/pricing">Pricing</a><a href="/dpi-checker">Art checker</a><a href="/for-shops">Install</a><a href="/guides">Guides</a><a href={SITE.login}>Log in</a><a href="/rss.xml">RSS</a><a href="/privacy">Privacy</a></nav>
 </footer>
 <script is:inline>
 /* Pass ?src= through to iframes and internal links that opt in */

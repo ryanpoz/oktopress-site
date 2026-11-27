@@ -1,0 +1,58 @@
+{
+  "title": "Free DPI Checker: See Your Real DPI at Print Size",
+  "description": "Upload your art and see its real DPI at the width you'll print, the biggest size it can go at 300 DPI, and how many ink colors it uses. Free.",
+  "h1": "Free DPI and ink color checker",
+  "directAnswer": "<strong>Your art needs about 300 DPI at the size it will actually print.</strong> To check, divide the image's width in pixels by the print width in inches. A 3,600 px file at 12 inches is 300 DPI. A 1,200 px file is only 100 DPI and will look blurry. Upload yours below, free, with no sign-up.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>",
+  "faqs": [
+    {
+      "q": "What DPI do I need for screen printing or DTF?",
+      "a": "Aim for 300 DPI at the size you will print. The checker shows green at 300 DPI or more, amber from 150 to 299, and red under 150."
+    },
+    {
+      "q": "Why does my image say 72 DPI?",
+      "a": "The DPI number saved in a file is only a label. What matters is how many pixels you have across the print width. The checker works out the effective DPI from your pixel width and the print width you type."
+    },
+    {
+      "q": "How does the checker count ink colours?",
+      "a": "For SVG and PDF vector files it reads the fill colors exactly. For PNG and JPG it removes the background and estimates the main colors, then groups edge blends and near shades into likely inks. It's an estimate, and your shop confirms the color count on the proof."
+    },
+    {
+      "q": "What files can I check?",
+      "a": "PNG, JPG, SVG and PDF. The fewer-inks preview works for PNG, JPG and SVG."
+    },
+    {
+      "q": "What happens to my upload?",
+      "a": "Uploads are deleted after 24 hours. See the privacy page for details."
+    },
+    {
+      "q": "Is it free?",
+      "a": "Yes. The art checker is free to use, with no sign-up."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia, \"Pixel density\" (pixels = inches × PPI; 300 ppi print example). Read 2026-11-27.",
+      "url": "https://en.wikipedia.org/wiki/Pixels_per_inch"
+    },
+    {
+      "text": "OKtoPress, \"Free DPI and ink color checker\" (live page: thresholds, file types, 24-hour deletion, free with no sign-up). Read 2026-11-27.",
+      "url": "https://www.oktopress.com/dpi-checker"
+    },
+    {
+      "text": "Wikipedia, \"Image scaling\" (vector graphics scale with no loss of quality). Read 2026-11-27.",
+      "url": "https://en.wikipedia.org/wiki/Image_scaling"
+    },
+    {
+      "text": "W3C, \"PNG Specification (Third Edition)\", pHYs chunk (optional physical pixel size). Read 2026-11-27.",
+      "url": "https://www.w3.org/TR/png-3/"
+    },
+    {
+      "text": "Wikipedia, \"Dots per inch\" (Mac 72 PPI and Windows 96 PPI defaults). Read 2026-11-27.",
+      "url": "https://en.wikipedia.org/wiki/Dots_per_inch"
+    },
+    {
+      "text": "OKtoPress live checker app (print types, 300 DPI largest size, DTF/print checks, report PDF, stitch range for Embroidery; one live test 2026-11-27). Read 2026-11-27.",
+      "url": "https://app.oktopress.com/?embed=1"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 import rss from '@astrojs/rss';
-import { getPosts, SITE } from '../site';
+import { getGuides, tagName, SITE } from '../site';
 export async function GET(context) {
-  const posts = await getPosts();
-  return rss({ title: 'OKtoPress blog', description: SITE.description, site: context.site,
-    items: posts.map((p) => ({ title: p.data.title, description: p.data.description, pubDate: p.data.pubDate, link: `/blog/${p.id}`, categories: p.data.tags })) });
+  const guides = await getGuides();
+  return rss({ title: 'OKtoPress guides', description: SITE.description, site: context.site,
+    items: guides.map((g) => ({ title: g.data.title, description: g.data.summary, pubDate: g.data.updatedDate ?? g.data.pubDate, link: `/guides/${g.id}`, categories: [tagName(g.data.tag)] })) });
 }

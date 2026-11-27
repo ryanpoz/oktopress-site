@@ -2,14 +2,16 @@
 
 Astro static site for www.oktopress.com. Vercel runs `npm run build` on every push to `main`; no local Node needed.
 
-## How to add a blog post
-1. Copy `src/content/blog/example-post.md` to `src/content/blog/your-post-slug.md` (the file name becomes `/blog/your-post-slug`).
-2. Edit the frontmatter: `title`, `description`, `pubDate` (YYYY-MM-DD), `tags`, optional `faqs`.
-3. Set `draft: false` (drafts are hidden on the live site).
-4. Write the post in Markdown below the `---` line; put images in `public/images/`.
-5. `git add . && git commit -m "New post" && git push`: Vercel builds and publishes it in about a minute.
+## How to add a guide
+1. Copy `src/content/guides/_example-guide.md` to `src/content/guides/your-slug.md` (the file name becomes `/guides/your-slug`; it can't be a tag name like `art-and-dpi`).
+2. Fill in the front matter: `type`, `tag`, `title`, `summary`, `pubDate`, `directAnswer`, `relatedTools`, optional `faqs` and `sources`.
+3. Set `draft: false` (drafts are hidden on the live site). Tag pages at `/guides/{tag}` become indexable once they have a published guide.
+4. Put graphics in `public/images/guides/`.
+5. Run `npm run build` and `npm test`, then commit. Vercel publishes on push to `main`.
+
+`/blog`, `/blog/*` and `/blog/tag/*` redirect permanently (308) to `/guides` in `vercel.json`.
 
 ## Notes
 - Brand colours and fonts live in CSS variables at the top of `src/styles/global.css`.
-- Spelling: "color" in titles/URLs, "colour" in body text.
+- Spelling: "color" in titles, headings, URLs and body text; "colour" only as an FAQ question variant.
 - Waitlist form posts to `https://app.oktopress.com/api/waitlist` (needs CORS on the checker for www.oktopress.com and oktopress.com).

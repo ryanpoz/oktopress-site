@@ -1,0 +1,54 @@
+{
+  "title": "Pixels to Inches Calculator for Print (300 DPI)",
+  "description": "Convert pixels to inches at 300 or 150 DPI and see how big your image can print. A 3,000 px image prints 10 inches wide at 300 DPI. Free.",
+  "h1": "Pixels to inches calculator",
+  "directAnswer": "<strong>To turn pixels into inches, divide the pixels by the pixels per inch (PPI) you'll print at.</strong> For print, use 300. A 3,000 px wide image prints 10 inches wide at 300 PPI, or 20 inches at 150 PPI with softer detail.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a></sup>",
+  "faqs": [
+    {
+      "q": "How many pixels do I need for a 12-inch print?",
+      "a": "3,600 pixels across for a sharp print (12 × 300). At the 150 PPI minimum it's 1,800 pixels, and it will look softer up close."
+    },
+    {
+      "q": "How big can I print my image at 300 DPI?",
+      "a": "Divide the pixel width by 300. A 1,500 px image prints sharp up to 5 inches wide, and a 3,000 px image up to 10 inches."
+    },
+    {
+      "q": "Is 72 DPI the same as 72 pixels per inch on a shirt?",
+      "a": "No. 72 is an old screen setting, not a print size. On a shirt, what matters is how many pixels you have across the print width. A 72 DPI file with 3,600 px across still prints sharp at 12 inches."
+    },
+    {
+      "q": "How many inches is 1,000 pixels?",
+      "a": "At 300 PPI, 1,000 pixels is about 3.33 inches. At 150 PPI it's about 6.67 inches. At a 96 PPI screen setting it's about 10.4 inches, but that's for screens, not print."
+    },
+    {
+      "q": "Why does my image look fine on screen but print blurry?",
+      "a": "Screens show far fewer pixels per inch than a sharp print needs. An image that fills your screen may only have enough pixels for a small print. Check its size at your print width before you order."
+    },
+    {
+      "q": "Does the calculator check colour too?",
+      "a": "No, it only converts sizes. For ink color count and DPI at your real print width, upload your file to the free DPI checker."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Wikipedia, \"Pixel density\" (pixels = inches × PPI; lower PPI for prints viewed from far away). Read 2026-11-27.",
+      "url": "https://en.wikipedia.org/wiki/Pixels_per_inch"
+    },
+    {
+      "text": "OKtoPress, \"Free DPI and ink color checker\" (green 300+, amber 150–299, red under 150; file types). Read 2026-11-27.",
+      "url": "https://www.oktopress.com/dpi-checker"
+    },
+    {
+      "text": "Wikipedia, \"Dots per inch\" (Mac 72 PPI and Windows 96 PPI defaults). Read 2026-11-27.",
+      "url": "https://en.wikipedia.org/wiki/Dots_per_inch"
+    },
+    {
+      "text": "W3C, \"CSS Values and Units Module Level 4\", absolute lengths (1in = 96px). Read 2026-11-27.",
+      "url": "https://www.w3.org/TR/css-values-4/#absolute-lengths"
+    },
+    {
+      "text": "Wikipedia, \"Image scaling\" (vector graphics scale with no loss of quality). Read 2026-11-27.",
+      "url": "https://en.wikipedia.org/wiki/Image_scaling"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+---
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import { render } from 'astro:content';
+import { getGuides, startHere, isTagIndexable, tagName, toolHref, fmt, readingTime, lastDate, TAGS, TAG_SLUGS, TOOLS, SITE, type Guide } from '../../site';
+import type { TagSlug } from '../../taxonomy';
+import { collectionLd, crumbsLd, faqLd } from '../../lib/schema';
+
+export async function getStaticPaths() {
+  const guides = await getGuides();
+  return [
+    ...TAG_SLUGS.map((tag) => ({ params: { slug: tag }, props: { kind: 'tag' as const, tag, guides } })),
+    ...guides.map((g) => ({ params: { slug: g.id }, props: { kind: 'guide' as const, guide: g, guides } })),
+  ];
+}
+type Props = { kind: 'tag'; tag: TagSlug; guides: Guide[] } | { kind: 'guide'; guide: Guide; guides: Guide[] };
+const props = Astro.props as Props;
+const all = props.guides;
+let tagView: any = null, guideView: any = null;
+if (props.kind === 'tag') {
+  const tag = props.tag; const inTag = all.filter((g) => g.data.tag === tag);
+  const pillars = startHere(inTag); const rest = inTag.filter((g) => !pillars.includes(g));
+  const crumbs = [{ name: 'Home', href: '/' }, { name: 'Guides', href: '/guides' }, { name: tagName(tag), href: `/guides/${tag}` }];
+  const ld = [collectionLd(tagName(tag), `${SITE.url}/guides/${tag}`, TAGS[tag].intro, [...pillars, ...rest].map((g) => ({ name: g.data.title, url: `/guides/${g.id}` }))), crumbsLd(crumbs)];
+  tagView = { tag, pillars, rest, crumbs, ld, indexable: isTagIndexable(tag, all) };
+} else {
+  const g = props.guide; const d = g.data; const { Content } = await render(g);
+  const url = `${SITE.url}/guides/${g.id}`;
+  const crumbs = [{ name: 'Home', href: '/' }, { name: 'Guides', href: '/guides' }, { name: tagName(d.tag), href: `/guides/${d.tag}` }, { name: d.title, href: `/guides/${g.id}` }];
+  const ld: object[] = [{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary,
+    datePublished: d.pubDate.toISOString(), dateModified: lastDate(g).toISOString(),
+    author: { '@type': 'Person', name: d.author }, publisher: { '@type': 'Organization', name: 'OKtoPress', logo: { '@type': 'ImageObject', url: SITE.url + '/brand/app-icon-512.png' } },
+    mainEntityOfPage: url, image: SITE.url + '/brand/app-icon-512.png', keywords: tagName(d.tag) }];
+  if (d.howTo?.length) ld.push({ '@context': 'https://schema.org', '@type': 'HowTo', name: d.title, step: d.howTo.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text })) });
+  if (d.faqs?.length) ld.push(faqLd(d.faqs));
+  ld.push(crumbsLd(crumbs));
+  const cta = d.cta ?? (d.tag === 'quoting-and-running-a-shop' || g.id === 'how-to-price-embroidery' ? 'shop' : 'customer');
+  const related = all.filter((o) => o.id !== g.id).sort((a, b) => Number(b.data.tag === d.tag) - Number(a.data.tag === d.tag) || Number(b.data.pillar) - Number(a.data.pillar) || lastDate(b).valueOf() - lastDate(a).valueOf()).slice(0, 3);
+  const tools = (d.relatedTools.length ? d.relatedTools : ['dpi-checker' as const]).map((t) => ({ slug: t, ...TOOLS[t], href: toolHref(t, g.id) }));
+  const updated = d.updatedDate && d.updatedDate > d.pubDate;
+  guideView = { g, d, Content, crumbs, ld, cta, related, tools, updated, suffix: d.title.length + 12 <= 60 };
+}
+---
+{tagView && (
+<Base title={tagName(tagView.tag)} description={TAGS[tagView.tag as TagSlug].description} jsonld={tagView.ld} robots={tagView.indexable ? undefined : 'noindex, follow'}>
+<div class="wrap guides">
+  <Crumbs items={tagView.crumbs} />
+  <p class="k">Topic</p>
+  <h1>{tagName(tagView.tag)}</h1>
+  <p class="lede gintro">{TAGS[tagView.tag as TagSlug].intro}</p>
+  {tagView.pillars.length > 0 && <section class="gsec"><h2 class="gh">Start here</h2><div class="ggrid">{tagView.pillars.map((g: Guide) => <GuideCard g={g} cta />)}</div></section>}
+  {tagView.rest.length > 0 && <section class="gsec"><h2 class="gh">More in {tagName(tagView.tag)}</h2><div class="glist">{tagView.rest.map((g: Guide) => <GuideCard g={g} />)}</div></section>}
+  {tagView.pillars.length + tagView.rest.length === 0 && <p class="muted">Guides on this topic are on the way. Meanwhile, see <a href="/guides">all guides</a> or try the <a href="/dpi-checker?src=guides">free art checker</a>.</p>}
+</div>
+</Base>)}
+{guideView && (
+<Base title={guideView.d.title} suffix={guideView.suffix} description={guideView.d.summary} type="article" jsonld={guideView.ld} noindex={guideView.d.draft}>
+<article class="wrap guide">
+  <Crumbs items={guideView.crumbs} />
+  <p class="post-meta gmeta"><a href={`/guides/${guideView.d.tag}`}>{tagName(guideView.d.tag)}</a> · Published <time datetime={guideView.d.pubDate.toISOString().slice(0, 10)}>{fmt(guideView.d.pubDate)}</time>{guideView.updated && <> · Updated <time datetime={guideView.d.updatedDate.toISOString().slice(0, 10)}>{fmt(guideView.d.updatedDate)}</time></>} · {readingTime(guideView.g.body)} min read{guideView.d.draft && ' · DRAFT'}</p>
+  <h1>{guideView.d.title}</h1>
+  <p class="byline">By {guideView.d.author}</p>
+  {guideView.d.directAnswer && <p class="answer" set:html={guideView.d.directAnswer} />}
+  <div class="prose gbody"><guideView.Content /></div>
+  {guideView.d.faqs?.length > 0 && <div class="narrow"><Faq faqs={guideView.d.faqs} /></div>}
+  <section class="ctabox">
+    {guideView.cta === 'shop' ? (<>
+      <h2 class="gh">Put a quote form on your own website</h2>
+      <p>OKtoPress checks the art, shows a price range or takes the request, and sends you the lead.</p>
+      <p class="ctas"><a class="btn" data-pass-src href={`/for-shops?src=${guideView.g.id}`}>Put a quote form on my site</a><a class="btn alt" data-pass-src href={`/features?src=${guideView.g.id}#quotes`}>See how quotes work</a></p>
+      <p class="small muted">Want to see what customers check first? <a data-pass-src href={`/dpi-checker?src=${guideView.g.id}`}>Try the free art checker</a>.</p>
+    </>) : (<>
+      <h2 class="gh">Is your art OK to press?</h2>
+      <p>Check DPI at your print size and count ink colors, free, with no sign-up. Your shop confirms the final details on your proof.</p>
+      <p class="ctas"><a class="btn" data-pass-src href={guideView.tools[0].href}>Check your art</a></p>
+      <p class="small muted">Run a print shop? <a data-pass-src href={`/for-shops?src=${guideView.g.id}`}>Put this on your site</a>.</p>
+    </>)}
+  </section>
+  <section class="related-tools"><h2 class="gh">Related tools</h2><ul>
+    {guideView.tools.map((t: any) => <li>{t.live ? <a href={t.href}>{t.name}</a> : <span>{t.name} <span class="badge">Coming</span> · for now, try the <a href={t.href}>free art checker</a></span>}<br><span class="muted small">{t.blurb}</span></li>)}
+  </ul></section>
+  {guideView.related.length > 0 && <section class="gsec"><h2 class="gh">Related guides</h2><div class="glist">{guideView.related.map((o: Guide) => <GuideCard g={o} />)}</div></section>}
+  {guideView.d.sources.length > 0 && <section class="sources" id="sources"><h2 class="gh">Sources</h2><ol>{guideView.d.sources.map((s: any, i: number) => <li id={`source-${i + 1}`}>{s.text}{s.url && <> <a href={s.url} rel="noopener">{new URL(s.url).hostname.replace(/^www\./, '')}</a></>}</li>)}</ol></section>}
+</article>
+</Base>)}

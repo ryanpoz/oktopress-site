@@ -1,1 +1,13 @@
-{ "framework": "astro", "cleanUrls": true, "trailingSlash": false }
+{
+  "framework": "astro",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/blog/tag/:path*", "destination": "/guides", "statusCode": 308 },
+    { "source": "/blog/tag/:path*/", "destination": "/guides", "statusCode": 308 },
+    { "source": "/blog/:path+", "destination": "/guides", "statusCode": 308 },
+    { "source": "/blog/:path+/", "destination": "/guides", "statusCode": 308 },
+    { "source": "/blog/", "destination": "/guides", "statusCode": 308 },
+    { "source": "/blog", "destination": "/guides", "statusCode": 308 }
+  ]
+}

@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import ToolExtras from '../components/ToolExtras.astro';
+import { SITE } from '../site';
+import { faqLd } from '../lib/schema';
+import { pxToInches, inchesToPx } from '../lib/pixels';
+import copy from '../copy/pixels-to-inches.json';
+import { Content } from '../copy/pixels-to-inches.md';
+const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'OKtoPress pixels to inches calculator', url: SITE.url + '/pixels-to-inches',
+  description: copy.description, applicationCategory: 'DesignApplication', operatingSystem: 'Any (web browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Person', name: 'Ryan Poznikoff' },
+  publisher: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url }, dateModified: '2026-11-27' };
+// Server-rendered starting result, so the page reads correctly before (or without) JavaScript.
+const first = pxToInches('3000', '300');
+const firstIn = inchesToPx('12');
+---
+<Base title={copy.title} suffix={copy.title.length + 12 <= 60} description={copy.description} jsonld={[app, faqLd(copy.faqs)]}>
+<div class="wrap tool">
+  <h1>{copy.h1}</h1>
+  <p class="answer narrow" set:html={copy.directAnswer} />
+  <section class="calc narrow" aria-labelledby="calc-h">
+    <h2 id="calc-h" class="sr">Calculator</h2>
+    <div class="calc-tabs" role="tablist" aria-label="Direction">
+      <button type="button" role="tab" id="tab-px" aria-selected="true" aria-controls="pane-px">Pixels → inches</button>
+      <button type="button" role="tab" id="tab-in" aria-selected="false" aria-controls="pane-in" tabindex="-1">Inches → pixels</button>
+    </div>
+    <form id="pane-px" role="tabpanel" aria-labelledby="tab-px" class="calc-pane" onsubmit="return false">
+      <div class="calc-row">
+        <label>Image width in pixels<input id="px" name="px" inputmode="numeric" autocomplete="off" value="3000"></label>
+        <label>Pixels per inch (PPI)
+          <select id="ppi" name="ppi"><option value="300" selected>300 (sharp print)</option><option value="150">150 (print minimum)</option><option value="96">96 (Windows screen / CSS)</option><option value="72">72 (old Mac screen)</option><option value="custom">Custom…</option></select>
+        </label>
+        <label id="custom-wrap" hidden>Custom PPI<input id="ppi-custom" inputmode="numeric" autocomplete="off" value="240"></label>
+      </div>
+      <output id="px-out" for="px ppi" aria-live="polite" class="calc-out">
+        <strong id="px-line">{first.ok && first.line}</strong>
+        <span id="px-sharp">{first.ok && first.sharp}</span>
+        <span id="px-min">{first.ok && first.minimum}</span>
+      </output>
+    </form>
+    <form id="pane-in" role="tabpanel" aria-labelledby="tab-in" class="calc-pane" hidden onsubmit="return false">
+      <div class="calc-row"><label>I need a print this many inches wide<input id="inch" name="inch" inputmode="decimal" autocomplete="off" value="12"></label></div>
+      <output id="in-out" for="inch" aria-live="polite" class="calc-out"><strong id="in-line">{firstIn.ok && firstIn.line}</strong></output>
+    </form>
+    <p class="calc-foot"><a class="btn" data-pass-src href="/dpi-checker?src=pixels-to-inches">Check the real file →</a> <span class="muted small">No upload, nothing stored. Your shop confirms the final size on your proof.</span></p>
+  </section>
+  <div class="narrow prose">
+    <Content />
+    <Faq faqs={copy.faqs} />
+    <p class="ctas"><a class="btn" data-pass-src href="/dpi-checker?src=pixels-to-inches">Check the real file →</a> <a class="btn alt" data-pass-src href="/for-shops?src=pixels-to-inches">Put the checker on my site</a></p>
+    <ToolExtras tool="pixels-to-inches" sources={copy.sources} />
+    <p class="byline small">By Ryan Poznikoff, OKtoPress · Last updated November 27, 2026</p>
+  </div>
+</div>
+<script>
+  import { pxToInches, inchesToPx } from '../lib/pixels';
+  const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+  const ppiSel = $('ppi') as unknown as HTMLSelectElement;
+  const ppiVal = () => (ppiSel.value === 'custom' ? $('ppi-custom').value : ppiSel.value);
+  function updPx() {
+    const r = pxToInches($('px').value, ppiVal());
+    $('px-line').textContent = r.ok ? r.line : r.error;
+    $('px-sharp').textContent = r.ok ? r.sharp : '';
+    $('px-min').textContent = r.ok ? r.minimum : '';
+  }
+  function updIn() { const r = inchesToPx($('inch').value); $('in-line').textContent = r.ok ? r.line : r.error; }
+  ['px', 'ppi-custom'].forEach((id) => $(id).addEventListener('input', updPx));
+  ppiSel.addEventListener('change', () => { $('custom-wrap').hidden = ppiSel.value !== 'custom'; updPx(); });
+  $('inch').addEventListener('input', updIn);
+  const tabs = [$('tab-px'), $('tab-in')], panes = [$('pane-px'), $('pane-in')];
+  function select(i: number) {
+    tabs.forEach((t, j) => { t.setAttribute('aria-selected', String(i === j)); t.tabIndex = i === j ? 0 : -1; panes[j].hidden = i !== j; });
+    tabs[i].focus();
+  }
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(i));
+    t.addEventListener('keydown', (e) => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') select(1 - i); });
+  });
+  updPx(); updIn();
+</script>
+</Base>
