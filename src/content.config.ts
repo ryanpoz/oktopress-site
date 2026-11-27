@@ -15,6 +15,9 @@ const guides = defineCollection({
     author: z.string().default('Ryan Poznikoff'),
     draft: z.boolean().default(false),
     pillar: z.boolean().default(false),
+    // 16:9 cover (1200x675) for cards, the guide hero, og:image and Article.image.
+    // src is the .webp; a -640.webp (cards) and a .jpg twin (og/schema) must sit beside it.
+    cover: z.object({ src: z.string().regex(/^\/images\/.+\.webp$/), alt: z.string().min(10) }).optional(),
     startHereOrder: z.number().int().min(1).max(5).optional(),
     relatedTools: z.array(z.enum(TOOL_SLUGS)).default([]),
     directAnswer: z.string().optional(), // the 40–60 word opening

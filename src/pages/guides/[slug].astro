@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Faq from '../../components/Faq.astro';
 import GuideCard from '../../components/GuideCard.astro';
+import { coverShare, COVER_W, COVER_H } from '../../site';
 import Crumbs from '../../components/Crumbs.astro';
 import { render } from 'astro:content';
 import { getGuides, startHere, isTagIndexable, tagName, toolHref, fmt, readingTime, lastDate, TAGS, TAG_SLUGS, TOOLS, SITE, type Guide } from '../../site';
@@ -32,7 +33,7 @@ if (props.kind === 'tag') {
   const ld: object[] = [{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary,
     datePublished: d.pubDate.toISOString(), dateModified: lastDate(g).toISOString(),
     author: { '@type': 'Person', name: d.author }, publisher: { '@type': 'Organization', name: 'OKtoPress', logo: { '@type': 'ImageObject', url: SITE.url + '/brand/app-icon-512.png' } },
-    mainEntityOfPage: url, image: SITE.url + '/brand/app-icon-512.png', keywords: tagName(d.tag) }];
+    mainEntityOfPage: url, image: d.cover ? { '@type': 'ImageObject', url: SITE.url + coverShare(d.cover.src), width: COVER_W, height: COVER_H } : SITE.url + '/brand/app-icon-512.png', keywords: tagName(d.tag) }];
   if (d.howTo?.length) ld.push({ '@context': 'https://schema.org', '@type': 'HowTo', name: d.title, step: d.howTo.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text })) });
   if (d.faqs?.length) ld.push(faqLd(d.faqs));
   ld.push(crumbsLd(crumbs));
@@ -56,12 +57,13 @@ if (props.kind === 'tag') {
 </div>
 </Base>)}
 {guideView && (
-<Base title={guideView.d.title} suffix={guideView.suffix} description={guideView.d.summary} type="article" jsonld={guideView.ld} noindex={guideView.d.draft}>
+<Base title={guideView.d.title} suffix={guideView.suffix} description={guideView.d.summary} type="article" image={guideView.d.cover ? coverShare(guideView.d.cover.src) : undefined} imageAlt={guideView.d.cover?.alt} imageW={guideView.d.cover ? COVER_W : undefined} imageH={guideView.d.cover ? COVER_H : undefined} jsonld={guideView.ld} noindex={guideView.d.draft}>
 <article class="wrap guide">
   <Crumbs items={guideView.crumbs} />
   <p class="post-meta gmeta"><a href={`/guides/${guideView.d.tag}`}>{tagName(guideView.d.tag)}</a> · Published <time datetime={guideView.d.pubDate.toISOString().slice(0, 10)}>{fmt(guideView.d.pubDate)}</time>{guideView.updated && <> · Updated <time datetime={guideView.d.updatedDate.toISOString().slice(0, 10)}>{fmt(guideView.d.updatedDate)}</time></>} · {readingTime(guideView.g.body)} min read{guideView.d.draft && ' · DRAFT'}</p>
   <h1>{guideView.d.title}</h1>
   <p class="byline">By {guideView.d.author}</p>
+  {guideView.d.cover && <img class="ghero" src={guideView.d.cover.src} srcset={`${guideView.d.cover.src.replace(/\.webp$/, '-640.webp')} 640w, ${guideView.d.cover.src} 1200w`} sizes="(max-width: 900px) 92vw, 760px" width={COVER_W} height={COVER_H} alt={guideView.d.cover.alt} fetchpriority="high" decoding="async">}
   {guideView.d.directAnswer && <p class="answer" set:html={guideView.d.directAnswer} />}
   <div class="prose gbody"><guideView.Content /></div>
   {guideView.d.faqs?.length > 0 && <div class="narrow"><Faq faqs={guideView.d.faqs} /></div>}

@@ -28,3 +28,8 @@ export const guidesForTool = (t: ToolSlug, gs: Guide[]) => gs.filter((g) => g.da
 export const readingTime = (t = '') => Math.max(1, Math.round(t.replace(/<[^>]+>/g, ' ').replace(/\[(\d+)\]/g, '').split(/\s+/).filter(Boolean).length / 220));
 export const fmt = (d: Date) => d.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 export const slugify = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+
+// Cover image variants (see content.config.ts `cover`).
+export const COVER_W = 1200, COVER_H = 675;
+export const coverSmall = (src: string) => src.replace(/\.webp$/, '-640.webp');
+export const coverShare = (src: string) => src.replace(/\.webp$/, '.jpg');

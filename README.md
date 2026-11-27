@@ -4,7 +4,7 @@ Astro static site for www.oktopress.com. Vercel runs `npm run build` on every pu
 
 ## How to add a guide
 1. Copy `src/content/guides/_example-guide.md` to `src/content/guides/your-slug.md` (the file name becomes `/guides/your-slug`; it can't be a tag name like `art-and-dpi`).
-2. Fill in the front matter: `type`, `tag`, `title`, `summary`, `pubDate`, `directAnswer`, `relatedTools`, optional `faqs` and `sources`.
+2. Fill in the front matter: `type`, `tag`, `title`, `summary`, `pubDate`, `directAnswer`, `relatedTools`, optional `faqs` and `sources`, and `cover` (`src` = a 1200×675 `.webp` in `public/images/guides/covers/` with a `-640.webp` and a `.jpg` beside it, plus `alt`). The cover shows on guide cards, as the guide hero, and as its og:image and Article image.
 3. Set `draft: false` (drafts are hidden on the live site). Tag pages at `/guides/{tag}` become indexable once they have a published guide.
 4. Put graphics in `public/images/guides/`.
 5. Run `npm run build` and `npm test`, then commit. Vercel publishes on push to `main`.

@@ -6,7 +6,7 @@ import { getGuides, startHere, TOOLS, SITE } from '../../site';
 import { collectionLd, crumbsLd } from '../../lib/schema';
 const guides = await getGuides();
 const pillars = startHere(guides);
-const intro = "Practical guides on checking art for print, counting colors, preparing files for embroidery and DTF, and putting a quote form on your shop's website. Written for shop owners and the customers who send them art.";
+const intro = "Practical guides on checking art for print, counting screen-print colors and putting a quote form on your shop's website. Written for shop owners and the customers who send them art.";
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Guides', href: '/guides' }];
 const listed = [...pillars, ...guides];
 const ld = [collectionLd('OKtoPress guides', SITE.url + '/guides', intro, listed.map((g) => ({ name: g.data.title, url: `/guides/${g.id}` }))), crumbsLd(crumbs)];
@@ -18,7 +18,7 @@ const liveTools = Object.entries(TOOLS).filter(([, t]) => t.live);
   <h1>Guides</h1>
   <p class="lede gintro">{intro}</p>
   {liveTools.length > 0 && <aside class="toolstrip" aria-label="Free tools"><span class="k">Free tools</span>{liveTools.map(([slug, t]) => <a href={`/${slug}?src=guides`}>{t.name} →</a>)}</aside>}
-  {pillars.length > 0 && <section class="gsec"><h2 class="gh">Start here</h2><div class="ggrid">{pillars.map((g) => <GuideCard g={g} cta />)}</div></section>}
+  {pillars.length > 0 && <section class="gsec"><h2 class="gh">Start here</h2><div class="ggrid">{pillars.map((g) => <GuideCard g={g} cta eager />)}</div></section>}
   <section class="gsec"><h2 class="gh">All guides</h2>
     {guides.length === 0 ? <p class="muted">Guides are on the way.</p> : <div class="glist">{guides.map((g) => <GuideCard g={g} />)}</div>}
   </section>

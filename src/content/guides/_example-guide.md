@@ -9,6 +9,9 @@ pubDate: 2026-11-27
 draft: true
 pillar: false          # true only for the five Start-here guides, with startHereOrder 1–5
 relatedTools: [dpi-checker]   # also: pixels-to-inches, embroidery-pricing-calculator, vector-checker, t-shirt-print-size-guide (planned ones show as "Coming")
+cover:                 # 1200x675 .webp + a -640.webp and a .jpg beside it (cards, hero, og:image, Article.image)
+  src: /images/guides/covers/your-slug.webp
+  alt: "What the cover shows, in a sentence."
 directAnswer: "The 40–60 word answer with the key number, shown first."
 faqs:
   - q: "A real question?"

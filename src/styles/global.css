@@ -263,3 +263,11 @@ sup.cite{font-size:11px;line-height:0;margin-left:2px}sup.cite a{text-decoration
 .calc-out strong{font:600 24px/1.25 "Inter Tight",sans-serif;color:var(--ink);letter-spacing:-.01em}
 .calc-foot{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 @media(max-width:900px){.answer{font-size:18px;padding:16px 18px}.gh{font-size:26px!important}.ggrid{grid-template-columns:1fr}.gcard{padding:20px}.ctabox{padding:22px}.calc{padding:18px}.calc-out strong{font-size:20px}}
+
+/* guide covers (v11) */
+.gcover{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:1px solid var(--line);background:var(--bg);margin-bottom:8px}
+.glist .gcard.has-cover{display:grid;grid-template-columns:280px 1fr;column-gap:26px;row-gap:6px;align-content:start}
+.glist .gcard.has-cover>.gcover{grid-column:1;grid-row:1/span 6;margin:0;align-self:start}
+.glist .gcard.has-cover>:not(.gcover){grid-column:2}
+.ghero{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);margin:18px 0 22px}
+@media(max-width:640px){.glist .gcard.has-cover{display:flex;flex-direction:column}.ghero{margin:12px 0 18px}}

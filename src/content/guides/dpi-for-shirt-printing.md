@@ -8,6 +8,9 @@ draft: false
 pillar: true
 startHereOrder: 1
 relatedTools: [dpi-checker, pixels-to-inches, t-shirt-print-size-guide]
+cover:
+  src: /images/guides/covers/dpi-for-shirt-printing.webp
+  alt: "Three T-shirts showing typical print widths at 300 DPI: left chest about 3.5 inches (1,050 px), adult full front 11 to 12 inches (up to 3,600 px) and full back 10 to 14 inches (up to 4,200 px)."
 directAnswer: "<strong>Use 300 DPI at the size the design will actually print on the shirt.</strong> In pixels, that's the print width in inches times 300. A 12 inch full-front print needs 3,600 px across, and a 4 inch chest logo needs 1,200 px. Vector files skip the question, because they scale to any size.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>"
 faqs:
   - q: "What DPI do I need for a shirt print?"

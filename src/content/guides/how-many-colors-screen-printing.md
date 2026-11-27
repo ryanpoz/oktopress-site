@@ -8,6 +8,9 @@ draft: false
 pillar: true
 startHereOrder: 2
 relatedTools: [dpi-checker]
+cover:
+  src: /images/guides/covers/how-many-colors-screen-printing.webp
+  alt: "A 2-color logo split into one screen per ink, plus a white underbase screen printed first on a dark shirt."
 directAnswer: "<strong>Count each solid ink color in your design. That's how many screens your printer needs, because screen printing puts down one color at a time.</strong> A logo with navy text and a red icon is a 2-color print on a white shirt. On a dark shirt, expect one more: a white underbase printed first so the colors show up.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>"
 faqs:
   - q: "How many colours is my logo for screen printing?"

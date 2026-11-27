@@ -1,11 +1,12 @@
 ---
-import { fmt, readingTime, tagName, type Guide } from '../site';
-interface Props { g: Guide; cta?: boolean; level?: 2 | 3 }
-const { g, cta = false, level = 3 } = Astro.props;
+import { fmt, readingTime, tagName, coverSmall, COVER_W, COVER_H, type Guide } from '../site';
+interface Props { g: Guide; cta?: boolean; level?: 2 | 3; eager?: boolean }
+const { g, cta = false, level = 3, eager = false } = Astro.props;
 const d = g.data; const updated = d.updatedDate && d.updatedDate > d.pubDate;
 const H = level === 2 ? 'h2' : 'h3';
 ---
-<article class={`gcard${d.type === 'article' ? ' quiet' : ''}`}>
+<article class={`gcard${d.type === 'article' ? ' quiet' : ''}${d.cover ? ' has-cover' : ''}`}>
+  {d.cover && <img class="gcover" src={coverSmall(d.cover.src)} srcset={`${coverSmall(d.cover.src)} 640w, ${d.cover.src} 1200w`} sizes="(max-width: 900px) 92vw, 360px" width={COVER_W} height={COVER_H} alt={d.cover.alt} loading={eager ? 'eager' : 'lazy'} decoding="async">}
   <p class="gtag"><a href={`/guides/${d.tag}`}>{tagName(d.tag)}</a>{d.type === 'article' && <span> · Article</span>}{d.draft && <span> · DRAFT</span>}</p>
   <H class="gtitle"><a href={`/guides/${g.id}`}>{d.title}</a></H>
   <p class="gsum">{d.summary}</p>

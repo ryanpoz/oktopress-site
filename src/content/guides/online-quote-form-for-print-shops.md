@@ -9,6 +9,9 @@ pillar: true
 startHereOrder: 5
 relatedTools: [dpi-checker]
 cta: shop
+cover:
+  src: /images/guides/covers/online-quote-form-for-print-shops.webp
+  alt: "The seven Quote Machine steps: upload art, art check, contact details and price range for the customer, then lead, quote and signed approval for the shop."
 directAnswer: "<strong>A good print shop quote form asks for the art, the product, the quantity, the print locations and a way to reach the customer, and nothing else.</strong> Check the art before you price it. If your prices are set, show an instant price range. If not, take the request and reply with a quote.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>"
 faqs:
   - q: "Can customers get an instant price, or only a request?"
