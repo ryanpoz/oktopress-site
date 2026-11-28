@@ -159,7 +159,7 @@ a{color:var(--redt)}
 }
 .ea{background:var(--ink);color:#fff;border-radius:12px;padding:16px 22px;display:inline-flex}
 /* checker / blog / misc */
-iframe.checker{width:100%;height:1600px;border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:32px}
+iframe.checker{width:100%;height:640px;transition:height .15s ease;border:1px solid var(--line);border-radius:14px;background:#fff;margin-top:32px}
 .prose{max-width:760px}.prose h2{font-size:36px;margin:48px 0 16px;max-width:none}.prose h2::after{width:120px;height:12px;margin-top:14px}
 .prose h3{font-size:22px;margin:28px 0 8px}.prose p,.prose ul,.prose ol{margin:0 0 16px}.prose ul,.prose ol{padding-left:22px}
 .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px}

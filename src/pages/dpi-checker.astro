@@ -16,6 +16,12 @@ const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', 
   <h1>{copy.h1}</h1>
   <p class="answer narrow" set:html={copy.directAnswer} />
   <iframe id="checker" class="checker" data-pass-src src={SITE.checker + '/?embed=1'} title="OKtoPress free art checker" loading="lazy"></iframe>
+  <script is:inline>
+  // The checker reports its height; the frame grows and shrinks to fit the result instead of scrolling inside a box.
+  (function(){var f=document.getElementById('checker');if(!f)return;var o;try{o=new URL(f.getAttribute('src'),location.href).origin}catch(e){return}
+  addEventListener('message',function(e){if(e.origin!==o||e.source!==f.contentWindow||!e.data||e.data.type!=='artchecker:height')return;
+   var h=Math.max(520,Math.min(6000,+e.data.h||0));f.style.height=(h+2)+'px'})})();
+  </script>
   <div class="narrow prose">
     <Content />
     <Faq faqs={copy.faqs} />
