@@ -2,7 +2,9 @@
   "title": "Free DPI Checker: See Your Real DPI at Print Size",
   "description": "Upload your art and see its real DPI at the width you'll print, the biggest size it can go at 300 DPI, and how many ink colors it uses. Free.",
   "h1": "Free DPI and ink color checker",
-  "directAnswer": "<strong>Your art needs about 300 DPI at the size it will actually print.</strong> To check, divide the image's width in pixels by the print width in inches. A 3,600 px file at 12 inches is 300 DPI. A 1,200 px file is only 100 DPI and will look blurry. Upload yours below, free, with no sign-up.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>",
+  "intro": "Upload your art to check it'll print sharp before you order.",
+  "answerHeading": "How much DPI do you need?",
+  "directAnswer": "<strong>Your art needs about 300 DPI at the size it will actually print.</strong> To check, divide the image's width in pixels by the print width in inches. A 3,600 px file at 12 inches is 300 DPI. A 1,200 px file is only 100 DPI and will look blurry.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>",
   "faqs": [
     {
       "q": "What DPI do I need for screen printing or DTF?",

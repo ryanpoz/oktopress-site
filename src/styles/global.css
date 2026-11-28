@@ -251,7 +251,7 @@ sup.cite{font-size:11px;line-height:0;margin-left:2px}sup.cite a{text-decoration
 .related-tools a,.related-guides a{font-weight:600}
 .related-guides h2,.sources h2{font-size:28px;max-width:none;margin:0 0 16px}.related-guides h2::after,.sources h2::after{display:none}
 .sources ol{padding-left:22px;font-size:14px;color:var(--mut)}.sources li{margin-bottom:6px}.sources li:target{background:#FFF4D6}
-.tool iframe.checker{margin-top:20px}
+.tool-intro{font-size:18px;color:var(--mut);max-width:46ch;margin:8px 0 0}.tool iframe.checker{margin-top:20px}
 .calc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin:20px 0 10px}
 .calc-tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap}
 .calc-tabs button{font:600 15px Inter,sans-serif;border:1px solid #CFC8BD;background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;cursor:pointer}

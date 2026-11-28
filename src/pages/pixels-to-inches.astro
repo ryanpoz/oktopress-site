@@ -18,7 +18,7 @@ const firstIn = inchesToPx('12');
 <Base title={copy.title} suffix={copy.title.length + 12 <= 60} description={copy.description} jsonld={[app, faqLd(copy.faqs)]}>
 <div class="wrap tool">
   <h1>{copy.h1}</h1>
-  <p class="answer narrow" set:html={copy.directAnswer} />
+  <p class="tool-intro">{copy.intro}</p>
   <section class="calc narrow" aria-labelledby="calc-h">
     <h2 id="calc-h" class="sr">Calculator</h2>
     <div class="calc-tabs" role="tablist" aria-label="Direction">
@@ -46,6 +46,8 @@ const firstIn = inchesToPx('12');
     <p class="calc-foot"><a class="btn" data-pass-src href="/dpi-checker?src=pixels-to-inches">Check the real file →</a> <span class="muted small">No upload, nothing stored. Your shop confirms the final size on your proof.</span></p>
   </section>
   <div class="narrow prose">
+    <h2>{copy.answerHeading}</h2>
+    <p class="answer" set:html={copy.directAnswer} />
     <Content />
     <Faq faqs={copy.faqs} />
     <p class="ctas"><a class="btn" data-pass-src href="/dpi-checker?src=pixels-to-inches">Check the real file →</a> <a class="btn alt" data-pass-src href="/for-shops?src=pixels-to-inches">Put the checker on my site</a></p>

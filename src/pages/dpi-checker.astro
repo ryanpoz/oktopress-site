@@ -14,7 +14,7 @@ const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', 
 <Base title={copy.title} suffix={copy.title.length + 12 <= 60} description={copy.description} jsonld={[app, faqLd(copy.faqs)]}>
 <div class="wrap tool">
   <h1>{copy.h1}</h1>
-  <p class="answer narrow" set:html={copy.directAnswer} />
+  <p class="tool-intro">{copy.intro}</p>
   <iframe id="checker" class="checker" data-pass-src src={SITE.checker + '/?embed=1'} title="OKtoPress free art checker" loading="lazy"></iframe>
   <script is:inline>
   // The checker reports its height; the frame grows and shrinks to fit the result instead of scrolling inside a box.
@@ -23,6 +23,8 @@ const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', 
    var h=Math.max(520,Math.min(6000,+e.data.h||0));f.style.height=(h+2)+'px'})})();
   </script>
   <div class="narrow prose">
+    <h2>{copy.answerHeading}</h2>
+    <p class="answer" set:html={copy.directAnswer} />
     <Content />
     <Faq faqs={copy.faqs} />
     <p class="ctas"><a class="btn" href="#checker">Check my art now</a> <a class="btn alt" data-pass-src href="/for-shops?src=dpi-checker">Put the checker on my site</a></p>
