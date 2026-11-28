@@ -32,7 +32,7 @@ if (props.kind === 'tag') {
   const crumbs = [{ name: 'Home', href: '/' }, { name: 'Guides', href: '/guides' }, { name: tagName(d.tag), href: `/guides/${d.tag}` }, { name: d.title, href: `/guides/${g.id}` }];
   const ld: object[] = [{ '@context': 'https://schema.org', '@type': 'Article', headline: d.title, description: d.summary,
     datePublished: d.pubDate.toISOString(), dateModified: lastDate(g).toISOString(),
-    author: { '@type': 'Person', name: d.author }, publisher: { '@type': 'Organization', name: 'OKtoPress', logo: { '@type': 'ImageObject', url: SITE.url + '/brand/app-icon-512.png' } },
+    author: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url }, publisher: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url, logo: { '@type': 'ImageObject', url: SITE.url + '/brand/app-icon-512.png' } },
     mainEntityOfPage: url, image: d.cover ? { '@type': 'ImageObject', url: SITE.url + coverShare(d.cover.src), width: COVER_W, height: COVER_H } : SITE.url + '/brand/app-icon-512.png', keywords: tagName(d.tag) }];
   if (d.howTo?.length) ld.push({ '@context': 'https://schema.org', '@type': 'HowTo', name: d.title, step: d.howTo.map((s, i) => ({ '@type': 'HowToStep', position: i + 1, name: s.name, text: s.text })) });
   if (d.faqs?.length) ld.push(faqLd(d.faqs));
@@ -41,7 +41,8 @@ if (props.kind === 'tag') {
   const related = all.filter((o) => o.id !== g.id).sort((a, b) => Number(b.data.tag === d.tag) - Number(a.data.tag === d.tag) || Number(b.data.pillar) - Number(a.data.pillar) || lastDate(b).valueOf() - lastDate(a).valueOf()).slice(0, 3);
   const tools = (d.relatedTools.length ? d.relatedTools : ['dpi-checker' as const]).map((t) => ({ slug: t, ...TOOLS[t], href: toolHref(t, g.id) }));
   const updated = d.updatedDate && d.updatedDate > d.pubDate;
-  guideView = { g, d, Content, crumbs, ld, cta, related, tools, updated, suffix: d.title.length + 12 <= 60 };
+  const updatedOn = lastDate(g);
+  guideView = { g, d, Content, crumbs, ld, cta, related, tools, updated, updatedOn, suffix: d.title.length + 12 <= 60 };
 }
 ---
 {tagView && (
@@ -62,7 +63,7 @@ if (props.kind === 'tag') {
   <Crumbs items={guideView.crumbs} />
   <p class="post-meta gmeta"><a href={`/guides/${guideView.d.tag}`}>{tagName(guideView.d.tag)}</a> · Published <time datetime={guideView.d.pubDate.toISOString().slice(0, 10)}>{fmt(guideView.d.pubDate)}</time>{guideView.updated && <> · Updated <time datetime={guideView.d.updatedDate.toISOString().slice(0, 10)}>{fmt(guideView.d.updatedDate)}</time></>} · {readingTime(guideView.g.body)} min read{guideView.d.draft && ' · DRAFT'}</p>
   <h1>{guideView.d.title}</h1>
-  <p class="byline">By {guideView.d.author}</p>
+  <p class="byline">By the OKtoPress team · Last updated <time datetime={guideView.updatedOn.toISOString().slice(0, 10)}>{fmt(guideView.updatedOn)}</time></p>
   {guideView.d.cover && <img class="ghero" src={guideView.d.cover.src} srcset={`${guideView.d.cover.src.replace(/\.webp$/, '-640.webp')} 640w, ${guideView.d.cover.src} 1200w`} sizes="(max-width: 900px) 92vw, 760px" width={COVER_W} height={COVER_H} alt={guideView.d.cover.alt} fetchpriority="high" decoding="async">}
   {guideView.d.directAnswer && <p class="answer" set:html={guideView.d.directAnswer} />}
   <div class="prose gbody"><guideView.Content /></div>

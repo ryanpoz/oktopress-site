@@ -8,7 +8,7 @@ import copy from '../copy/dpi-checker.json';
 import { Content } from '../copy/dpi-checker.md';
 const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'OKtoPress free DPI and ink color checker', url: SITE.url + '/dpi-checker',
   description: copy.description, applicationCategory: 'DesignApplication', operatingSystem: 'Any (web browser)',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Person', name: 'Ryan Poznikoff' },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url },
   publisher: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url }, dateModified: '2026-11-27' };
 ---
 <Base title={copy.title} suffix={copy.title.length + 12 <= 60} description={copy.description} jsonld={[app, faqLd(copy.faqs)]}>
@@ -27,7 +27,7 @@ const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', 
     <Faq faqs={copy.faqs} />
     <p class="ctas"><a class="btn" href="#checker">Check my art now</a> <a class="btn alt" data-pass-src href="/for-shops?src=dpi-checker">Put the checker on my site</a></p>
     <ToolExtras tool="dpi-checker" sources={copy.sources} />
-    <p class="byline small">By Ryan Poznikoff, OKtoPress · Last updated November 27, 2026</p>
+    <p class="byline small">By the OKtoPress team · Last updated November 27, 2026</p>
   </div>
 </div>
 </Base>

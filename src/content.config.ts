@@ -12,7 +12,7 @@ const guides = defineCollection({
     summary: z.string(),                 // one-line card dek; also the meta description
     pubDate: z.coerce.date(),
     updatedDate: z.coerce.date().optional(),
-    author: z.string().default('Ryan Poznikoff'),
+    author: z.string().default('OKtoPress team'),
     draft: z.boolean().default(false),
     pillar: z.boolean().default(false),
     // 16:9 cover (1200x675) for cards, the guide hero, og:image and Article.image.

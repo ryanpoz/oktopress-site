@@ -9,7 +9,7 @@ import copy from '../copy/pixels-to-inches.json';
 import { Content } from '../copy/pixels-to-inches.md';
 const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'OKtoPress pixels to inches calculator', url: SITE.url + '/pixels-to-inches',
   description: copy.description, applicationCategory: 'DesignApplication', operatingSystem: 'Any (web browser)',
-  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Person', name: 'Ryan Poznikoff' },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url },
   publisher: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url }, dateModified: '2026-11-27' };
 // Server-rendered starting result, so the page reads correctly before (or without) JavaScript.
 const first = pxToInches('3000', '300');
@@ -50,7 +50,7 @@ const firstIn = inchesToPx('12');
     <Faq faqs={copy.faqs} />
     <p class="ctas"><a class="btn" data-pass-src href="/dpi-checker?src=pixels-to-inches">Check the real file →</a> <a class="btn alt" data-pass-src href="/for-shops?src=pixels-to-inches">Put the checker on my site</a></p>
     <ToolExtras tool="pixels-to-inches" sources={copy.sources} />
-    <p class="byline small">By Ryan Poznikoff, OKtoPress · Last updated November 27, 2026</p>
+    <p class="byline small">By the OKtoPress team · Last updated November 27, 2026</p>
   </div>
 </div>
 <script>
