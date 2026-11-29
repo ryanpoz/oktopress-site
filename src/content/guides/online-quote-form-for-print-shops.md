@@ -25,11 +25,11 @@ faqs:
   - q: "What should a print shop quote form ask for?"
     a: "The art file, print method, product, quantity, print locations, and a name and email. Make everything else optional or leave it out."
   - q: "Is it free to try?"
-    a: "Yes. There's a free plan with the art checker and up to 5 leads a month. During early access, every feature is unlocked."
+    a: "Yes. There's a free plan with a quote request form, art check, unlimited leads and a lead inbox. Quote ($39/month) and Collect ($99/month) are coming soon. Prices are in USD."
 sources:
   - text: "OKtoPress, Features (art checker; leads with instant price range; your own questions and price rules, colors × quantity grid, screen fees, minimums; lead to quote in one click; revise and email a link; typed-name approvals with SHA-256 record; embed and styling). Read 2026-11-27."
     url: "https://www.oktopress.com/features"
-  - text: "OKtoPress, Pricing (USD plans and what's in each; flat price, no per-quote fees; export anytime; early access). Read 2026-11-27."
+  - text: "OKtoPress, Pricing (USD plans: Free $0; Quote $39/month and Collect $99/month, both coming soon; flat price, no per-quote fees; export anytime). Read 2026-11-29."
     url: "https://www.oktopress.com/pricing"
   - text: "Google Ads monthly search volume, US, via DataForSEO (Treg), pulled 2026-11-27: \"t shirt quote\" 1,000; \"quote request form\" 480."
   - text: "Kathryn Whitenton, \"Website Forms Usability: Top 10 Recommendations\", Nielsen Norman Group, May 1, 2016 (keep forms short; label optional fields; 78% vs 42% first-try success, citing Seckler et al., CHI 2014). Read 2026-11-27."
@@ -128,13 +128,10 @@ No. OKtoPress handles the step before the job: art upload, quote and signed proo
 
 ## What does it cost?
 
-There's a free plan, and paid plans are a flat monthly price in USD with no per-quote fees.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
+There's a free plan. Quote and Collect are a flat monthly price in USD with no per-quote fees, and both are coming soon.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
 
-| Plan | Price (USD) | What's included (live pricing page, 2026-11-27) |
+| Plan | Price (USD) | What's included (live pricing page, 2026-11-29) |
 |---|---|---|
-| Free | $0 | Art checker, up to 5 leads a month, "Powered by OKtoPress" branding |
-| Leads | $39/month | Everything in Free, unlimited leads, instant-price quote page, no OKtoPress branding |
-| Pro | $99/month | Everything in Leads, quotes, signed approval records, embroidery stitch estimate |
-| Shop | $299/month | Everything in Pro, done-for-you setup and price import, priority support |
-
-During early access, every feature is unlocked.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
+| Free | $0 | Quote request form with art check and garment preview, unlimited leads, lead inbox with statuses and Reply by email, new-lead email alerts, 1 user, free art checker |
+| Quote | $39/month | Coming soon: one-click quotes from your prices, timestamped approval with proof, size breakdown at approval, deposits on your own Stripe, 5 users |
+| Collect | $99/month | Coming soon: final invoice and balance payment, tax lines, suggested replies, shop nudges, up to 10 users |

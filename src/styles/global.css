@@ -46,7 +46,7 @@ h2{font-size:clamp(40px,5.4vw,72px);line-height:1.02;font-weight:600;max-width:1
 .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px}.steps h3{font-size:28px;font-weight:600;margin:10px 0 8px}.steps p{color:var(--mut)}
 .prom{margin-top:28px;color:var(--mut)}.prom i{color:var(--red);font-style:normal;margin:0 8px}
-.tiers{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:16px;background:#fff;margin-bottom:28px;overflow:hidden}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:16px;background:#fff;margin-bottom:28px;overflow:hidden}
 .tier{padding:28px 24px}.tier+.tier{border-left:1px solid var(--line)}.tier.popular{background:linear-gradient(180deg,rgba(194,65,45,.07),transparent);position:relative;overflow:hidden}
 .price{font-size:clamp(40px,4vw,52px);font-weight:600;line-height:1;margin:14px 0 10px}.tier p:last-child{color:var(--mut)}
 .ea{display:flex;gap:10px;align-items:center;font-weight:600;margin-bottom:30px}
