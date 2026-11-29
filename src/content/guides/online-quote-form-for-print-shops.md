@@ -38,7 +38,7 @@ sources:
     url: "https://app.oktopress.com/?embed=1"
   - text: "OKtoPress, Install on your shop's website (one line of code, registered websites only, uploads never touch your server, WordPress plugin and shortcode, Wix planned). Read 2026-11-27."
     url: "https://www.oktopress.com/for-shops"
-  - text: "OKtoPress, Privacy (uploads deleted after 24 hours). Read 2026-11-27."
+  - text: "OKtoPress, Privacy. Read 2026-11-29."
     url: "https://www.oktopress.com/privacy"
   - text: "OKtoPress, How it works (3 steps, no card needed, starter price grid, works alongside your shop software). Read 2026-11-27."
     url: "https://www.oktopress.com/how-it-works"
@@ -110,7 +110,7 @@ If the customer wants changes, they can ask for them instead of approving, and y
 
 Style it with your own colors, font and corners from your dashboard.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> The form sits on your site with one line of code. On WordPress, install the OKtoPress plugin and use the `[oktopress]` shortcode or the block. Wix support is planned, not built.<sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>
 
-The embed only loads on the websites you register, and customer uploads go to the OKtoPress service, not your web server.<sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup> Uploads are deleted after 24 hours.<sup class="cite"><a href="#source-7" aria-label="Source 7">7</a></sup>
+The embed only loads on the websites you register, and customer uploads go to the OKtoPress service, not your web server.<sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>
 
 ## How do you start small?
 
