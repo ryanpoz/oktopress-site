@@ -4,6 +4,7 @@ import '../styles/global.css';
 import { SITE } from '../site';
 import Nav from '../components/Nav.astro';
 import Analytics from '@vercel/analytics/astro';
+import Ga from '../components/Ga.astro';
 interface Props { home?: boolean; title: string; description?: string; type?: string; jsonld?: object[]; noindex?: boolean; robots?: string; suffix?: boolean; image?: string; imageAlt?: string; imageW?: number; imageH?: number }
 const { home = false, title, description = SITE.description, type = 'website', jsonld = [], noindex = false, robots, suffix = true, image: imagePath = '/og.png', imageAlt = 'OKtoPress: Is your art OK to press?', imageW = 1200, imageH = 630 } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/', SITE.url).href;
@@ -30,6 +31,7 @@ const cur = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : u
 <link rel="preload" href="/fonts/InterTight-600.woff2" as="font" type="font/woff2" crossorigin>
 {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
 <Analytics />
+<Ga />
 </head>
 <body>
 {home ? (

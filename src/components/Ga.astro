@@ -1,0 +1,28 @@
+---
+// GA4 on www.oktopress.com only. Preview, local, and the admin internal-traffic cookie skip the load.
+const GA_ID = 'G-5NHQFJHG7Y';
+---
+<script is:inline define:vars={{ GA_ID }}>
+(function () {
+  var host = location.hostname;
+  if (host !== 'www.oktopress.com' && host !== 'oktopress.com') return;
+  if (document.cookie.split('; ').indexOf('okp_ga_internal=1') !== -1) return;
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  window.gtag = gtag;
+  gtag('js', new Date());
+  gtag('config', GA_ID, { linker: { domains: ['oktopress.com', 'www.oktopress.com', 'app.oktopress.com'] } });
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://app.oktopress.com') return;
+    if (!e.data || e.data.okp !== 'art_check_completed') return;
+    var p = {};
+    if (e.data.print_type) p.print_type = e.data.print_type;
+    if (e.data.result) p.result = e.data.result;
+    gtag('event', 'art_check_completed', p);
+  });
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+  document.head.appendChild(s);
+})();
+</script>

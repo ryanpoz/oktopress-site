@@ -23,7 +23,7 @@ document.getElementById('wl-form').addEventListener('submit', async function (e)
   m.textContent = 'Sending…';
   try { var r = await fetch(api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
     var j = await r.json().catch(function(){return {};});
-    if (r.ok) { f.reset(); m.textContent = "Thanks! You're on the list."; } else { m.textContent = j.detail || 'Something went wrong. Please try again.'; }
+    if (r.ok) { f.reset(); m.textContent = "Thanks! You're on the list."; if (typeof gtag === 'function') gtag('event', 'generate_lead', { method: 'waitlist' }); } else { m.textContent = j.detail || 'Something went wrong. Please try again.'; }
   } catch (err) { m.textContent = 'Could not reach the signup service. Please try again later.'; }
 });
 </script>
