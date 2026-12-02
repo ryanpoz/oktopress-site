@@ -71,6 +71,7 @@ h2{font-size:clamp(40px,5.4vw,72px);line-height:1.02;font-weight:600;max-width:1
 @keyframes drift{50%{transform:translate(8px,-6px)}}
 .regbig{position:absolute;width:150px;right:-60px;top:240px;opacity:.35;animation:spin 40s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 .hwrap .hero,.hwrap .nav{position:relative;z-index:2}
+.hwrap .nav{z-index:6}  /* open mobile menu must sit above the hero */
 .specrow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;width:100%;max-width:880px;border-top:1px solid rgba(255,255,255,.16)}
 .specrow div{font:500 18px "IBM Plex Mono";text-transform:uppercase;letter-spacing:.04em;color:#E9E5DE;padding:16px 10px;text-align:left;border-right:1px solid rgba(255,255,255,.1)}.specrow div:last-child{border-right:0}
 .specrow span{display:block;font-size:12px;color:#FF7A5C;margin-bottom:4px}
@@ -130,6 +131,20 @@ a{color:var(--redt)}
 .menu-btn{display:none;background:none;border:0;padding:8px;cursor:pointer}
 .menu-btn span{display:block;width:24px;height:2px;background:currentColor;margin:5px 0}
 .hwrap .menu-btn{color:#fff}
+/* Tools & guides: dropdown on desktop, grouped section in the mobile menu */
+.nav-dd{position:relative}
+.nav-dd-btn{background:none;border:0;padding:0;font:inherit;font-size:15px;font-weight:500;color:var(--mut);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.nav-dd-btn::after{content:"";width:0;height:0;border-left:4px solid transparent;border-right:4px solid transparent;border-top:5px solid currentColor;opacity:.7}
+.nav-dd-btn[aria-current=true]{color:var(--ink)}
+.hwrap .nav-dd-btn{color:#C9C4BC}
+.hwrap .nav-dd-btn[aria-current=true]{color:#fff}
+.nav-dd-panel{display:none;position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);min-width:220px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 16px 40px -16px rgba(0,0,0,.3);z-index:8}
+.nav-dd.open .nav-dd-panel,.nav-dd:hover .nav-dd-panel,.nav-dd:focus-within .nav-dd-panel{display:block}
+.nav-dd-panel a{display:block;padding:10px 12px;border-radius:8px;color:var(--ink)!important;white-space:nowrap}
+.nav-dd-panel a:hover,.nav-dd-panel a[aria-current=page]{background:var(--bg)}
+.hwrap .nav-dd-panel{background:#17171A;border-color:#2A2A2E}
+.hwrap .nav-dd-panel a{color:#E9E5DE!important}
+.hwrap .nav-dd-panel a:hover,.hwrap .nav-dd-panel a[aria-current=page]{background:#2A2A2E}
 .muted{color:var(--mut)}.small{font-size:14px}
 .narrow{max-width:760px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
@@ -183,10 +198,18 @@ button.btn{cursor:pointer;font-family:Inter}
 @media(max-width:900px){
  .wrap,.phero{padding-left:20px;padding-right:20px}.phero{padding-top:44px}.phero h1{font-size:46px}
  .menu-btn{display:block}
- .links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);padding:8px 20px 16px;border-bottom:1px solid var(--line);box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
+ .nav{position:relative;z-index:8}
+ .links{display:none;position:absolute;top:64px;left:0;right:0;z-index:8;flex-direction:column;align-items:stretch;gap:0;background:var(--bg);padding:8px 20px 16px;border-bottom:1px solid var(--line);box-shadow:0 20px 40px -20px rgba(0,0,0,.25)}
  .links.open{display:flex}.links.open a:not(.btn){display:block;padding:12px 0;border-top:1px solid var(--line);color:var(--ink)}
  .links.open a.btn{margin-top:10px;text-align:center}
  .hwrap .links{background:#17171A;border-color:#2A2A2E}.hwrap .links.open a:not(.btn){color:#E9E5DE;border-color:#2A2A2E}
+ .links.open .nav-dd{display:block;width:100%}
+ .links.open .nav-dd-btn{display:block;width:100%;text-align:left;padding:12px 0 4px;pointer-events:none;font-weight:600;color:var(--ink);cursor:default}
+ .links.open .nav-dd-btn::after{display:none}
+ .links.open .nav-dd-panel{display:block!important;position:static;transform:none;left:auto;min-width:0;border:0;box-shadow:none;background:transparent;padding:0 0 4px 12px}
+ .links.open .nav-dd-panel a{padding:10px 0;border-radius:0}
+ .hwrap .links.open .nav-dd-btn{color:#E9E5DE}
+ .hwrap .links.open .nav-dd-panel{background:transparent}
  .nav{height:64px}
  /* mobile screenshots: stack full width, flat, readable (designer note) */
  .hwrap .stage.v3 .main,.hwrap .stage.v3 .float{transform:none;width:100%;margin:0}

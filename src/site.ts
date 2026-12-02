@@ -2,6 +2,7 @@
 export const APP_BASE_URL = ((import.meta.env.PUBLIC_APP_BASE_URL as string | undefined) || 'https://app.oktopress.com').replace(/\/$/, '');
 export const SITE = { url: 'https://www.oktopress.com', name: 'OKtoPress', app: APP_BASE_URL, checker: APP_BASE_URL,
   login: APP_BASE_URL + '/login', signup: APP_BASE_URL + '/signup',
+  demo: APP_BASE_URL + '/c/demo',
   description: 'OKtoPress turns your print shop website into a quote machine: art checks, leads, quotes, signed proof approvals and deposits, alongside your existing shop software.' };
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { TAGS, TAG_SLUGS, RESERVED_SLUGS, TOOLS, type TagSlug, type ToolSlug } from './taxonomy';
