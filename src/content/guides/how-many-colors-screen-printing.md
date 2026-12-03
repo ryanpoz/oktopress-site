@@ -8,7 +8,7 @@ updatedDate: 2026-12-03
 draft: false
 pillar: true
 startHereOrder: 2
-relatedTools: [dpi-checker]
+relatedTools: [dpi-checker, screen-print-color-counter]
 cover:
   src: /images/guides/covers/how-many-colors-screen-printing.webp
   alt: "A 2-color logo split into one screen per ink, plus a white underbase screen printed first on a dark shirt."
@@ -47,6 +47,8 @@ sources:
 
 **[Count my colors for free →](/dpi-checker?src=how-many-colors-screen-printing)** It's an estimate, and your shop confirms the final ink count on your proof.
 
+<!-- NEW TOOL SLOT: /screen-print-color-counter (planned; 404 today). Interim: the checker above. -->
+
 ## How many colors is my logo for screen printing?
 
 Your logo has as many colors as it has separate solid inks. Screen printing prints one color at a time, so a multi-color design uses several screens.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> Most commercial T-shirt prints use a small number of solid "spot" colors, typically one to four.<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>
@@ -65,6 +67,8 @@ To count yours:
 ## Why does color count change the price?
 
 Each color needs its own screen and its own pass on the press, so more colors means more setup.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> In printing generally, cost and complexity go up as you add more spot colors.<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a></sup> That's why many shops price screen printing by the number of colors. Every shop prices differently, so ask yours how it charges.
+
+For what drives a quote — with no dollar figures, because shops set their own prices — see [How much does screen printing cost?](/guides/how-much-does-screen-printing-cost?src=how-many-colors-screen-printing).
 
 <figure class="gfig"><img src="/images/guides/screens-setup.svg" width="960" height="556" alt="A 2-color logo needs 2 screens on a white shirt and 3 on a dark shirt. Each extra screen adds set-up: a screen to coat and expose, a press spot to line up, ink, a print pass on every shirt, and clean-up." loading="lazy" decoding="async"><figcaption>What each extra color adds. Prices vary by shop.</figcaption></figure>
 
@@ -94,6 +98,8 @@ The OKtoPress checker is built for this. It lists every color it finds. Then it 
 
 Yes, if white ink is printed. White in your design counts as an ink. On dark shirts, an underbase is a layer of ink, usually white or another light color, printed first so the top colors look bright. It's often an extra color that customers don't plan for.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
 
+For more on underbases, see [Does white count as a color? Underbase on dark shirts](/guides/screen-printing-underbase?src=how-many-colors-screen-printing).
+
 If the white in your file is just background, and you want the shirt to show through, it isn't printed and doesn't count. Tell your shop which parts should be bare shirt.
 
 How the checker handles it: in PNG and JPG files, a plain white background is removed and doesn't count, but white inside the art does. In vector files (SVG, PDF), white shapes count as an ink, because the checker can't tell whether you meant them as background.<sup class="cite"><a href="#source-7" aria-label="Source 7">7</a></sup>
@@ -104,6 +110,8 @@ Then a color count doesn't really apply, because the design is printed with dots
 
 - **CMYK process:** cyan, magenta, yellow and black dots. Best on light shirts.
 - **Simulated process:** a set of spot inks (such as white, black, red, green, blue and gold) that build up a full-color look. Best on dark shirts.
+
+For how those layers are made, see [Screen printing color separation explained](/guides/screen-printing-color-separation?src=how-many-colors-screen-printing).
 
 For a short run of a full-color design, DTF can be another option. Ask your shop. The OKtoPress checker flags files that look like photos or gradients. It says they need halftones or DTF instead of giving you a misleading ink count.<sup class="cite"><a href="#source-7" aria-label="Source 7">7</a></sup>
 
