@@ -6,13 +6,13 @@ import { getGuides, startHere, TOOLS, SITE } from '../../site';
 import { collectionLd, crumbsLd } from '../../lib/schema';
 const guides = await getGuides();
 const pillars = startHere(guides);
-const intro = "Practical guides on checking art for print, counting screen-print colors and putting a quote form on your shop's website. Written for shop owners and the customers who send them art.";
+const intro = "Practical guides on checking art for print, counting screen-print colors, pricing embroidery, and putting a quote form on your shop's website. Written for shop owners and the customers who send them art.";
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Guides', href: '/guides' }];
 const listed = [...pillars, ...guides];
 const ld = [collectionLd('OKtoPress guides', SITE.url + '/guides', intro, listed.map((g) => ({ name: g.data.title, url: `/guides/${g.id}` }))), crumbsLd(crumbs)];
 const liveTools = Object.entries(TOOLS).filter(([, t]) => t.live);
 ---
-<Base title="Guides: print-ready art, colors and quoting" description="Guides for print shops and their customers: checking art DPI, counting screen-print colors, and putting a quote form on your website." jsonld={ld}>
+<Base title="Guides: print-ready art, colors, embroidery and quoting" description="Guides for print shops and their customers: checking art DPI, counting screen-print colors, pricing embroidery, and putting a quote form on your website." jsonld={ld}>
 <div class="wrap guides">
   <Crumbs items={crumbs} />
   <h1>Guides</h1>

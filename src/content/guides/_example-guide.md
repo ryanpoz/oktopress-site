@@ -1,7 +1,7 @@
 ---
 # EXAMPLE GUIDE (ignored: files starting with "_" are not built). Copy to src/content/guides/your-slug.md.
 type: guide            # or: article (shorter piece, quieter card)
-tag: art-and-dpi       # art-and-dpi | colors-and-screen-printing | embroidery | dtf | quoting-and-running-a-shop
+tag: art-and-dpi       # art-and-dpi | colors-and-screen-printing | embroidery | placement | dtf | quoting-and-running-a-shop
 title: "What DPI do you need for a shirt print?"   # "color" in titles; keep it under 60 characters
 summary: "One line for the card and the meta description."
 pubDate: 2026-11-27
