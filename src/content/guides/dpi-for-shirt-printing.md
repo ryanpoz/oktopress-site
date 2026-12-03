@@ -4,6 +4,7 @@ tag: art-and-dpi
 title: "What DPI Do You Need for a Shirt Print? (Pixel Chart)"
 summary: "Use 300 DPI at the printed size. A 12 in full-front print needs 3,600 px across; a 4 in chest logo needs 1,200 px. Pixel chart and free checker."
 pubDate: 2026-11-27
+updatedDate: 2026-12-03
 draft: false
 pillar: true
 startHereOrder: 1
@@ -25,28 +26,38 @@ faqs:
     a: "Divide the pixel width by 300. A 1,500 px wide image prints sharp up to 5 inches wide."
   - q: "Does a vector file need a set DPI or colour mode for a shirt?"
     a: "It doesn't need a DPI, because vector art scales to any size. Your shop will still check its colors and may ask for brand color numbers."
+  - q: "What size should a DTF transfer be?"
+    a: "The same size as the print it becomes on the shirt. Choose the width by placement (about 3.5 inches for a left chest, 11 to 12 inches for an adult full front), and check the file has 300 DPI at that size. See DTF transfer sizes for shirts."
 sources:
-  - text: "Wikipedia, \"Pixel density\" (pixels = inches × PPI; 300 ppi for print; a 1,920 px image at 48 in is only 40 ppi). Read 2026-11-27."
+  - text: "Wikipedia, \"Pixel density\" (pixels = inches × PPI; 300 ppi for print; a 1,920 px image at 48 in is only 40 ppi). Reopened 2026-12-03."
     url: "https://en.wikipedia.org/wiki/Pixels_per_inch"
-  - text: "Wikipedia, \"Vector graphics\" (images made of geometric shapes, not pixels). Read 2026-11-27."
+  - text: "Wikipedia, \"Vector graphics\" (images made of geometric shapes, not pixels). Reopened 2026-12-03."
     url: "https://en.wikipedia.org/wiki/Vector_graphics"
-  - text: "OKtoPress live checker page and app (green/amber/red, largest size at 300 DPI, vector message, PDF embedded-image DPI, DTF checks) and the checker app. Read 2026-11-27."
+  - text: "OKtoPress live checker page and app (green/amber/red, largest size at 300 DPI, vector message, PDF embedded-image DPI, DTF checks including soft shadows, lines under 0.5 mm, CMYK color mode, missing transparent background). Reopened 2026-12-03."
     url: "https://www.oktopress.com/dpi-checker"
-  - text: "W3C, \"PNG Specification (Third Edition)\" (optional pHYs pixel size; alpha channel for transparency). Read 2026-11-27."
+  - text: "W3C, \"PNG Specification (Third Edition)\" (optional pHYs pixel size; alpha channel for transparency). Reopened 2026-12-03."
     url: "https://www.w3.org/TR/png-3/"
-  - text: "Wikipedia, \"Image scaling\" (vectors scale with no loss of quality; upscaling has to generate new pixels). Read 2026-11-27."
+  - text: "Wikipedia, \"Image scaling\" (vectors scale with no loss of quality; upscaling has to generate new pixels). Reopened 2026-12-03."
     url: "https://en.wikipedia.org/wiki/Image_scaling"
-  - text: "Adobe, \"Set image size and resolution\" in Photoshop (Resample adds or removes pixels; last updated Feb 23, 2026). Read 2026-11-27."
+  - text: "Adobe, \"Set image size and resolution\" in Photoshop (Resample adds or removes pixels; last updated Feb 23, 2026). Reopened 2026-12-03."
     url: "https://helpx.adobe.com/photoshop/using/image-size-resolution.html"
-  - text: "Wikipedia, \"Spot color\" (Pantone; spot colors used for brand identity). Read 2026-11-27."
+  - text: "Wikipedia, \"Spot color\" (Pantone; spot colors used for brand identity). Reopened 2026-12-03."
     url: "https://en.wikipedia.org/wiki/Spot_color"
-  - text: "Stahls', \"The Ultimate Guide to Design Placement\" (T-shirts: adult centered design 11 in × 11 in, youth 10.5 and 8.5 in, left chest 3.5 in, full front and full back max imprint area 12 in × 14 in, sleeve 3.5 in). Read 2026-11-27."
+  - text: "Stahls', \"The Ultimate Guide to Design Size & Placement\" (T-shirts: adult centered design 11 in × 11 in, 3–3.5 in down from the collar; youth centered 10.5 and 8.5 in; left chest/pocket size 3.5 in, placement 5.5–8 in down from the left shoulder seam and 4–6 in over from the center; full front and full back max imprint area 12 in × 14 in; left/right sleeve imprint area 3.5 in × 3.5 in). Reopened 2026-12-03."
     url: "https://assets.stahls.com/stahls/content/pdf/ebooks/Design-Placement-Guide-Links-20160929.pdf"
-  - text: "Jacelyn Wedman, \"A Guide to Industry Standard for Screen Print Placements and Dimensions\", ScreenPrinting.com (Ryonet), April 10, 2024 (left chest 2.5–5 in, many printers prefer 3–3.5 in; center chest 6–10 in; full front 12 in wide; full back 10–14 in; sleeve 1–4 in). Read 2026-11-27."
+  - text: "Jacelyn Wedman, \"A Guide to Industry Standard for Screen Print Placements and Dimensions\", ScreenPrinting.com (Ryonet), April 10, 2024 (left chest 2.5–5 in, many printers prefer 3–3.5 in and keep it under 4 in; center of the design about 3.5 in from the center of the shirt; center chest 6–10 in; full front 12 in wide; full back 10–14 in; sleeve 1–4 in). Reopened 2026-12-03."
     url: "https://www.screenprinting.com/blogs/news/a-guide-to-industry-standard-for-screen-print-placements-and-dimensions"
+  - text: "Stahls', \"Design Placement Tips\" (T-shirts: 7.5–9 in from the shoulder's left seam and 4–6 in from the center; described as guidelines, to be adjusted for the type and size of the garment). Read 2026-12-03."
+    url: "https://www.stahls.com/design-placement-tips"
+  - text: "Robb Cummings, \"T-Shirt Design Placement Guide: Your Easy Reference For Industry Standard Layouts\", ScreenPrinting.com (Ryonet), June 12, 2026 (left chest: 2.5–3 in down from the collar to the center of the graphic, 3.5–4 in from the center seam, standard size 3.5 × 2 in and maximum width up to 4.5 in; full front 11 × 11 in standard, up to 12 in wide, 3 in down from the collar; full back 12 × 14 in standard, 3–4 in down from the collar line; short sleeve 2.5 × 1 in, centered, about 1 in above the bottom hem; long sleeve up to 2.5 in wide × 14 in long, stopping about 3.5 in above the cuff). Read 2026-12-03."
+    url: "https://www.screenprinting.com/blogs/news/t-shirt-design-placement-guide-your-easy-reference-for-industry-standard-layouts"
+  - text: "Wikipedia, \"Direct-to-film printing\" (design is printed on a film, then heat-pressed onto the garment; CMYK on PET film with a white-ink backing and adhesive powder). Read 2026-12-03."
+    url: "https://en.wikipedia.org/wiki/Direct-to-film_printing"
 ---
 
 **[Check my file at my print size →](/dpi-checker?src=dpi-for-shirt-printing)** Free, no sign-up. It's an estimate, and your shop confirms on the proof.
+
+<!-- NEW TOOL SLOT: /t-shirt-print-size-guide (planned; 404 today). Keep the Related-tools "Coming" label until it's live. Interim: this checker and /pixels-to-inches?src=dpi-for-shirt-printing. -->
 
 | Quick answer | |
 |---|---|
@@ -62,7 +73,7 @@ You need 300 DPI at the final print size, whether the shirt is screen printed or
 
 The key words are "at print size." The DPI number saved in your file doesn't change how it prints. A PNG can store an intended pixel size, but that part is optional, and if it's missing the physical size isn't set at all.<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a></sup> Only the pixels count.
 
-<figure class="gfig"><img src="/images/guides/dpi-comparison.svg" width="960" height="430" alt="The same logo printed 4 inches wide from files with 72, 150 and 300 DPI at print size: jagged, slightly soft, and sharp." loading="lazy" decoding="async"><figcaption>A made-up logo rasterized at 288, 600 and 1,200 px, then enlarged to a 4 in print with standard resampling.</figcaption></figure>
+[[FIG dpi-comparison]]
 
 ## How many pixels is that for my print size?
 
@@ -90,20 +101,40 @@ Check the height the same way if your design is tall and narrow. For any other s
 
 A left-chest logo is usually about 3.5 inches wide and an adult full-front print about 11 to 12 inches, according to published placement guides from two garment-decoration suppliers.<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-9" aria-label="Source 9">9</a></sup> Sizes still vary by shop, shirt size and design, so treat these as starting points and confirm with your shop.
 
-| Placement | Typical width (supplier guides) | Plan for, at 300 DPI |
-|---|---|---|
-| Left chest | 3.5 in<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup>; 3 to 3.5 in is common, under 4 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup> | 1,050 px (3.5 in) |
-| Center chest | 6 to 10 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup> | 3,000 px (10 in) |
-| Adult full front | 11 in<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup>; 12 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup> | 3,600 px (12 in) |
-| Youth full front | 8.5 to 10.5 in, by youth size<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup> | 3,150 px (10.5 in) |
-| Full back | 10 to 14 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup>; 12 in max area<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup> | 4,200 px (14 in) |
-| Sleeve | 1 to 4 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup>; 3.5 in area<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup> | 1,200 px (4 in) |
+| Placement | Typical width (supplier guides) | Starting position (sourced) | Plan for, at 300 DPI |
+|---|---|---|---|
+| Left chest | 3.5 in<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup>; 3 to 3.5 in is common, under 4 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup> | **Stahls':** 4–6 in from the center; 5.5–8 in down from the left shoulder seam (2016 guide) or 7.5–9 in (current tips).<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-10" aria-label="Source 10">10</a></sup><br>**ScreenPrinting.com:** 3.5–4 in from the center seam and 2.5–3 in down from the collar, to the center of the design.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup> | 1,050 px (3.5 in) |
+| Center chest | 6 to 10 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup> | **Stahls'** (centered designs): adult 3–3.5 in down from the collar.<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup><br>**ScreenPrinting.com:** 2.5–3 in down from the collar.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup> | 3,000 px (10 in) |
+| Adult full front | 11 in<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup>; 12 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup> | **Stahls'** (centered designs): 3–3.5 in down from the collar.<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup><br>**ScreenPrinting.com:** 3 in down from the collar.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup> | 3,600 px (12 in) |
+| Youth full front | 8.5 to 10.5 in, by youth size<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup> | **Stahls':** youth 2–3 in down from the collar.<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup><br>**ScreenPrinting.com:** about 2–2.5 in from the collar, to the top of the design.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup> | 3,150 px (10.5 in) |
+| Full back | 10 to 14 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup>; 12 in max area<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup> | **ScreenPrinting.com:** 3–4 in down from the collar line.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup><br>No sourced Stahls' T-shirt back position was opened, so none is listed. | 4,200 px (14 in) |
+| Sleeve | 1 to 4 in<sup class="cite"><a href="#source-9" aria-label="Source 9">9</a></sup>; 3.5 in area<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a></sup> | **ScreenPrinting.com:** short sleeve centered, about 1 in above the bottom hem; long sleeve stops about 3.5 in above the cuff.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup><br>No sourced Stahls' T-shirt sleeve position was opened, so none is listed. | 1,200 px (4 in) |
 
-The last column is the biggest typical width times 300, so a file that size covers the whole range.
+The last column is the biggest typical width times 300, so a file that size covers the whole range. The position column lists only sourced starting points, labelled by measurement system, and is not a single standard. Confirm with your shop.
 
-<figure class="gfig"><img src="/images/guides/shirt-placement.svg" width="960" height="630" alt="Typical shirt print widths from supplier guides: left chest about 3.5 inches (1,050 px), adult full front 11 to 12 inches (up to 3,600 px), full back 10 to 14 inches (up to 4,200 px), at 300 DPI." loading="lazy" decoding="async"><figcaption>Typical widths from Stahls’ and ScreenPrinting.com placement guides. Pixels are width × 300.</figcaption></figure>
+[[FIG shirt-placement]]
+
+Width is only half of placement. The two supplier systems do not measure from the same point, so both are shown in the table rather than combined into one offset. For the left-chest comparison in more detail, see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dpi-for-shirt-printing). For back and sleeve, see [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dpi-for-shirt-printing).<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-10" aria-label="Source 10">10</a>, <a href="#source-11" aria-label="Source 11">11</a></sup>
 
 If you don't know the width yet, plan for the biggest size you might want. A file that's sharp at 12 inches is also sharp at 4 inches. It doesn't work the other way round.<sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
+
+> **Run a print shop? Put this size chart and the art checker on your own website.** → [Start free](/for-shops?src=dpi-for-shirt-printing)
+>
+> Let customers pick a size and see a price range on the spot. Try Pro free for 30 days ($39/month after the trial; the trial needs a card).
+
+## What size should a DTF transfer be?
+
+The transfer should be the size of the print it becomes on the shirt.<sup class="cite"><a href="#source-12" aria-label="Source 12">12</a></sup>
+
+Direct-to-film printing puts the design on a film, then heat-presses that film onto the garment, so you pick a transfer size the same way you pick a print size: by placement. A left-chest transfer is usually about 3.5 inches wide; an adult full-front is about 11 to 12 inches. Check that the file has 300 DPI at that size, then see [DTF transfer sizes for shirts](/guides/dtf-transfer-sizes?src=dpi-for-shirt-printing) for the full table. In the [free art checker](/dpi-checker?src=dpi-for-shirt-printing), pick DTF and type the transfer width.<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-9" aria-label="Source 9">9</a>, <a href="#source-1" aria-label="Source 1">1</a></sup>
+
+<!-- NEW TOOL SLOT: /dtf-checker (DTF cluster; 404 today) and /t-shirt-print-size-guide. Interim: /dpi-checker?src=dpi-for-shirt-printing (pick DTF). -->
+
+## Where should a back or sleeve print go?
+
+A typical full-back print is 10 to 14 inches wide (a 12 × 14 inch maximum imprint area is also published), and a typical sleeve print is 1 to 4 inches, or a 3.5 inch imprint area, according to the same supplier guides as the table above.<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-9" aria-label="Source 9">9</a></sup>
+
+A 2026 equipment guide places a full-back print 3 to 4 inches down from the collar line, and a short-sleeve print centered on the sleeve about 1 inch above the bottom hem. See [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dpi-for-shirt-printing). Confirm the placement with your shop.<sup class="cite"><a href="#source-11" aria-label="Source 11">11</a></sup>
 
 ## Does a vector file need a DPI?
 

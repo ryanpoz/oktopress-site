@@ -59,6 +59,8 @@ That is the typical left-chest size in Stahls' placement guide. ScreenPrinting.c
 
 At 300 DPI, 3.5 inches needs 1,050 pixels across if you are sending a PNG or JPG rather than a vector (3.5 × 300).
 
+For starting positions from the collar or shoulder seam, and the same width in more detail, see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=embroidery-placement-and-logo-sizes).
+
 ## How big can a hat logo be?
 
 The limit is the hoop's stitching area, not a single published “hat logo size.”<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a>, <a href="#source-5" aria-label="Source 5">5</a></sup>
