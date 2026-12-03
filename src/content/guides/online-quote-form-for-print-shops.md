@@ -28,7 +28,7 @@ faqs:
     a: "Yes. There's a free plan with a quote request form, art check, unlimited leads and a lead inbox. Quote ($39/month) and Collect ($99/month) are coming soon. Prices are in USD."
 sources:
   - text: "OKtoPress, Features (art checker; leads with instant price range; your own questions and price rules, colors × quantity grid, screen fees, minimums; lead to quote in one click; revise and email a link; typed-name approvals with SHA-256 record; embed and styling). Read 2026-11-27."
-    url: "https://www.oktopress.com/features"
+    url: "https://www.oktopress.com/#features"
   - text: "OKtoPress, Pricing (USD plans: Free $0; Quote $39/month and Collect $99/month, both coming soon; flat price, no per-quote fees; export anytime). Read 2026-11-29."
     url: "https://www.oktopress.com/pricing"
   - text: "Google Ads monthly search volume, US, via DataForSEO (Treg), pulled 2026-11-27: \"t shirt quote\" 1,000; \"quote request form\" 480."
@@ -41,10 +41,10 @@ sources:
   - text: "OKtoPress, Privacy. Read 2026-11-29."
     url: "https://www.oktopress.com/privacy"
   - text: "OKtoPress, How it works (3 steps, no card needed, starter price grid, works alongside your shop software). Read 2026-11-27."
-    url: "https://www.oktopress.com/how-it-works"
+    url: "https://www.oktopress.com/"
 ---
 
-**[Put a quote form on my site →](/for-shops?src=online-quote-form)** · [See how quotes work](/features?src=online-quote-form#quotes)
+**[Put a quote form on my site →](/for-shops?src=online-quote-form)** · [See how quotes work](/?src=online-quote-form#quote)
 
 <figure class="gfig"><picture><source media="(max-width: 640px)" srcset="/images/guides/quote-machine-flow-tall.svg" width="600" height="1000"><img src="/images/guides/quote-machine-flow.svg" width="960" height="400" alt="Quote Machine flow: the customer uploads art, gets an art check, adds contact details and sees a price range or sends a quote request; the shop gets the lead, sends a quote link and receives a signed approval." loading="lazy" decoding="async"></picture><figcaption>Customer steps (white) and your steps (dark).</figcaption></figure>
 

@@ -9,8 +9,7 @@ const { dark = false } = Astro.props;
   <a class="logo" href="/" aria-label="OKtoPress home"><img src={dark ? '/brand/icon-dark-white.svg' : '/brand/okp-icon-mono.svg'} alt="" width="28" height="28">OKtoPress</a>
   <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mainnav" onclick="var n=document.getElementById('mainnav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span><span></span></button>
   <nav class="links" aria-label="Main" id="mainnav">
-    <a href="/features" aria-current={cur('/features')}>Features</a>
-    <a href="/how-it-works" aria-current={cur('/how-it-works')}>How it works</a>
+    <a href={SITE.demo}>Example</a>
     <a href="/pricing" aria-current={cur('/pricing')}>Pricing</a>
     <div class="nav-dd">
       <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="toolsmenu" aria-current={toolsOn ? 'true' : undefined}>Tools &amp; guides</button>

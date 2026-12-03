@@ -6,10 +6,12 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
 const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'OKtoPress', url: SITE.url };
 const f = (n: string) => `/images/features/${n}.webp`;
 const feats = [
-  { k: '01 / Art checker', t: 'Art checker', p: 'DPI at print size, ink colour count and low-res warnings, with a report your customer can read.', src: f('art-checker-report'), alt: 'Art check report for shirt-design.jpg showing a 33.3 DPI low-resolution warning at 12 inches and a 2-colour ink estimate. Example data for illustration' },
-  { k: '02 / Lead generation', t: 'Lead generation', p: 'Customers leave their details to see an instant price range. You get an alert, a Leads list and CSV export.', src: f('lead-gen-price-range-usd'), alt: 'Customer sees an estimate of $505 to $620 USD, about $10.52 to $12.92 each, for 48 tees screen printed with 2 colors on the front, for Example Print Co. (demo). Example data for illustration' },
-  { k: '03 / Quote generation', t: 'Quote generation', p: 'Your questions and your price rules. Turn a lead into a quote in one click and email the customer a link.', src: f('quote-editor'), alt: 'Quote editor for Example Print Co. with line items, setup fees, tax and turnaround date. Example data for illustration' },
-  { k: '04 / Approvals', t: 'Approvals', p: 'Customers approve by typed name. You keep a timestamped, tamper-evident record for proof disputes.', src: f('approvals-typed-name-record'), alt: 'Customer approves by typing their name, beside the shop’s timestamped approval record. Example data for illustration' },
+  { id: 'lead-form', k: '01 / Lead form', t: 'Lead form', p: 'Optimized for print shops.', src: f('lead-form'), w: 1600, h: 1000, alt: 'Lead form for Example Print Co. (demo): Get an instant estimate, step 1 of 6, choosing what to print. Demo banner and example prices notice. Example data for illustration.' },
+  { id: 'art-check', k: '02 / Art check', t: 'Art check', p: 'Make sure the art fits the print.', src: f('art-check'), w: 1600, h: 1000, alt: 'Art check for Example Print Co. (demo): Looks good, vector art is sharp at any size, 2 ink colours, print size 12 by 6 inches. Example data for illustration.' },
+  { id: 'instant-estimate', k: '03 / Instant estimate', t: 'Instant estimate', p: 'Quick feedback for customers.', src: f('instant-estimate'), w: 1600, h: 1000, alt: 'Instant estimate for Example Print Co. (demo): 505 to 620 USD for 48 screen-printed t-shirts, with notices that these are example prices and an estimate, not a final quote. Example data for illustration.' },
+  { id: 'quote', k: '04 / Quote', t: 'Quote', p: 'Fast, accurate quotes.', src: f('quote-draft'), w: 1600, h: 1000, alt: 'Quote editor for Example Print Co.: draft revision 1, customer details and line items in CAD. Example data for illustration.' },
+  { id: 'approval', k: '05 / Approval + deposit', t: 'Approval + deposit', p: 'Signed approval and a deposit.', src: f('approval-proof'), w: 1600, h: 1100, alt: 'Customer approval for an Example Print Co. quote: proof artwork, placement and print size, and the Approve box with a typed name and I approve this proof and quote. Example data for illustration.' },
+  { id: 'get-paid', k: '06 / Get paid', t: 'Get paid', p: 'Collect payment when the job is done.', src: f('jobs-list'), w: 1600, h: 1000, alt: 'Jobs list for Example Print Co. (demo), including approved and done jobs. Example data for illustration.' },
 ];
 ---
 <Base home title="OKtoPress: Turn your website into a quote machine" jsonld={[org, web]}>
@@ -18,22 +20,11 @@ const feats = [
   <p class="lede">Customers upload art, get it checked and see a price range. You get the lead, send the quote and collect a signed approval, all from one line of code on your site.</p>
   <div class="ctas"><a class="btn lg" data-pass-src href={SITE.signup}>Start free</a><a class="btn ghost lg" href={SITE.demo}>See an example</a></div>
 </header>
-<section class="sec w"><p class="k">How it works</p><h2>Simplifying the lead generation and payments process.</h2>
-  <ol class="journey journey-6">
-    <li><span class="k">01</span><b>Lead form</b><span>Optimized for print shops</span></li>
-    <li><span class="k">02</span><b>Art check</b><span>Make sure the art fits the print</span></li>
-    <li><span class="k">03</span><b>Instant estimate</b><span>Quick feedback for customers</span></li>
-    <li><span class="k">04</span><b>Quote</b><span>Fast, accurate quotes</span></li>
-    <li><span class="k">05</span><b>Approval + deposit</b><span>Signed approval and a deposit</span></li>
-    <li><span class="k">06</span><b>Get paid</b><span>Collect payment when the job is done</span></li>
-  </ol>
-</section>
-<section class="sec w"><p class="k">Features</p><h2>Everything before the job starts.</h2>
-  {feats.map((x) => <article class="feat"><div class="ft"><p class="k">{x.k}</p><h3>{x.t}</h3><p>{x.p}</p></div><figure class="frame"><img src={x.src} width="1200" height="900" alt={x.alt} loading="lazy"></figure></article>)}
-  <div class="soon"><span class="badge">Coming soon</span><div><h3>Deposits</h3><p>Take a Stripe deposit when the customer approves.</p></div><a class="btn ghost" href="/features">See all features →</a></div>
+<section class="sec w" id="features"><p class="k">How it works</p><h2>Simplifying the lead generation and payments process.</h2>
+  {feats.map((x) => <article class="feat" id={x.id}><div class="ft"><p class="k">{x.k}</p><h3>{x.t}</h3><p>{x.p}</p></div><figure class="frame"><img src={x.src} width={x.w} height={x.h} alt={x.alt} loading="lazy"></figure></article>)}
 </section>
 <section class="sec dark"><div class="w two"><div><p class="k">Works alongside your shop software</p><h2>Not an all-in-one. The step before.</h2></div><div><p class="bp">OKtoPress isn't an all-in-one. Keep the shop software you already use for production, invoicing and inventory. OKtoPress owns the step before that: art upload, quote, signed proof and deposit, right on your own website.</p>
   <div class="flow"><div><span class="k">Before the job</span><b>OKtoPress</b><span>Art upload · quote · signed proof · deposit (soon)</span></div><span class="arrow">→</span><div class="muted"><span class="k">During the job</span><b>Your shop software</b><span>Production · invoicing · inventory</span></div></div></div></div></section>
-<section class="sec w"><p class="k">Setup</p><h2>Set up in 3 steps.</h2><Steps /><p style="margin-top:16px"><a href="/how-it-works">How it works →</a></p></section>
+<section class="sec w"><p class="k">Setup</p><h2>Set up in 3 steps.</h2><Steps /><p style="margin-top:16px"><a href="/#features">How it works →</a></p></section>
 <section class="sec w"><p class="k">Pricing</p><h2>Simple, flat pricing.</h2><div class="tiers"><div class="tier"><p class="k"></p><h2>Free</h2><p class="price">$0</p><p>Quote request form with art check, unlimited leads and a lead inbox.</p></div><div class="tier"><p class="k"><span class="badge">Coming soon</span></p><h2>Quote</h2><p class="price">$39 <small>/month</small></p><p>One-click quotes, signed approval and deposits on your Stripe.</p></div><div class="tier"><p class="k"><span class="badge">Coming soon</span></p><h2>Collect</h2><p class="price">$99 <small>/month</small></p><p>Final invoice, tax lines, suggested replies and shop nudges.</p></div></div><div class="ctas"><a class="btn lg" data-pass-src href={SITE.signup}>Start free</a><a class="btn ghost lg" href="/pricing">See pricing →</a></div></section>
 </Base>

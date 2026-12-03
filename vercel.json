@@ -3,12 +3,60 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/blog/tag/:path*", "destination": "/guides", "statusCode": 308 },
-    { "source": "/blog/tag/:path*/", "destination": "/guides", "statusCode": 308 },
-    { "source": "/blog/:path+", "destination": "/guides", "statusCode": 308 },
-    { "source": "/blog/:path+/", "destination": "/guides", "statusCode": 308 },
-    { "source": "/blog/", "destination": "/guides", "statusCode": 308 },
-    { "source": "/blog", "destination": "/guides", "statusCode": 308 },
-    { "source": "/sitemap.xml", "destination": "/sitemap-index.xml", "statusCode": 308 }
+    {
+      "source": "/blog/tag/:path*",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/tag/:path*/",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/:path+",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/:path+/",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog/",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/blog",
+      "destination": "/guides",
+      "statusCode": 308
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/sitemap-index.xml",
+      "statusCode": 308
+    },
+    {
+      "source": "/features",
+      "destination": "/#features",
+      "statusCode": 301
+    },
+    {
+      "source": "/features/",
+      "destination": "/#features",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-it-works/",
+      "destination": "/",
+      "statusCode": 301
+    }
   ]
 }

@@ -295,9 +295,6 @@ sup.cite{font-size:11px;line-height:0;margin-left:2px}sup.cite a{text-decoration
 .ghero{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);margin:18px 0 22px}
 @media(max-width:640px){.glist .gcard.has-cover{display:flex;flex-direction:column}.ghero{margin:12px 0 18px}}
 
-/* Homepage: 6-step how-it-works row. Compact hero when there is no product stage. */
-.journey-6{grid-template-columns:repeat(6,1fr)}
-@media(min-width:901px){.journey-6 b{white-space:normal}}
-@media(max-width:900px){.journey-6{grid-template-columns:1fr}}
+/* Compact homepage hero when there is no product stage. */
 .hwrap:not(:has(.stage)){padding-bottom:80px}
 .hwrap:not(:has(.stage)) .cmyk{display:none}
