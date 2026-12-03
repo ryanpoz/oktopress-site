@@ -294,3 +294,14 @@ sup.cite{font-size:11px;line-height:0;margin-left:2px}sup.cite a{text-decoration
 .glist .gcard.has-cover>:not(.gcover){grid-column:2}
 .ghero{display:block;width:100%;max-width:760px;height:auto;aspect-ratio:16/9;border-radius:14px;border:1px solid var(--line);margin:18px 0 22px}
 @media(max-width:640px){.glist .gcard.has-cover{display:flex;flex-direction:column}.ghero{margin:12px 0 18px}}
+
+/* Homepage: 5 value outcomes in the hero, 6-step how-it-works row */
+.specrow-5{grid-template-columns:repeat(5,1fr);max-width:1160px;width:100%}
+.journey-6{grid-template-columns:repeat(6,1fr)}
+@media(min-width:901px){.journey-6 b{white-space:normal}}
+@media(max-width:900px){
+  .specrow-5{grid-template-columns:1fr 1fr;max-width:100%}
+  .journey-6{grid-template-columns:1fr}
+  /* Lead form is centered in the frame; don't crop it to the right edge. */
+  .hwrap .stage.v3 .main img{object-position:50% 0}
+}
