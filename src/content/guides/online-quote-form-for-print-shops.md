@@ -4,6 +4,7 @@ tag: quoting-and-running-a-shop
 title: "Online Quote Form for Print Shops: What to Ask"
 summary: "What a print shop quote form should ask, instant price range vs request a quote, and how to check customer art before you price the job."
 pubDate: 2026-11-27
+updatedDate: 2026-12-03
 draft: false
 pillar: true
 startHereOrder: 5
@@ -25,11 +26,11 @@ faqs:
   - q: "What should a print shop quote form ask for?"
     a: "The art file, print method, product, quantity, print locations, and a name and email. Make everything else optional or leave it out."
   - q: "Is it free to try?"
-    a: "Yes. There's a free plan with a quote request form, art check, unlimited leads and a lead inbox. Pro ($39/month) and Business ($99/month) are coming soon. Prices are in USD."
+    a: "Yes. There's a Free plan at $0 with a quote request form, art check, unlimited leads and a lead inbox. Pro is $39/month with a 30-day free trial; the trial needs a card. Business is $99/month, coming later. Prices are in USD."
 sources:
   - text: "OKtoPress, Features (art checker; leads with instant price range; your own questions and price rules, colors × quantity grid, screen fees, minimums; lead to quote in one click; revise and email a link; typed-name approvals with SHA-256 record; embed and styling). Read 2026-11-27."
     url: "https://www.oktopress.com/#features"
-  - text: "OKtoPress, Pricing (USD plans: Free $0; Pro $39/month and Business $99/month, coming later for Business; flat price, no per-quote fees; export anytime). Read 2026-12-03."
+  - text: "OKtoPress, Pricing (USD plans: Free $0; Pro $39/month with a 30-day free trial that needs a card; Business $99/month, coming later; flat price, no per-quote fees; export anytime). Read 2026-12-03."
     url: "https://www.oktopress.com/pricing"
   - text: "Google Ads monthly search volume, US, via DataForSEO (Treg), pulled 2026-11-27: \"t shirt quote\" 1,000; \"quote request form\" 480."
   - text: "Kathryn Whitenton, \"Website Forms Usability: Top 10 Recommendations\", Nielsen Norman Group, May 1, 2016 (keep forms short; label optional fields; 78% vs 42% first-try success, citing Seckler et al., CHI 2014). Read 2026-11-27."
@@ -98,7 +99,7 @@ The art check runs first, so bad files show up before you price the job, not aft
 
 You see the same report with the lead. If the file is too small, you know before you've quoted a price you can't print.
 
-For embroidery, the Quote Machine can also show customers a stitch range, such as "About 5,000–8,000 stitches. Example Print Co. will confirm the exact count after setting up your design." (example). Hard-to-estimate art gets "needs a closer look" instead of a number. The stitch estimate is listed under Pro on the pricing page.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-5" aria-label="Source 5">5</a></sup>
+For embroidery, the free OKtoPress art checker can show a stitch range when the customer picks Embroidery, such as "About 5,000–8,000 stitches. Example Print Co. will confirm the exact count after setting up your design." (example). Hard-to-estimate art gets "needs a closer look" instead of a number. That estimate is not a Quote Machine feature and is not tied to a plan.<sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
 
 ## How do you get signed approval on the quote?
 
@@ -128,10 +129,10 @@ No. OKtoPress handles the step before the job: art upload, quote and signed proo
 
 ## What does it cost?
 
-There's a free plan. Pro and Business are a flat monthly price in USD with no per-quote fees; Business is coming later.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
+There's a Free plan at $0. Pro is $39/month with a 30-day free trial; the trial needs a card. Business is $99/month, coming later. Prices are in USD, with a flat monthly price and no per-quote fees.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
 
-| Plan | Price (USD) | What's included (live pricing page, 2026-11-29) |
+| Plan | Price (USD) | What's included (live pricing page, 2026-12-03) |
 |---|---|---|
 | Free | $0 | Quote request form with art check and garment preview, unlimited leads, lead inbox with statuses and Reply by email, new-lead email alerts, 1 user, free art checker |
-| Pro | $39/month | Coming soon: one-click quotes from your prices, timestamped approval with proof, size breakdown at approval, deposits on your own Stripe, 5 users |
-| Business | $99/month | Coming soon: final invoice and balance payment, tax lines, suggested replies, shop nudges, up to 10 users |
+| Pro | $39/month | 30-day free trial (the trial needs a card). Everything in Free, plus one-click quotes from your prices, dated approval with proof and Request a change, size breakdown at approval, quote expiry and polite decline, deposit at approval on your own Stripe account, your own branding, 5 users |
+| Business | $99/month | Coming later. Everything in Pro, plus final invoice (the approved quote minus the deposit), balance and full payments on the same Stripe account, full tax breakdown on the final invoice, CSV export, suggested emails you send with one press, shop nudges, up to 10 users |

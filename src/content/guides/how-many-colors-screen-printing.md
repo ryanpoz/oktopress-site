@@ -4,6 +4,7 @@ tag: colors-and-screen-printing
 title: "How Many Colors Is My Design for Screen Printing?"
 summary: "Each ink is its own screen. Count the solid colors in your logo, expect a white underbase on dark shirts, and preview it with fewer inks for free."
 pubDate: 2026-11-27
+updatedDate: 2026-12-03
 draft: false
 pillar: true
 startHereOrder: 2
@@ -44,7 +45,7 @@ sources:
     url: "https://www.printing.org/docs/default-source/default-document-library/journal/09-3-popular-garment-printing-techniques.pdf"
 ---
 
-**[Count my colors for free →](/dpi-checker?src=how-many-colors)** It's an estimate, and your shop confirms the final ink count on your proof.
+**[Count my colors for free →](/dpi-checker?src=how-many-colors-screen-printing)** It's an estimate, and your shop confirms the final ink count on your proof.
 
 ## How many colors is my logo for screen printing?
 
@@ -108,7 +109,7 @@ For a short run of a full-color design, DTF can be another option. Ask your shop
 
 ## How can I preview it with fewer inks?
 
-Upload a PNG, JPG or SVG to the [free checker](/dpi-checker?src=how-many-colors), then pick 1 to 6 inks. You'll see a preview next to your original, and you can download it as a PNG. It's labelled "Preview only — the shop confirms final separations on proof." There's no PDF preview yet.<sup class="cite"><a href="#source-7" aria-label="Source 7">7</a></sup>
+Upload a PNG, JPG or SVG to the [free checker](/dpi-checker?src=how-many-colors-screen-printing), then pick 1 to 6 inks. You'll see a preview next to your original, and you can download it as a PNG. It's labelled "Preview only — the shop confirms final separations on proof." There's no PDF preview yet.<sup class="cite"><a href="#source-7" aria-label="Source 7">7</a></sup>
 
 Ways to bring the count down:
 
