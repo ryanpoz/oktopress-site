@@ -20,7 +20,7 @@ export default defineConfig({
   integrations: [mdx(), sitemap({
     filter: (page) => {
       const p = new URL(page).pathname.replace(/\/$/, '');
-      if (p === '/404' || p === '/blog' || p.startsWith('/blog/') || p === '/features' || p === '/how-it-works' || drafts.has(p)) return false;
+      if (p === '/404' || p === '/blog' || p.startsWith('/blog/') || p === '/features' || p === '/how-it-works' || p === '/embed-test' || drafts.has(p)) return false;
       const m = p.match(/^\/guides\/([\w-]+)$/);
       if (m && TAG_SLUGS.includes(m[1])) return liveTags.has(m[1]);
       return true;
