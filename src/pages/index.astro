@@ -6,12 +6,24 @@ const org = { '@context': 'https://schema.org', '@type': 'Organization', name: '
 const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'OKtoPress', url: SITE.url };
 const f = (n: string) => `/images/features/${n}.webp`;
 const feats = [
-  { id: 'lead-form', k: '01 / Lead form', t: 'Lead form', p: 'Optimized for print shops.', src: f('lead-form'), w: 1600, h: 1000, alt: 'Lead form for Example Print Co. (demo): Get an instant estimate, step 1 of 6, choosing what to print. Demo banner and example prices notice. Example data for illustration.' },
-  { id: 'art-check', k: '02 / Art check', t: 'Art check', p: 'Make sure the art fits the print.', src: f('art-check'), w: 1600, h: 1000, alt: 'Art check for Example Print Co. (demo): Looks good, vector art is sharp at any size, 2 ink colours, print size 12 by 6 inches. Example data for illustration.' },
-  { id: 'instant-estimate', k: '03 / Instant estimate', t: 'Instant estimate', p: 'Quick feedback for customers.', src: f('instant-estimate'), w: 1600, h: 1000, alt: 'Instant estimate for Example Print Co. (demo): 505 to 620 USD for 48 screen-printed t-shirts, with notices that these are example prices and an estimate, not a final quote. Example data for illustration.' },
-  { id: 'quote', k: '04 / Quote', t: 'Quote', p: 'Fast, accurate quotes.', src: f('quote-draft'), w: 1600, h: 1000, alt: 'Quote editor for Example Print Co. (demo): draft revision 1 for Riley Chen, 48 T-shirts, screen print, 1-colour front at $10.10, with a live Try a price sidebar showing a $455–$565 customer range. Example data for illustration.' },
-  { id: 'approval', k: '05 / Approval + deposit', t: 'Approval + deposit', p: 'Signed approval and a deposit.', src: f('approval-proof'), w: 1600, h: 1100, alt: 'Customer approval for an Example Print Co. quote: proof artwork, placement and print size, and the Approve box with a typed name and I approve this proof and quote. Example data for illustration.' },
-  { id: 'get-paid', k: '06 / Get paid', t: 'Get paid', p: 'Collect payment when the job is done.', src: f('jobs-list'), w: 1600, h: 1000, alt: 'Jobs list for Example Print Co. (demo), including approved and done jobs. Example data for illustration.' },
+  { id: 'lead-form', k: '01 / Lead form', t: 'Lead form', p: 'Optimized for print shops.',
+    b: 'Embed the form on your own website. Customers tell you what they want, and you get the lead with the details already filled in.',
+    src: f('lead-form'), w: 1600, h: 1000, alt: 'Lead form for Example Print Co. (demo): Get an instant estimate, step 1 of 6, choosing what to print. Demo banner and example prices notice. Example data for illustration.' },
+  { id: 'art-check', k: '02 / Art check', t: 'Art check', p: 'Make sure the art fits the print.',
+    b: 'The check looks at DPI at the print size and counts the ink colours, so you catch a soft file or a colour surprise before you quote.',
+    src: f('art-check'), w: 1600, h: 1000, alt: 'Art check for Example Print Co. (demo): Looks good, vector art is sharp at any size, 2 ink colours, print size 12 by 6 inches. Example data for illustration.' },
+  { id: 'instant-estimate', k: '03 / Instant estimate', t: 'Instant estimate', p: 'Quick feedback for customers.',
+    b: "They see a price range based on your pricing, right in the form. It's an estimate, not a quote, and it cuts the back-and-forth on price.",
+    src: f('instant-estimate'), w: 1600, h: 1000, alt: 'Instant estimate for Example Print Co. (demo): 505 to 620 USD for 48 screen-printed t-shirts, with notices that these are example prices and an estimate, not a final quote. Example data for illustration.' },
+  { id: 'quote', k: '04 / Quote', t: 'Quote', p: 'Fast, accurate quotes.',
+    b: 'Build the quote from the prices you already set. Line items and setup fees come from your price sheet, ready to send.',
+    src: f('quote-draft'), w: 1600, h: 1000, alt: 'Quote editor for Example Print Co. (demo): draft revision 1 for Riley Chen, 48 T-shirts, screen print, 1-colour front at $10.10, with a live Try a price sidebar showing a $455–$565 customer range. Example data for illustration.' },
+  { id: 'approval', k: '05 / Approval + deposit', t: 'Approval + deposit', p: 'Signed approval and a deposit.',
+    b: 'Customers type their name to approve the proof. You get a signed, timestamped record of the art, placement, size and colours they agreed to.',
+    src: f('approval-proof'), w: 1600, h: 1100, alt: 'Customer approval for an Example Print Co. quote: proof artwork, placement and print size, and the Approve box with a typed name and I approve this proof and quote. Example data for illustration.' },
+  { id: 'get-paid', k: '06 / Get paid', t: 'Get paid', p: 'Collect payment when the job is done.',
+    b: 'Every lead, quote and approval sits in one Jobs list, so you can see what needs you and follow the job through.',
+    src: f('jobs-list'), w: 1600, h: 1000, alt: 'Jobs list for Example Print Co. (demo), including approved and done jobs. Example data for illustration.' },
 ];
 ---
 <Base home title="OKtoPress: Turn your website into a quote machine" jsonld={[org, web]}>
@@ -21,7 +33,7 @@ const feats = [
   <div class="ctas"><a class="btn lg" data-pass-src href={SITE.signup}>Start free</a><a class="btn ghost lg" href={SITE.demo}>See an example</a></div>
 </header>
 <section class="sec w" id="features"><p class="k">How it works</p><h2>Simplifying the lead generation and payments process.</h2>
-  {feats.map((x) => <article class="feat" id={x.id}><div class="ft"><p class="k">{x.k}</p><h3>{x.t}</h3><p>{x.p}</p></div><figure class="frame"><img src={x.src} width={x.w} height={x.h} alt={x.alt} loading="lazy"></figure></article>)}
+  {feats.map((x) => <article class="feat" id={x.id}><div class="ft"><p class="k">{x.k}</p><h3>{x.t}</h3><p class="sub">{x.p}</p><p class="more">{x.b}</p></div><figure class="frame"><img src={x.src} width={x.w} height={x.h} alt={x.alt} loading="lazy"></figure></article>)}
 </section>
 <section class="sec dark"><div class="w two"><div><p class="k">Works alongside your shop software</p><h2>Not an all-in-one. The step before.</h2></div><div><p class="bp">OKtoPress isn't an all-in-one. Keep the shop software you already use for production, invoicing and inventory. OKtoPress owns the step before that: art upload, quote, signed proof and deposit, right on your own website.</p>
   <div class="flow"><div><span class="k">Before the job</span><b>OKtoPress</b><span>Art upload · quote · signed proof · deposit (soon)</span></div><span class="arrow">→</span><div class="muted"><span class="k">During the job</span><b>Your shop software</b><span>Production · invoicing · inventory</span></div></div></div></div></section>
