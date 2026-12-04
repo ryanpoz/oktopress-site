@@ -14,7 +14,7 @@ export const RESERVED_SLUGS: readonly string[] = TAG_SLUGS;
 
 export const TOOL_SLUGS = ['dpi-checker', 'pixels-to-inches', 'embroidery-pricing-calculator', 'vector-checker', 't-shirt-print-size-guide', 'dtf-checker', 'screen-print-color-counter'] as const;
 export type ToolSlug = (typeof TOOL_SLUGS)[number];
-// live: a page exists in this build. Planned tools show as "Coming" with /dpi-checker as the interim link.
+// live: a page exists in this build. Planned tools stay in this list but are hidden from the hub and related-tools boxes until they are live.
 export const TOOLS: Record<ToolSlug, { name: string; blurb: string; live: boolean }> = {
   'dpi-checker': { name: 'Free DPI and ink color checker', blurb: 'Upload art and see its DPI at print size, ink colors and fixes.', live: true },
   'pixels-to-inches': { name: 'Pixels to inches calculator', blurb: 'How big your image can print at 300 or 150 DPI.', live: true },

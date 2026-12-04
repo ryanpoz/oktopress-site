@@ -32,7 +32,6 @@ const groups = GROUPS.map((g) => ({
 })).filter((g) => g.items.length);
 
 const liveTools = Object.entries(TOOLS).filter(([, t]) => t.live);
-const comingTools = Object.entries(TOOLS).filter(([, t]) => !t.live);
 
 const crumbs = [{ name: 'Home', href: '/' }, { name: 'Tools & guides', href: '/tools-and-guides' }];
 const listed = [
@@ -60,13 +59,6 @@ const ld = [
         </li>
       ))}
     </ul>
-    {comingTools.length > 0 && (
-      <ul class="thub-coming" aria-label="Tools coming later">
-        {comingTools.map(([, t]) => (
-          <li><span class="badge">Coming</span> {t.name}</li>
-        ))}
-      </ul>
-    )}
   </section>
 
   {groups.map((g) => (

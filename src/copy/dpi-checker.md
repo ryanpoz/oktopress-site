@@ -1,6 +1,6 @@
 Every result is an estimate. Your print shop confirms the final details on your proof.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
 
-> **Run a print shop? Put this on your site.** Give your customers this free art checker on your own website. → [Put the checker on my site](/for-shops?src=dpi-checker)
+> **Run a print shop? Put this on your site.** Give your customers this free art checker on your own website. → [Put the checker on my site](/?src=dpi-checker)
 
 ## How do I check my image's DPI at print size?
 

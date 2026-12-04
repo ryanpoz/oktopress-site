@@ -1,4 +1,4 @@
-> **Run a print shop? Put this on your site.** Give your customers a free art checker on your own website. → [Put the checker on my site](/for-shops?src=pixels-to-inches)
+> **Run a print shop? Put this on your site.** Give your customers a free art checker on your own website. → [Put the checker on my site](/?src=pixels-to-inches)
 
 ## How do I convert pixels to inches?
 

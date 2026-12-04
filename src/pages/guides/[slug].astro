@@ -39,7 +39,10 @@ if (props.kind === 'tag') {
   ld.push(crumbsLd(crumbs));
   const cta = d.cta ?? (d.tag === 'quoting-and-running-a-shop' || g.id === 'how-to-price-embroidery' ? 'shop' : 'customer');
   const related = all.filter((o) => o.id !== g.id).sort((a, b) => Number(b.data.tag === d.tag) - Number(a.data.tag === d.tag) || Number(b.data.pillar) - Number(a.data.pillar) || lastDate(b).valueOf() - lastDate(a).valueOf()).slice(0, 3);
-  const tools = (d.relatedTools.length ? d.relatedTools : ['dpi-checker' as const]).map((t) => ({ slug: t, ...TOOLS[t], href: toolHref(t, g.id) }));
+  const tools = (d.relatedTools.length ? d.relatedTools : ['dpi-checker' as const])
+    .filter((t) => TOOLS[t].live)
+    .map((t) => ({ slug: t, ...TOOLS[t], href: toolHref(t, g.id) }));
+  if (!tools.length) tools.push({ slug: 'dpi-checker' as const, ...TOOLS['dpi-checker'], href: toolHref('dpi-checker', g.id) });
   const updated = d.updatedDate && d.updatedDate > d.pubDate;
   const updatedOn = lastDate(g);
   guideView = { g, d, Content, crumbs, ld, cta, related, tools, updated, updatedOn, suffix: d.title.length + 12 <= 60 };
@@ -82,7 +85,7 @@ if (props.kind === 'tag') {
     </>)}
   </section>
   <section class="related-tools"><h2 class="gh">Related tools</h2><ul>
-    {guideView.tools.map((t: any) => <li>{t.live ? <a href={t.href}>{t.name}</a> : <span>{t.name} <span class="badge">Coming</span> · for now, try the <a href={t.href}>free art checker</a></span>}<br><span class="muted small">{t.blurb}</span></li>)}
+    {guideView.tools.map((t: any) => <li><a href={t.href}>{t.name}</a><br><span class="muted small">{t.blurb}</span></li>)}
   </ul></section>
   {guideView.related.length > 0 && <section class="gsec"><h2 class="gh">Related guides</h2><div class="glist">{guideView.related.map((o: Guide) => <GuideCard g={o} />)}</div></section>}
   {guideView.d.sources.length > 0 && <section class="sources" id="sources"><h2 class="gh">Sources</h2><ol>{guideView.d.sources.map((s: any, i: number) => <li id={`source-${i + 1}`}>{s.text}{s.url && <> <a href={s.url} rel="noopener">{new URL(s.url).hostname.replace(/^www\./, '')}</a></>}</li>)}</ol></section>}

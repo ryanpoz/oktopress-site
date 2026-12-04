@@ -1,6 +1,6 @@
 Every stitch count and price is an estimate. Your shop confirms the exact count after setting up the design.
 
-> **Run a print shop?** Save your embroidery rates and let your customers send quote requests with an art check. → [Start free](/for-shops?src=embroidery-pricing-calculator)
+> **Run a print shop?** Save your embroidery rates and let your customers send quote requests with an art check. → [Start free](/?src=embroidery-pricing-calculator)
 
 ## How do I estimate a stitch count from a logo?
 

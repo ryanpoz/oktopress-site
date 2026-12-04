@@ -57,7 +57,7 @@ sources:
 
 **[Check my file at my print size →](/dpi-checker?src=dpi-for-shirt-printing)** Free, no sign-up. It's an estimate, and your shop confirms on the proof.
 
-<!-- NEW TOOL SLOT: /t-shirt-print-size-guide (planned; 404 today). Keep the Related-tools "Coming" label until it's live. Interim: this checker and /pixels-to-inches?src=dpi-for-shirt-printing. -->
+<!-- NEW TOOL SLOT: /t-shirt-print-size-guide (planned; hidden from related tools until live). Interim: this checker and /pixels-to-inches?src=dpi-for-shirt-printing. -->
 
 | Quick answer | |
 |---|---|
