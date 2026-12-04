@@ -3,7 +3,7 @@ type: article
 tag: placement
 title: "Left-Chest Logo Size and Placement"
 summary: "A left-chest logo is usually about 3.5 inches wide. Starting positions from supplier guides, and the pixels you need at 300 DPI."
-pubDate: 2026-12-03
+pubDate: 2026-12-02
 draft: false
 cta: customer
 relatedTools: [dpi-checker, pixels-to-inches, t-shirt-print-size-guide]

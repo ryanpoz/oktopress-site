@@ -3,7 +3,7 @@ type: article
 tag: dtf
 title: "DTF Gang Sheets: How Many Designs Fit"
 summary: "A gang sheet puts several designs on one length of transfer film. How many fit depends on each design's size and the sheet width. Cost per design is the sheet cost divided by the number of designs."
-pubDate: 2026-12-03
+pubDate: 2026-11-20
 draft: false
 cta: customer
 relatedTools: [dpi-checker, dtf-checker]

@@ -3,7 +3,7 @@ type: guide
 tag: embroidery
 title: "How to Price Embroidery: Stitch Count and Digitizing"
 summary: "Most shops price embroidery by stitch count, with a base, a rate per 1,000 stitches and a one-time digitizing fee."
-pubDate: 2026-12-03
+pubDate: 2026-11-05
 draft: false
 pillar: true
 startHereOrder: 3

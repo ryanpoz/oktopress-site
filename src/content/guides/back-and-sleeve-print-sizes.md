@@ -3,7 +3,7 @@ type: article
 tag: placement
 title: "Back and Sleeve Print Sizes"
 summary: "A typical full-back print is 10 to 14 inches wide; a typical sleeve print is 1 to 4 inches. Starting positions from supplier guides."
-pubDate: 2026-12-03
+pubDate: 2026-12-02
 draft: false
 cta: customer
 relatedTools: [dpi-checker, pixels-to-inches, t-shirt-print-size-guide]

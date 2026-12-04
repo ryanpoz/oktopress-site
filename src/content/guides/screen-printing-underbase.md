@@ -3,7 +3,7 @@ type: article
 tag: colors-and-screen-printing
 title: "Does White Count as a Color? Underbase on Dark Shirts"
 summary: "White ink that is printed counts as a color. On dark shirts, a white underbase is printed first so the top colors look bright, and it is often an extra color customers don't plan for."
-pubDate: 2026-12-03
+pubDate: 2026-12-01
 draft: false
 cta: customer
 relatedTools: [dpi-checker, screen-print-color-counter]

@@ -3,7 +3,7 @@ type: article
 tag: placement
 title: "Embroidery Placement and Logo Sizes"
 summary: "Size an embroidery logo by placement, like a print, but keep lettering at least 4 mm tall. Use typical supplier widths and confirm with the shop."
-pubDate: 2026-12-03
+pubDate: 2026-11-16
 draft: false
 cta: customer
 relatedTools: [dpi-checker, embroidery-pricing-calculator, t-shirt-print-size-guide]

@@ -3,7 +3,7 @@ type: article
 tag: embroidery
 title: "Embroidery Hoop Sizes and Maximum Design Size"
 summary: "The largest design you can sew in one hooping is the hoop's stitching area, not the plastic frame. Common fields are 4 × 4 in and 5 × 7 in."
-pubDate: 2026-12-03
+pubDate: 2026-11-13
 draft: false
 cta: customer
 relatedTools: [dpi-checker, embroidery-pricing-calculator]

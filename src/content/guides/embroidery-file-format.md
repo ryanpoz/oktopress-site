@@ -3,7 +3,7 @@ type: article
 tag: embroidery
 title: "Embroidery File Formats and Logo Sizes"
 summary: "Send a vector or a sharp logo. The shop digitizes it into a machine file such as DST or PES. Wilcom's minimum letter height is 4 mm."
-pubDate: 2026-12-03
+pubDate: 2026-11-11
 draft: false
 cta: customer
 relatedTools: [dpi-checker, embroidery-pricing-calculator]

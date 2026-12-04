@@ -3,7 +3,7 @@ type: article
 tag: colors-and-screen-printing
 title: "How Much Does Screen Printing Cost?"
 summary: "Screen printing cost depends mainly on the number of colors (screens), plus the quantity and the garment. Each extra color adds a screen and a press pass. Shops set their own prices."
-pubDate: 2026-12-03
+pubDate: 2026-12-01
 draft: false
 cta: shop
 relatedTools: [dpi-checker]

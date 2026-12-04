@@ -3,7 +3,7 @@ type: article
 tag: embroidery
 title: "Embroidery Price per 1,000 Stitches: The Maths"
 summary: "A per-1,000-stitch price is the stitch count divided by 1,000, times your rate, usually with a base and a per-piece minimum."
-pubDate: 2026-12-03
+pubDate: 2026-11-10
 draft: false
 cta: shop
 relatedTools: [dpi-checker, embroidery-pricing-calculator]

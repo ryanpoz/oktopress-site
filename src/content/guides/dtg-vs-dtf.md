@@ -3,7 +3,7 @@ type: article
 tag: dtf
 title: "DTG vs DTF"
 summary: "DTG prints water-based ink onto the garment and usually needs pre-treatment. DTF prints on film with a white backing and adhesive, then heat-presses the transfer."
-pubDate: 2026-12-03
+pubDate: 2026-11-24
 draft: false
 cta: customer
 relatedTools: [dpi-checker, dtf-checker]

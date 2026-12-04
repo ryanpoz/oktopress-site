@@ -3,7 +3,7 @@ type: article
 tag: dtf
 title: "DTF vs Screen Printing for Your Design"
 summary: "Screen printing suits larger runs of a few solid colors, because each color is a screen. DTF prints on film and heat-presses it, so full-color art and short runs don't need screens."
-pubDate: 2026-12-03
+pubDate: 2026-11-23
 draft: false
 cta: customer
 relatedTools: [dpi-checker, dtf-checker, screen-print-color-counter]

@@ -3,7 +3,7 @@ type: guide
 tag: dtf
 title: "DTF Artwork Checklist"
 summary: "Send a PNG with a transparent background at 300 DPI at the transfer size. Avoid soft shadows and glows, and keep lines thick enough."
-pubDate: 2026-12-03
+pubDate: 2026-11-17
 draft: false
 pillar: true
 startHereOrder: 4

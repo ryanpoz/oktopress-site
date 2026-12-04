@@ -3,7 +3,7 @@ type: article
 tag: embroidery
 title: "How to Estimate Embroidery Stitch Count From a Logo"
 summary: "A stitch count depends on area, stitch type and density, not just logo size. Get a range from the free checker; the shop confirms it."
-pubDate: 2026-12-03
+pubDate: 2026-11-06
 draft: false
 cta: shop
 relatedTools: [dpi-checker, embroidery-pricing-calculator]

@@ -3,7 +3,7 @@ type: article
 tag: colors-and-screen-printing
 title: "Screen Printing Color Separation Explained"
 summary: "Color separation splits a design into one layer per ink, and each layer becomes its own screen. Spot-color logos use a few solid layers; photos and gradients use halftone dots."
-pubDate: 2026-12-03
+pubDate: 2026-11-30
 draft: false
 cta: customer
 relatedTools: [dpi-checker, screen-print-color-counter]
