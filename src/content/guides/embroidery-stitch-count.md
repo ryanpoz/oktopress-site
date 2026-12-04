@@ -30,7 +30,7 @@ sources:
     url: "https://www.deconetwork.com/wp-content/uploads/2021/05/DecoNetwork-Understanding-Embroidery-Pricing-eBook.pdf"
 ---
 
-**[Estimate my stitch count →](/dpi-checker?src=embroidery-stitch-count)** Pick Embroidery. It's a range, and your shop confirms it on the proof.
+**[Estimate my stitch count →](/embroidery-pricing-calculator?src=embroidery-stitch-count)** Upload a logo for a stitch range, or enter a stitch count you know. Your shop confirms the exact count on the proof.
 
 > **Run a print shop? Put this on your site.** → [Start free](/for-shops?src=embroidery-stitch-count) · Try Pro free for 30 days.
 
@@ -39,8 +39,6 @@ sources:
 Upload the logo, pick Embroidery, and enter the width it will sew at. The free OKtoPress art checker returns a stitch range, not a single number.<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>
 
 On the live checker, a simple two-shape test file at 4 inches wide comes back as “About 5,000–8,000 stitches. The shop will confirm the exact count after setting up your design.” Photos, low-resolution art and other hard-to-estimate files get “This design needs a closer look before we can estimate stitches” instead of a number.<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>
-
-<!-- NEW TOOL SLOT: replace this checker CTA with /embroidery-pricing-calculator when that tool is live. -->
 
 Example Print Co. (demo) would confirm the exact count after setting up the design. The stitch range comes from the free art checker; it is not a Quote Machine feature and is not tied to a plan.
 

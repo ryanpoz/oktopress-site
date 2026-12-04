@@ -91,9 +91,7 @@ You estimate it from the logo, then treat the number as a range until the design
 
 On the free OKtoPress art checker, pick **Embroidery**, enter the print width, and you’ll get a stitch range, such as “About 5,000–8,000 stitches. The shop will confirm the exact count after setting up your design.” That wording, and those numbers, are what the live checker shows for a simple two-shape test file at 4 inches wide. Photos, low-resolution art and other hard-to-estimate files get “This design needs a closer look before we can estimate stitches” instead of a number.<sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>
 
-<!-- NEW TOOL SLOT: when /embroidery-pricing-calculator is live, replace the checker link in this section and in the tool box. It is 404 today. -->
-
-**[Estimate a stitch range →](/dpi-checker?src=how-to-price-embroidery)** Pick Embroidery. For a size in inches, you can also use the [pixels to inches calculator](/pixels-to-inches?src=how-to-price-embroidery).
+**[Estimate a stitch range and price →](/embroidery-pricing-calculator?src=how-to-price-embroidery)** Upload a logo or enter a stitch count, then add your rates. For a size in inches, you can also use the [pixels to inches calculator](/pixels-to-inches?src=how-to-price-embroidery).
 
 ## How do digitizing fees and minimums work?
 
@@ -107,6 +105,6 @@ OKtoPress does not digitize files. Your shop, or a digitizer you work with, stil
 
 ## How do I put my embroidery rates into an online quote form?
 
-You enter your own base, rate per 1,000 stitches, minimum and digitizing fee on the OKtoPress Quote Machine. Customers pick a product, upload art and, if you have prices set, see an instant price range — or they request a quote and you reply from your inbox. The art check runs first, so a weak file shows up before you price the job. For a stitch range from a logo, use the [free art checker](/dpi-checker?src=how-to-price-embroidery) (pick Embroidery). That estimate is not a Quote Machine feature and is not tied to a plan. The shop still confirms the exact count after setup. For the quote-form setup, see [Online quote form for print shops](/guides/online-quote-form-for-print-shops?src=how-to-price-embroidery).<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a>, <a href="#source-7" aria-label="Source 7">7</a></sup>
+You enter your own base, rate per 1,000 stitches, minimum and digitizing fee on the OKtoPress Quote Machine. Customers pick a product, upload art and, if you have prices set, see an instant price range — or they request a quote and you reply from your inbox. The art check runs first, so a weak file shows up before you price the job. For a stitch range from a logo, use the [embroidery pricing calculator](/embroidery-pricing-calculator?src=how-to-price-embroidery). That estimate is not a Quote Machine feature and is not tied to a plan. The shop still confirms the exact count after setup. For the quote-form setup, see [Online quote form for print shops](/guides/online-quote-form-for-print-shops?src=how-to-price-embroidery).<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a>, <a href="#source-7" aria-label="Source 7">7</a></sup>
 
 OKtoPress is free to start. Pro is $39/month after a 30-day trial that needs a card. A Business plan at $99/month is coming later.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>

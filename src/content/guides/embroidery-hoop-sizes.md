@@ -75,4 +75,4 @@ Wilcom's software has tools for these multi-hoop layouts. When you add a hoop to
 
 That extra setup takes time, so it can change the price. For a shop quoting the job, see [How to price embroidery](/guides/how-to-price-embroidery?src=embroidery-hoop-sizes). For the file the shop will sew, see [Embroidery file formats](/guides/embroidery-file-format?src=embroidery-hoop-sizes).
 
-<!-- NEW TOOL SLOT: no dedicated hoop tool. If /embroidery-pricing-calculator takes a size or hoop input when it ships, link it here. Interim: the checker CTA. -->
+For a stitch range and price at the width it will sew at, use the [embroidery pricing calculator](/embroidery-pricing-calculator?src=embroidery-hoop-sizes).

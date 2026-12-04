@@ -1,0 +1,44 @@
+{
+  "title": "Embroidery Stitch Count and Pricing Calculator",
+  "description": "Upload a logo to estimate an embroidery stitch range, or enter a stitch count you know, then price it with your own rate per 1,000 stitches at 12, 24, 48 and 100 pieces. Free.",
+  "h1": "Embroidery stitch count and pricing calculator",
+  "intro": "Estimate a stitch range from a logo, or enter a stitch count, and see a price per piece at a few quantities.",
+  "answerHeading": "How does the embroidery pricing calculator work?",
+  "directAnswer": "<strong>The calculator estimates a stitch range from the logo you upload, or uses a stitch count you type in, and prices it with your rates.</strong> Per piece, it charges the greater of your minimum, or your base price plus the stitches over the included amount divided by 1,000, times your rate per 1,000 stitches. An optional one-time digitizing fee is added to the totals.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>",
+  "faqs": [
+    {
+      "q": "Can I get a stitch count without uploading a logo?",
+      "a": "Yes, if you already know the stitch count, type it in and the calculator prices it. Without a logo or a stitch count it does not guess from the size alone, because two logos the same size can have very different stitch counts."
+    },
+    {
+      "q": "Why is the stitch count a range?",
+      "a": "The estimate comes from the shapes in your logo. How a digitizer sets up the design, including underlay and layering under neighbouring colours, changes the final count. Your shop confirms the exact count after setting up the design."
+    },
+    {
+      "q": "Which files can I upload?",
+      "a": "PNG, JPG and SVG logos. Photos, low-resolution art and files with many colours get a closer-look message instead of a number. You can still enter a stitch count to price those."
+    },
+    {
+      "q": "Are the prefilled rates real prices?",
+      "a": "No. They are example rates from Example Print Co. (demo), there to show the maths. Replace them with your own base, included stitches, rate per 1,000 stitches, minimum and digitizing fee."
+    },
+    {
+      "q": "Is the calculator free?",
+      "a": "Yes. It is free to use, with no sign-up."
+    }
+  ],
+  "sources": [
+    {
+      "text": "DecoNetwork, \"Understanding Embroidery Pricing\" ebook (base price for a first block of stitches then a rate per 1,000; digitizing as a one-time fee; sample dollar figures are illustrations, not recommended rates). Read 2026-12-03.",
+      "url": "https://www.deconetwork.com/wp-content/uploads/2021/05/DecoNetwork-Understanding-Embroidery-Pricing-eBook.pdf"
+    },
+    {
+      "text": "OKtoPress, \"Embroidery Price per 1,000 Stitches\" (formula: per piece = the greater of the minimum, or the base + (stitches − included) ÷ 1,000 × rate; Example Print Co. (demo) example rate card). Read 2026-12-03.",
+      "url": "https://www.oktopress.com/guides/embroidery-price-per-1000-stitches"
+    },
+    {
+      "text": "OKtoPress, \"How to Estimate Embroidery Stitch Count\" (stitch range from the art checker; closer-look path for hard-to-estimate art). Read 2026-12-03.",
+      "url": "https://www.oktopress.com/guides/embroidery-stitch-count"
+    }
+  ]
+}

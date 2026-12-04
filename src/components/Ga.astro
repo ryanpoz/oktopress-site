@@ -20,6 +20,14 @@ const GA_ID = 'G-V0ZH696PPX';
     if (e.data.result) p.result = e.data.result;
     gtag('event', 'art_check_completed', p);
   });
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://app.oktopress.com') return;
+    if (!e.data || e.data.okp !== 'tool_used' || !e.data.tool) return;
+    var t = { tool: e.data.tool };
+    if (e.data.result) t.result = e.data.result;
+    if (e.data.input_mode) t.input_mode = e.data.input_mode;
+    gtag('event', 'tool_used', t);
+  });
   var s = document.createElement('script');
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;

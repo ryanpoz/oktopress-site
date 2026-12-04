@@ -18,7 +18,7 @@ export type ToolSlug = (typeof TOOL_SLUGS)[number];
 export const TOOLS: Record<ToolSlug, { name: string; blurb: string; live: boolean }> = {
   'dpi-checker': { name: 'Free DPI and ink color checker', blurb: 'Upload art and see its DPI at print size, ink colors and fixes.', live: true },
   'pixels-to-inches': { name: 'Pixels to inches calculator', blurb: 'How big your image can print at 300 or 150 DPI.', live: true },
-  'embroidery-pricing-calculator': { name: 'Embroidery pricing calculator', blurb: 'Price embroidery by stitch count.', live: false },
+  'embroidery-pricing-calculator': { name: 'Embroidery stitch count and pricing calculator', blurb: 'Estimate a stitch range from a logo, or enter a stitch count, and price it with your rate per 1,000 stitches.', live: true },
   'vector-checker': { name: 'Vector file checker', blurb: 'Check whether a file is true vector art.', live: false },
   't-shirt-print-size-guide': { name: 'Shirt print size and placement guide', blurb: 'Typical print sizes and placements.', live: false },
   'dtf-checker': { name: 'DTF artwork checker', blurb: 'Check a DTF file at the transfer size for DPI, transparency and soft shadows.', live: false },

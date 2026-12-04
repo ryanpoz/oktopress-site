@@ -34,7 +34,9 @@ sources:
 
 > **Run a print shop? Put this on your site.** → [Start free](/for-shops?src=embroidery-placement-and-logo-sizes)
 
-<!-- NEW TOOL SLOT: /t-shirt-print-size-guide (placement chart; 404 today — keep linking the live shirt guide). Also /embroidery-pricing-calculator (size and placement input; 404 today). -->
+<!-- NEW TOOL SLOT: /t-shirt-print-size-guide (placement chart; 404 today — keep linking the live shirt guide). -->
+
+For a stitch range and price at that width, use the [embroidery pricing calculator](/embroidery-pricing-calculator?src=embroidery-placement-and-logo-sizes).
 
 ## Where does a logo go for embroidery?
 

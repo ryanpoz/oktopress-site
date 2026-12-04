@@ -55,9 +55,7 @@ If the stitch count is at or below the included amount, you charge the base (or 
 >
 > Example Print Co. (demo) would confirm the stitch count after setting up the design, then send the final quote. If the checker gave a range, the shop can price the low and high ends and quote a range.
 
-To get a stitch range from a logo, see [How to estimate embroidery stitch count](/guides/embroidery-stitch-count?src=embroidery-price-per-1000-stitches) or [try the free checker](/dpi-checker?src=embroidery-price-per-1000-stitches) (pick Embroidery). For the full pricing methods, including flat rates and digitizing, see [How to price embroidery](/guides/how-to-price-embroidery?src=embroidery-price-per-1000-stitches).
-
-<!-- NEW TOOL SLOT: /embroidery-pricing-calculator replaces the checker for this maths when it ships. -->
+To get a stitch range from a logo, see [How to estimate embroidery stitch count](/guides/embroidery-stitch-count?src=embroidery-price-per-1000-stitches) or use the [embroidery pricing calculator](/embroidery-pricing-calculator?src=embroidery-price-per-1000-stitches) to get a stitch range from a logo and price it with your rates. For the full pricing methods, including flat rates and digitizing, see [How to price embroidery](/guides/how-to-price-embroidery?src=embroidery-price-per-1000-stitches).
 
 ## Why do shops use a base price or minimum?
 
