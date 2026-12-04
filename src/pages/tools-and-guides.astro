@@ -1,0 +1,102 @@
+---
+import Base from '../layouts/Base.astro';
+import GuideCard from '../components/GuideCard.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { getGuides, TOOLS, SITE, type Guide } from '../site';
+import { TAGS, type TagSlug } from '../taxonomy';
+import { collectionLd, crumbsLd } from '../lib/schema';
+
+const SRC = 'tools-and-guides';
+const intro = "Free tools to check art for print, plus practical guides on screen printing, embroidery, DTF, placement and DPI, and putting a quote form on your shop's website.";
+
+const GROUPS: { title: string; tags: TagSlug[] }[] = [
+  { title: 'Screen printing & colors', tags: ['colors-and-screen-printing'] },
+  { title: 'Embroidery', tags: ['embroidery'] },
+  { title: 'DTF', tags: ['dtf'] },
+  { title: 'Placement & DPI', tags: ['art-and-dpi', 'placement'] },
+  { title: 'Quoting & running a shop', tags: ['quoting-and-running-a-shop'] },
+];
+
+const sortGroup = (a: Guide, b: Guide) => {
+  const ap = a.data.pillar ? 0 : 1;
+  const bp = b.data.pillar ? 0 : 1;
+  if (ap !== bp) return ap - bp;
+  if (a.data.pillar && b.data.pillar) return (a.data.startHereOrder ?? 9) - (b.data.startHereOrder ?? 9);
+  return a.data.title.localeCompare(b.data.title);
+};
+
+const guides = await getGuides();
+const groups = GROUPS.map((g) => ({
+  ...g,
+  items: guides.filter((x) => (g.tags as readonly string[]).includes(x.data.tag)).sort(sortGroup),
+})).filter((g) => g.items.length);
+
+const liveTools = Object.entries(TOOLS).filter(([, t]) => t.live);
+const comingTools = Object.entries(TOOLS).filter(([, t]) => !t.live);
+
+const crumbs = [{ name: 'Home', href: '/' }, { name: 'Tools & guides', href: '/tools-and-guides' }];
+const listed = [
+  ...liveTools.map(([slug, t]) => ({ name: t.name, url: `/${slug}` })),
+  ...groups.flatMap((g) => g.items.map((x) => ({ name: x.data.title, url: `/guides/${x.id}` }))),
+];
+const ld = [
+  collectionLd('OKtoPress tools and guides', SITE.url + '/tools-and-guides', intro, listed),
+  crumbsLd(crumbs),
+];
+---
+<Base title="Tools & guides" description={intro} jsonld={ld}>
+<div class="wrap guides">
+  <Crumbs items={crumbs} />
+  <h1>Tools &amp; guides</h1>
+  <p class="lede gintro">{intro}</p>
+
+  <section class="gsec" id="tools">
+    <h2 class="gh">Free tools</h2>
+    <ul class="thub-tools">
+      {liveTools.map(([slug, t]) => (
+        <li>
+          <a href={`/${slug}?src=${SRC}`}>{t.name}</a>
+          <p class="muted small">{t.blurb}</p>
+        </li>
+      ))}
+    </ul>
+    {comingTools.length > 0 && (
+      <ul class="thub-coming" aria-label="Tools coming later">
+        {comingTools.map(([, t]) => (
+          <li><span class="badge">Coming</span> {t.name}</li>
+        ))}
+      </ul>
+    )}
+  </section>
+
+  {groups.map((g) => (
+    <section class="gsec">
+      <h2 class="gh">{g.title}</h2>
+      {g.tags.length === 1
+        ? <p class="thub-tag"><a href={`/guides/${g.tags[0]}`}>{TAGS[g.tags[0]].name}</a></p>
+        : <p class="thub-tag">{g.tags.map((t, i) => <><a href={`/guides/${t}`}>{TAGS[t].name}</a>{i < g.tags.length - 1 ? ' · ' : ''}</>)}</p>
+      }
+      <div class={g.items.some((x) => x.data.pillar) ? 'ggrid' : 'glist'}>
+        {g.items.filter((x) => x.data.pillar).map((x) => <GuideCard g={x} cta eager />)}
+      </div>
+      {g.items.some((x) => !x.data.pillar) && (
+        <div class="glist thub-articles">
+          {g.items.filter((x) => !x.data.pillar).map((x) => <GuideCard g={x} />)}
+        </div>
+      )}
+    </section>
+  ))}
+
+  <p class="muted" style="margin-top:28px">Or browse the <a href="/guides">guides list</a>.</p>
+
+  <section class="ctabox">
+    <h2 class="gh">Put a quote form on your own website</h2>
+    <p>OKtoPress checks the art, shows a price range or takes the request, and sends you the lead.</p>
+    <p class="ctas">
+      <a class="btn" data-pass-src href={`/for-shops?src=${SRC}`}>Put a quote form on my site</a>
+      <a class="btn alt" data-pass-src href={`/?src=${SRC}#quote`}>See how quotes work</a>
+    </p>
+    <p class="small muted">Want to see what customers check first? <a data-pass-src href={`/dpi-checker?src=${SRC}`}>Try the free art checker</a>.</p>
+  </section>
+</div>
+</Base>

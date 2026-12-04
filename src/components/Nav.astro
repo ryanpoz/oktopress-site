@@ -1,8 +1,9 @@
 ---
 import { SITE } from '../site';
-const path = Astro.url.pathname;
+const path = Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
 const cur = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : undefined;
-const toolsOn = ['/dpi-checker', '/pixels-to-inches', '/guides'].some((p) => path === p || path.startsWith(p + '/'));
+const onHub = path === '/tools-and-guides';
+const inTools = onHub || ['/dpi-checker', '/pixels-to-inches', '/guides'].some((p) => path === p || path.startsWith(p + '/'));
 const { dark = false } = Astro.props;
 ---
 <header class="nav w">
@@ -11,24 +12,10 @@ const { dark = false } = Astro.props;
   <nav class="links" aria-label="Main" id="mainnav">
     <a href={SITE.demo}>Example</a>
     <a href="/pricing" aria-current={cur('/pricing')}>Pricing</a>
-    <div class="nav-dd">
-      <button type="button" class="nav-dd-btn" aria-expanded="false" aria-controls="toolsmenu" aria-current={toolsOn ? 'true' : undefined}>Tools &amp; guides</button>
-      <div id="toolsmenu" class="nav-dd-panel">
-        <a href="/dpi-checker" aria-current={cur('/dpi-checker')}>Art / DPI checker</a>
-        <a href="/pixels-to-inches" aria-current={cur('/pixels-to-inches')}>Pixels to inches</a>
-        <a href="/guides" aria-current={cur('/guides')}>Guides</a>
-      </div>
-    </div>
+    <a href="/tools-and-guides" aria-current={onHub ? 'page' : inTools ? 'true' : undefined}>Tools &amp; guides</a>
     <a class="login" href={SITE.login}>Log in</a>
     <a class="btn cta" data-pass-src href={SITE.signup}>Start free</a>
   </nav>
   <script is:inline>(function(){if(!/(?:^|;\s*)okp_signed_in=1(?:;|$)/.test(document.cookie))return;var n=document.getElementById('mainnav');if(!n)return;
 var l=n.querySelector('a.login'),c=n.querySelector('a.cta');if(l)l.remove();if(c){c.textContent='Go to dashboard';c.href='https://app.oktopress.com/dashboard'}})();</script>
-<script is:inline>(function(){
-  var dd=document.querySelector('.nav-dd'), btn=dd&&dd.querySelector('.nav-dd-btn'); if(!dd||!btn)return;
-  function open(on){dd.classList.toggle('open',on);btn.setAttribute('aria-expanded',on?'true':'false')}
-  btn.addEventListener('click',function(e){e.stopPropagation();open(!dd.classList.contains('open'))});
-  document.addEventListener('click',function(e){if(!dd.contains(e.target))open(false)});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')open(false)});
-})();</script>
 </header>

@@ -299,3 +299,14 @@ sup.cite{font-size:11px;line-height:0;margin-left:2px}sup.cite a{text-decoration
 /* Compact homepage hero when there is no product stage. */
 .hwrap:not(:has(.stage)){padding-bottom:80px}
 .hwrap:not(:has(.stage)) .cmyk{display:none}
+
+/* Tools & guides hub */
+.thub-tools{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin:0;padding:0}
+.thub-tools li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.thub-tools a{font-weight:600}
+.thub-tools p{margin:6px 0 0}
+.thub-coming{list-style:none;display:flex;flex-wrap:wrap;gap:8px 16px;margin:16px 0 0;padding:0}
+.thub-coming li{font-size:14px;color:var(--mut);display:inline-flex;align-items:center;gap:8px}
+.thub-tag{margin:0 0 16px;font-size:14px;color:var(--mut)}
+.thub-articles{margin-top:14px}
+
