@@ -133,6 +133,6 @@ There's a Free plan at $0. Pro is $39/month with a 30-day free trial; the trial 
 
 | Plan | Price (USD) | What's included (live pricing page, 2026-12-03) |
 |---|---|---|
-| Free | $0 | Lead form (embed) on your site, art checker, job inbox with unlimited leads, new-lead email alerts, CSV export of art checks and leads, 1 user, Mark as quoted (coming later). You quote in your own system. OKtoPress branding stays on the form. |
+| Free | $0 | Lead form (embed) on your site, art checker, job inbox with unlimited leads, new-lead email alerts, CSV export of art checks and leads, 1 user, Mark as quoted. You quote in your own system. OKtoPress branding stays on the form. |
 | Pro | $39/month | 30-day free trial (the trial needs a card). Everything in Free, plus instant estimates from your prices, build and send quotes from OKtoPress (an estimate pre-fills the quote), signed, dated customer approvals and request a change, quote expiry, deposits (coming later), automatic follow-ups (coming later), 5 users. OKtoPress branding stays on the form. |
 | Business | $99/month | Coming later. Everything in Pro, plus remove the OKtoPress branding, invoicing (coming later), CSV export of quotes and invoices (coming later), up to 10 users |
