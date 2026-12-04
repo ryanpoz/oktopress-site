@@ -26,7 +26,7 @@ faqs:
   - q: "What should a print shop quote form ask for?"
     a: "The art file, print method, product, quantity, print locations, and a name and email. Make everything else optional or leave it out."
   - q: "Is it free to try?"
-    a: "Yes. There's a Free plan at $0 with a quote request form, art check, unlimited leads and a lead inbox. Pro is $39/month with a 30-day free trial; the trial needs a card. Business is $99/month, coming later. Prices are in USD."
+    a: "Yes. There's a Free plan at $0 with a lead form, art checker and a job inbox. You quote in your own system, and OKtoPress branding stays on. Pro is $39/month with a 30-day free trial; the trial needs a card. Business is $99/month, coming later. Prices are in USD."
 sources:
   - text: "OKtoPress, Features (art checker; leads with instant price range; your own questions and price rules, colors × quantity grid, screen fees, minimums; lead to quote in one click; revise and email a link; typed-name approvals with SHA-256 record; embed and styling). Read 2026-11-27."
     url: "https://www.oktopress.com/#features"
@@ -133,6 +133,6 @@ There's a Free plan at $0. Pro is $39/month with a 30-day free trial; the trial 
 
 | Plan | Price (USD) | What's included (live pricing page, 2026-12-03) |
 |---|---|---|
-| Free | $0 | Quote request form with art check and garment preview, unlimited leads, lead inbox with statuses and Reply by email, new-lead email alerts, 1 user, free art checker |
-| Pro | $39/month | 30-day free trial (the trial needs a card). Everything in Free, plus one-click quotes from your prices, dated approval with proof and Request a change, size breakdown at approval, quote expiry and polite decline, deposit at approval on your own Stripe account, your own branding, 5 users |
-| Business | $99/month | Coming later. Everything in Pro, plus final invoice (the approved quote minus the deposit), balance and full payments on the same Stripe account, full tax breakdown on the final invoice, CSV export, suggested emails you send with one press, shop nudges, up to 10 users |
+| Free | $0 | Lead form (embed) on your site, art checker, job inbox with unlimited leads, new-lead email alerts, CSV export of art checks and leads, 1 user, Mark as quoted (coming later). You quote in your own system. OKtoPress branding stays on the form. |
+| Pro | $39/month | 30-day free trial (the trial needs a card). Everything in Free, plus instant estimates from your prices, build and send quotes from OKtoPress (an estimate pre-fills the quote), signed, dated customer approvals and request a change, quote expiry, deposits (coming later), automatic follow-ups (coming later), 5 users. OKtoPress branding stays on the form. |
+| Business | $99/month | Coming later. Everything in Pro, plus remove the OKtoPress branding, invoicing (coming later), CSV export of quotes and invoices (coming later), up to 10 users |
