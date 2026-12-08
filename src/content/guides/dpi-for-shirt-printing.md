@@ -4,7 +4,7 @@ tag: art-and-dpi
 title: "What DPI Do You Need for a Shirt Print? (Pixel Chart)"
 summary: "Use 300 DPI at the printed size. A 12 in full-front print needs 3,600 px across; a 4 in chest logo needs 1,200 px. Pixel chart and free checker."
 pubDate: 2026-11-27
-updatedDate: 2026-12-03
+updatedDate: 2026-12-08
 draft: false
 pillar: true
 startHereOrder: 1
@@ -114,7 +114,7 @@ The last column is the biggest typical width times 300, so a file that size cove
 
 [[FIG shirt-placement]]
 
-Width is only half of placement. The two supplier systems do not measure from the same point, so both are shown in the table rather than combined into one offset. For the left-chest comparison in more detail, see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dpi-for-shirt-printing). For back and sleeve, see [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dpi-for-shirt-printing).<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-10" aria-label="Source 10">10</a>, <a href="#source-11" aria-label="Source 11">11</a></sup>
+Width is only half of placement. The two supplier systems do not measure from the same point, so both are shown in the table rather than combined into one offset. For the left-chest comparison in more detail, see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dpi-for-shirt-printing). For back and sleeve, see [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dpi-for-shirt-printing).<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-10" aria-label="Source 10">10</a>, <a href="#source-11" aria-label="Source 11">11</a></sup> For every placement in one chart, with youth and 2XL+ ranges and a picker that shows the pixels each print needs, use the [shirt print size and placement chart](/t-shirt-print-size-guide?src=dpi-for-shirt-printing).
 
 If you don't know the width yet, plan for the biggest size you might want. A file that's sharp at 12 inches is also sharp at 4 inches. It doesn't work the other way round.<sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
 

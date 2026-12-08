@@ -20,7 +20,7 @@ export const TOOLS: Record<ToolSlug, { name: string; blurb: string; live: boolea
   'pixels-to-inches': { name: 'Pixels to inches calculator', blurb: 'How big your image can print at 300 or 150 DPI.', live: true },
   'embroidery-pricing-calculator': { name: 'Embroidery stitch count and pricing calculator', blurb: 'Estimate a stitch range from a logo, or enter a stitch count, and price it with your rate per 1,000 stitches.', live: true },
   'vector-checker': { name: 'Vector file checker', blurb: 'Check whether a file is true vector art.', live: false },
-  't-shirt-print-size-guide': { name: 'Shirt print size and placement guide', blurb: 'Typical print sizes and placements.', live: false },
+  't-shirt-print-size-guide': { name: 'Shirt print size and placement guide', blurb: 'Typical print sizes and placements by shirt size, with the pixels needed at 300 DPI.', live: true },
   'dtf-checker': { name: 'DTF artwork checker', blurb: 'Check a DTF file at the transfer size for DPI, transparency and soft shadows.', live: false },
   'screen-print-color-counter': { name: 'Screen-print color counter', blurb: 'Count the ink colors in a screen-print design.', live: false },
 };

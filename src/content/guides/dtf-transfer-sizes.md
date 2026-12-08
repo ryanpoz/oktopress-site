@@ -4,6 +4,7 @@ tag: dtf
 title: "DTF Transfer Sizes for Shirts"
 summary: "A DTF transfer is the size of the print it becomes. Typical shirt widths by placement, and the pixels you need at 300 DPI."
 pubDate: 2026-11-18
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, pixels-to-inches, dtf-checker, t-shirt-print-size-guide]
@@ -48,6 +49,8 @@ You still have to pick that width. Use the placement as the starting point, then
 ## Which transfer size fits each shirt placement?
 
 Use the same typical widths as other shirt prints, from published supplier placement guides.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
+
+For published size ranges by placement and shirt size, with youth and 2XL+, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=dtf-transfer-sizes).
 
 | Placement | Typical transfer / print width | Plan for, at 300 DPI |
 |---|---|---|

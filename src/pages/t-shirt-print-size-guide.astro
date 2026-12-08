@@ -1,0 +1,103 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import ToolExtras from '../components/ToolExtras.astro';
+import { SITE } from '../site';
+import { faqLd } from '../lib/schema';
+import { PLACEMENTS, SIZE_KEYS, SIZE_LABELS, sizeFor, sizeCell, typicalCell, pick, resultHtml, citeHtml } from '../lib/print-sizes';
+import copy from '../copy/t-shirt-print-size-guide.json';
+import { Content } from '../copy/t-shirt-print-size-guide.md';
+const SRC = 't-shirt-print-size-guide';
+const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'OKtoPress shirt print size and placement guide', url: SITE.url + '/' + SRC,
+  description: copy.description, applicationCategory: 'DesignApplication', operatingSystem: 'Any (web browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url },
+  publisher: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url }, dateModified: '2026-12-08' };
+// Server-rendered starting result, so the page reads correctly before (or without) JavaScript.
+const first = resultHtml(pick('left-chest', 'adult')!);
+const groups = ['Front', 'Back', 'Sleeve', 'Inside the neck'] as const;
+---
+<Base title={copy.title} suffix={copy.title.length + 12 <= 60} description={copy.description} jsonld={[app, faqLd(copy.faqs)]}>
+<div class="wrap tool">
+  <h1>{copy.h1}</h1>
+  <p class="tool-intro">{copy.intro}</p>
+  <section class="calc narrow" aria-labelledby="calc-h">
+    <h2 id="calc-h" class="sr">Print size picker</h2>
+    <form id="ps-form" class="calc-pane" onsubmit="return false">
+      <div class="calc-row">
+        <label>Placement
+          <select id="ps-placement" name="placement">
+            {groups.map((g) => <optgroup label={g}>{PLACEMENTS.filter((p) => p.group === g).map((p) => <option value={p.id} selected={p.id === 'left-chest'}>{p.name}</option>)}</optgroup>)}
+          </select>
+        </label>
+        <label>Garment size
+          <select id="ps-size" name="size">{SIZE_KEYS.map((k) => <option value={k} selected={k === 'adult'}>{SIZE_LABELS[k]}</option>)}</select>
+        </label>
+      </div>
+      <output id="ps-out" for="ps-placement ps-size" aria-live="polite" class="calc-out ps-out" set:html={first} />
+    </form>
+    <p class="calc-foot"><a class="btn" data-pass-src href={`/dpi-checker?src=${SRC}`}>Check my file at this size →</a> <span class="muted small">No upload here, nothing stored. Your shop confirms the final size on your proof.</span></p>
+  </section>
+  <div class="narrow prose">
+    <h2>{copy.answerHeading}</h2>
+    <p class="answer" set:html={copy.directAnswer} />
+
+    <h2 id="size-chart">Print size chart by placement and shirt size</h2>
+    <p class="muted small">Width × height in inches. Adult sizes are published ranges, with a typical size where the guides name one. Youth and 2XL+ ranges marked “derived” apply ScreenPrinting.com’s published scaling rule to the adult standard, and the youth ranges are widened to include Stahls’ published youth sizes where it gives them.</p>
+    <table class="ps-chart">
+      <thead><tr><th scope="col">Placement</th><th scope="col">{SIZE_LABELS.adult}</th><th scope="col">{SIZE_LABELS.youth}</th><th scope="col">{SIZE_LABELS.xl}</th></tr></thead>
+      <tbody>
+        {PLACEMENTS.map((p) => {
+          const a = sizeFor(p, 'adult'), y = sizeFor(p, 'youth'), x = sizeFor(p, 'xl');
+          const cellFor = (z: typeof a) => z.ok
+            ? <><span>{sizeCell(z)}</span>{z.derived ? <span class="ps-tag">derived</span> : <span class="ps-sub">same as adult</span>}</>
+            : <span class="muted">No source</span>;
+          return (
+            <tr>
+              <th scope="row">{p.name}<span class="ps-sub">{p.group}</span></th>
+              <td><span>{sizeCell(a)}</span>{typicalCell(a) && <span class="ps-sub">Typical {typicalCell(a)}</span>}<Fragment set:html={citeHtml(p.cites)} /></td>
+              <td>{cellFor(y)}</td>
+              <td>{cellFor(x)}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+    <p class="muted small">“No source” means none of the guides gives a size for that placement and garment size. Toddler sizes are published by Stahls' (5.5 in centered, 2.5 in left chest or pocket) but are not in the picker.<Fragment set:html={citeHtml([1])} /></p>
+
+    <h2 id="from-collar">Where each print starts, measured from the collar</h2>
+    <div class="ps-cards">
+      {PLACEMENTS.map((p) => (
+        <section class="ps-card">
+          <h3>{p.name}<Fragment set:html={citeHtml(p.cites)} /></h3>
+          <dl>
+            {SIZE_KEYS.map((k) => <><dt>{SIZE_LABELS[k]}</dt><dd>{p.from[k]}</dd></>)}
+          </dl>
+          {p.note && <p class="muted small">{p.note}</p>}
+        </section>
+      ))}
+    </div>
+
+    <Content />
+    <Faq faqs={copy.faqs} />
+    <p class="ctas"><a class="btn" data-pass-src href={`/dpi-checker?src=${SRC}`}>Check my file at this size →</a> <a class="btn alt" data-pass-src href={`/?src=${SRC}`}>Put the checker on my site</a></p>
+    <ToolExtras tool="t-shirt-print-size-guide" sources={copy.sources} />
+    <p class="byline small">By the OKtoPress team · Last updated December 8, 2026</p>
+  </div>
+</div>
+<script>
+  import { pick, resultHtml, type SizeKey } from '../lib/print-sizes';
+  const pl = document.getElementById('ps-placement') as HTMLSelectElement;
+  const sz = document.getElementById('ps-size') as HTMLSelectElement;
+  const out = document.getElementById('ps-out') as HTMLElement;
+  let tracked = false;
+  function update() {
+    const r = pick(pl.value, sz.value as SizeKey);
+    if (!r) return;
+    out.innerHTML = resultHtml(r);
+    // GA4 tool_used, once per page view, on the first change. gtag exists only on the live www host (see Ga.astro).
+    if (!tracked) { tracked = true; if (typeof (window as any).gtag === 'function') (window as any).gtag('event', 'tool_used', { tool: 't_shirt_print_size_guide', result: r.ok ? 'ok' : 'no_source' }); }
+  }
+  pl.addEventListener('change', update);
+  sz.addEventListener('change', update);
+</script>
+</Base>

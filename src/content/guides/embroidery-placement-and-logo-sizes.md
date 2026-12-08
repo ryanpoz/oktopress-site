@@ -4,6 +4,7 @@ tag: placement
 title: "Embroidery Placement and Logo Sizes"
 summary: "Size an embroidery logo by placement, like a print, but keep lettering at least 4 mm tall. Use typical supplier widths and confirm with the shop."
 pubDate: 2026-11-16
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, embroidery-pricing-calculator, t-shirt-print-size-guide]
@@ -41,6 +42,8 @@ For a stitch range and price at that width, use the [embroidery pricing calculat
 ## Where does a logo go for embroidery?
 
 It goes in the same kinds of places as a printed logo: left chest, sleeve, full front or back, and, for caps, the front of the hat. The shop will place it to suit the garment, the hoop and your design.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a></sup>
+
+For printed logos rather than embroidered ones, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=embroidery-placement-and-logo-sizes).
 
 Typical starting widths, from published supplier placement guides, are:<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a></sup>
 

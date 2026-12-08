@@ -310,3 +310,16 @@ sup.cite{font-size:11px;line-height:0;margin-left:2px}sup.cite a{text-decoration
 .thub-tag{margin:0 0 16px;font-size:14px;color:var(--mut)}
 .thub-articles{margin-top:14px}
 
+.ps-out>span{display:block}.ps-title{display:block;font:600 22px/1.25 "Inter Tight",sans-serif;color:var(--ink);letter-spacing:-.01em}
+.ps-size{font:600 20px/1.3 "Inter Tight",sans-serif;color:var(--ink);margin-top:2px}.ps-typ{color:var(--ink)}.ps-basis,.ps-target,.ps-from,.ps-none{font-size:15px}
+.ps-from{margin-top:6px;padding-top:10px;border-top:1px solid #E3DCD0}.ps-from b{color:var(--ink)}.ps-target{color:var(--ink)}
+.ps-tablewrap{overflow-x:auto;margin:8px 0}.ps-px{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.ps-px th,.ps-px td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;white-space:nowrap}.ps-px tbody tr:last-child>*{border-bottom:0}
+.ps-px thead th{font:500 11px "IBM Plex Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);background:#F6F2EC}
+.ps-px tbody th{font-weight:600;color:var(--ink)}.ps-px tbody th span{display:block;font-weight:400;color:var(--mut);font-size:14px}
+.prose .ps-chart th:first-child,.prose .ps-chart td:first-child{min-width:150px}.prose .ps-chart td{min-width:140px}.prose .ps-chart tbody th{font-weight:600;background:#fff}
+.prose .ps-chart tbody th:first-child{position:sticky;left:0;box-shadow:1px 0 0 var(--line)}
+.ps-sub{display:block;font-size:13px;font-weight:400;color:var(--mut)}.ps-tag{display:inline-block;margin-left:6px;font:500 10px "IBM Plex Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);border:1px solid #CFC8BD;border-radius:999px;padding:1px 6px;vertical-align:1px}
+.ps-cards{display:grid;gap:14px;margin:8px 0 22px}.ps-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.narrow .ps-card h3{margin:0 0 8px;font-size:19px}.ps-card dl{margin:0}.ps-card dt{font:500 12px "IBM Plex Mono",monospace;letter-spacing:.05em;text-transform:uppercase;color:var(--mut);margin-top:8px}.ps-card dd{margin:2px 0 0}.ps-card p{margin:10px 0 0}
+@media(max-width:900px){.ps-title{font-size:19px}.ps-size{font-size:18px}.ps-px th,.ps-px td{padding:8px 10px}}

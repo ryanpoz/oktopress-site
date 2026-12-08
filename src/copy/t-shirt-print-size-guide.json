@@ -1,0 +1,56 @@
+{
+  "title": "T-Shirt Print Size and Placement Chart",
+  "description": "Typical T-shirt print sizes by placement (left chest, full front, back, sleeve and more) for youth, adult and 2XL+, plus the pixels needed at 300 DPI. Free.",
+  "h1": "T-shirt print size and placement chart",
+  "intro": "Pick a placement and a shirt size to see the typical print size and the pixels you need at 300 DPI.",
+  "answerHeading": "How big should a print be on a T-shirt?",
+  "directAnswer": "<strong>A left-chest print is usually about 3.5 inches wide, and an adult full front is usually 11 to 12 inches wide.</strong> A full back is typically 10 to 14 inches wide and a sleeve print 1 to 4 inches. Youth shirts take a smaller print and 2XL and up can take a little more.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a>, <a href=\"#source-3\" aria-label=\"Source 3\">3</a></sup>",
+  "faqs": [
+    {
+      "q": "How big should a left-chest print be?",
+      "a": "About 3.5 inches wide is the usual size. Supplier guides say to keep it under 4 inches and many printers prefer 3 to 3.5 inches, though the published range is 2.5 to 5 inches. It sits about 2.5 to 3 inches down from the collar and 3.5 to 4 inches over from the center seam."
+    },
+    {
+      "q": "How big is a full-front print on a T-shirt?",
+      "a": "For an adult shirt, 11 inches wide is the standard, and up to 12 inches wide is common. Height runs from about 10 to 14 inches, and 12 × 14 inches is a published maximum imprint area. Oversized retail prints go larger, to about 15 inches wide and 16 inches tall."
+    },
+    {
+      "q": "How far down from the collar should a front print go?",
+      "a": "Stahls' says 3 to 3.5 inches for an adult centered design, and ScreenPrinting.com says about 2.5 to 3 inches, or 3 inches for a full front. Youth shirts go higher, about 2 to 3 inches, and 2XL and larger go lower, about 2.75 to 3.75 inches. The guides call these starting points, so confirm with your shop."
+    },
+    {
+      "q": "Should a youth shirt get a smaller print?",
+      "a": "Usually, yes. ScreenPrinting.com says to scale a youth print down by roughly 15% to 20%. Stahls' lists a centered youth design at 10.5 inches (medium and large) or 8.5 inches (small), against 11 inches for adult, but keeps a left-chest print at 3.5 inches for youth."
+    },
+    {
+      "q": "How many pixels do I need for a full-front print?",
+      "a": "At 300 DPI, an 11 inch wide print needs 3,300 pixels across and a 12 inch print needs 3,600. At the 150 DPI minimum that is 1,650 and 1,800 pixels, which the OKtoPress checker rates amber because it may look soft. Pick a placement in the picker above for its exact pixel counts."
+    },
+    {
+      "q": "Do these sizes work for screen printing, DTF and embroidery?",
+      "a": "ScreenPrinting.com says these measurements apply to screen printing, DTF transfers and other heat-applied graphics. Embroidery is also limited by hoop size and how small thread can sew, so use the embroidery placement guide for that. In every case your shop confirms the final size on the proof."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Stahls', \"The Ultimate Guide to Design Size & Placement\", Vol. 3 (2016 PDF). T-shirts: adult centered design 11 × 11 in, 3–3.5 in down from the collar; youth 10.5 in (medium/large) and 8.5 in (small), 2–3 in down; toddler 5.5 in; left chest/pocket 3.5 in (toddler 2.5 in), 5.5–8 in down from the shoulder's left seam and 4–6 in over from the center; full front and full back maximum imprint area 12 × 14 in; sleeve imprint area 3.5 × 3.5 in. Reopened 2026-12-08.",
+      "url": "https://assets.stahls.com/stahls/content/pdf/ebooks/Design-Placement-Guide-Links-20160929.pdf"
+    },
+    {
+      "text": "Robb Cummings, \"T-Shirt Design Placement Guide: Your Easy Reference For Industry Standard Layouts\", ScreenPrinting.com (Ryonet), June 12, 2026. Standard sizes and positions from the collar for left chest, center chest, full front (and oversized), sleeve, back collar, upper back, full back and neck label; youth prints scaled down roughly 15–20% and placed 2–2.5 in from the collar; XXL and larger scaled up 15% if needed and placed 2.75–3.75 in from the collar. Reopened 2026-12-08.",
+      "url": "https://www.screenprinting.com/blogs/news/t-shirt-design-placement-guide-your-easy-reference-for-industry-standard-layouts"
+    },
+    {
+      "text": "Jacelyn Wedman, \"A Guide to Industry Standard for Screen Print Placements and Dimensions\", ScreenPrinting.com (Ryonet), April 10, 2024. Quick-reference size ranges: left chest 2.5–5 in, center chest 6–10 in wide, full front 12 in wide and 10–14 in tall, oversized front 12–15 × 14–16 in, back collar 1–3 in, upper back 10–14 in wide, full back 10–14 in wide and 6–15 in tall, sleeve 1–4 in; neck labels no larger than 3–3.5 in. Reopened 2026-12-08.",
+      "url": "https://www.screenprinting.com/blogs/news/a-guide-to-industry-standard-for-screen-print-placements-and-dimensions"
+    },
+    {
+      "text": "Stahls', \"Design Placement Tips\" (T-shirts: 7.5–9 in from the shoulder's left seam and 4–6 in from the center; described as guidelines to adjust for the type and size of the garment). Reopened 2026-12-08.",
+      "url": "https://www.stahls.com/design-placement-tips"
+    },
+    {
+      "text": "OKtoPress, \"Free DPI and ink color checker\" (green 300+ DPI, amber 150–299, red under 150). Read 2026-12-08.",
+      "url": "https://www.oktopress.com/dpi-checker"
+    }
+  ]
+}

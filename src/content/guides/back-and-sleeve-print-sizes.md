@@ -4,6 +4,7 @@ tag: placement
 title: "Back and Sleeve Print Sizes"
 summary: "A typical full-back print is 10 to 14 inches wide; a typical sleeve print is 1 to 4 inches. Starting positions from supplier guides."
 pubDate: 2026-12-02
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, pixels-to-inches, t-shirt-print-size-guide]
@@ -39,6 +40,8 @@ sources:
 ## How big should a full-back print be?
 
 It's often 10 to 14 inches wide, with a published maximum imprint area of 12 × 14 inches.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a></sup>
+
+To compare back, sleeve, front and nape prints side by side, by shirt size, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=back-and-sleeve-print-sizes).
 
 ScreenPrinting.com's 2024 guide lists that 10 to 14 inch range (6 to 15 inches tall) and calls 12 inches wide a good rule of thumb for 13 × 19 inch film. Its 2026 guide lists a standard full-back size of 12 × 14 inches, and an oversized range up to 13 × 16 inches. Those are starting points; the length you can print also depends on the shop's equipment and the shirt.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
 

@@ -4,6 +4,7 @@ tag: placement
 title: "Left-Chest Logo Size and Placement"
 summary: "A left-chest logo is usually about 3.5 inches wide. Starting positions from supplier guides, and the pixels you need at 300 DPI."
 pubDate: 2026-12-02
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, pixels-to-inches, t-shirt-print-size-guide]
@@ -83,5 +84,7 @@ The [embroidery placement and logo sizes](/guides/embroidery-placement-and-logo-
 ## Does the size change on a youth shirt?
 
 It can, and the published guides don't give one youth left-chest width.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-4" aria-label="Source 4">4</a></sup>
+
+For every placement by shirt size, with youth and 2XL+ ranges and a pixel picker, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=left-chest-logo-size).
 
 Stahls' lists 3.5 × 3.5 inches for youth small through medium/large, and 2.5 × 2.5 inches for toddler. The 2026 ScreenPrinting.com guide says to scale a print down by roughly 15 to 20 percent on youth garments, and to keep the top of the design about 2 to 2.5 inches from the collar. Ask your shop which starting size they use.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-4" aria-label="Source 4">4</a></sup>
