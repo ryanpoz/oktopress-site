@@ -1,7 +1,7 @@
 ---
 type: article
 tag: placement
-title: "Back and Sleeve Print Sizes"
+title: "Back and Sleeve Print Size Chart"
 summary: "A typical full-back print is 10 to 14 inches wide; a typical sleeve print is 1 to 4 inches. Starting positions from supplier guides."
 pubDate: 2026-12-02
 updatedDate: 2026-12-08
@@ -40,6 +40,16 @@ sources:
 ## How big should a full-back print be?
 
 It's often 10 to 14 inches wide, with a published maximum imprint area of 12 × 14 inches.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a></sup>
+
+| Placement | Published size | Position | Source |
+|---|---|---|---|
+| Full back | 10–14 in wide, 6–15 in tall; 12 in wide as a rule of thumb | Not listed | ScreenPrinting.com, 2024 <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup> |
+| Full back | Standard 12 × 14 in; oversized up to 13 × 16 in | 3–4 in down from the collar line | ScreenPrinting.com, 2026 <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> |
+| Full back | Max imprint area 12 × 14 in | Not listed | Stahls' <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> |
+| Sleeve (short) | 1–4 in | Not listed | ScreenPrinting.com, 2024 <sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup> |
+| Sleeve (short) | Standard 2.5 × 1 in | Centered, about 1 in above the bottom hem | ScreenPrinting.com, 2026 <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> |
+| Sleeve (left or right) | Imprint area 3.5 × 3.5 in | Not listed | Stahls' <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> |
+| Long sleeve | Up to 2.5 in wide × 14 in long | Stops about 3.5 in above the cuff | ScreenPrinting.com, 2026 <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> |
 
 To compare back, sleeve, front and nape prints side by side, by shirt size, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=back-and-sleeve-print-sizes).
 

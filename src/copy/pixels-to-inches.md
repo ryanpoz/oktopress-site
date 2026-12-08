@@ -55,6 +55,24 @@ Here's the quick table. Find your pixel width, then read across.<sup class="cite
 
 Check the height the same way if your design is tall and narrow.
 
+## Inches to pixels at 300 and 150 DPI
+
+To go the other way, multiply the inches by the PPI. Find your print width in inches, then read across.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>
+
+| Inches | Pixels at 300 DPI (sharp) | Pixels at 150 DPI (minimum) |
+|---:|---:|---:|
+| 2 | 600 | 300 |
+| 3 | 900 | 450 |
+| 3.5 | 1,050 | 525 |
+| 4 | 1,200 | 600 |
+| 5 | 1,500 | 750 |
+| 6 | 1,800 | 900 |
+| 8 | 2,400 | 1,200 |
+| 10 | 3,000 | 1,500 |
+| 12 | 3,600 | 1,800 |
+| 14 | 4,200 | 2,100 |
+| 15 | 4,500 | 2,250 |
+
 ## Does a big banner need 300 PPI?
 
 Not always, because big prints are usually seen from farther away. Things viewed from a distance, like posters, banners and billboards, can use a much lower PPI.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> Your sign shop will tell you what it needs for the size and viewing distance. For shirts, which people see up close, plan on 300.

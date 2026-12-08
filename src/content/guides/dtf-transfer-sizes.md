@@ -1,7 +1,7 @@
 ---
 type: article
 tag: dtf
-title: "DTF Transfer Sizes for Shirts"
+title: "DTF Transfer Size Chart for Shirts"
 summary: "A DTF transfer is the size of the print it becomes. Typical shirt widths by placement, and the pixels you need at 300 DPI."
 pubDate: 2026-11-18
 updatedDate: 2026-12-08

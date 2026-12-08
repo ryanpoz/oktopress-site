@@ -1,6 +1,6 @@
 {
-  "title": "Pixels to Inches Calculator for Print (300 DPI)",
-  "description": "Convert pixels to inches at 300 or 150 DPI and see how big your image can print. A 3,000 px image prints 10 inches wide at 300 DPI. Free.",
+  "title": "Pixels (px) to Inches Converter & Inches to Pixels",
+  "description": "Convert pixels (px) to inches and inches to pixels at 300 or 150 DPI with this free converter. A 3,000 px image prints 10 inches wide at 300 DPI.",
   "h1": "Pixels to inches calculator",
   "intro": "Type a pixel width to see how big it can print at 300 DPI.",
   "answerHeading": "How many inches will my image print?",
