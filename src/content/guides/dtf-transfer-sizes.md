@@ -63,7 +63,6 @@ For published size ranges by placement and shirt size, with youth and 2XL+, see 
 
 The last column is the biggest typical width times 300, so a file that size covers the whole range. Sizes still vary by shop, shirt size and design. For left-chest position see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dtf-transfer-sizes); for back and sleeve, [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dtf-transfer-sizes). The full chart lives on [What DPI do you need for a shirt print?](/guides/dpi-for-shirt-printing?src=dtf-transfer-sizes).
 
-[[FIG dtf-transfer-sizes]]
 
 ## How many pixels does a DTF transfer need at that size?
 

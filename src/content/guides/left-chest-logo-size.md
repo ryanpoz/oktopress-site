@@ -64,7 +64,6 @@ They also measure from different points. Use these ranges as a starting point, a
 
 The two Stahls' down-from-seam ranges do not match each other. The ScreenPrinting.com figures are not a conversion of the Stahls' figures: they start from the collar and the center seam, and they go to the *center* of the design. A later interactive size guide should show both systems, not pick one and hide the other. Stahls' describes its tips as guidelines, to be adjusted for the garment.<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>
 
-[[FIG left-chest-position]]
 
 ## How many pixels does a left-chest logo need?
 

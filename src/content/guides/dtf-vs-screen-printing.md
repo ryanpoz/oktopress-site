@@ -67,7 +67,6 @@ For screen printing, send a vector file if you have one, or a sharp PNG, and exp
 
 For typical transfer widths, see [DTF transfer sizes for shirts](/guides/dtf-transfer-sizes?src=dtf-vs-screen-printing). For how DTF compares with direct-to-garment printing, see [DTG vs DTF](/guides/dtg-vs-dtf?src=dtf-vs-screen-printing).
 
-[[FIG dtf-vs-screen]]
 
 > **Worked example** (example numbers; method choice only, no prices)
 > A customer of Example Print Co. (demo) wants 12 shirts with a full-color illustrated logo, and also asks about 200 shirts with a two-color wordmark. The shop might quote the 12-shirt illustrated job as DTF, because it avoids making screens for a short, many-color run. The 200-shirt two-color job is the kind of work screen printing is built for. The customer would still get a proof before anything is printed.

@@ -73,7 +73,6 @@ You need 300 DPI at the final print size, whether the shirt is screen printed or
 
 The key words are "at print size." The DPI number saved in your file doesn't change how it prints. A PNG can store an intended pixel size, but that part is optional, and if it's missing the physical size isn't set at all.<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a></sup> Only the pixels count.
 
-[[FIG dpi-comparison]]
 
 ## How many pixels is that for my print size?
 
@@ -112,7 +111,6 @@ A left-chest logo is usually about 3.5 inches wide and an adult full-front print
 
 The last column is the biggest typical width times 300, so a file that size covers the whole range. The position column lists only sourced starting points, labelled by measurement system, and is not a single standard. Confirm with your shop.
 
-[[FIG shirt-placement]]
 
 Width is only half of placement. The two supplier systems do not measure from the same point, so both are shown in the table rather than combined into one offset. For the left-chest comparison in more detail, see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dpi-for-shirt-printing). For back and sleeve, see [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dpi-for-shirt-printing).<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-10" aria-label="Source 10">10</a>, <a href="#source-11" aria-label="Source 11">11</a></sup> For every placement in one chart, with youth and 2XL+ ranges and a picker that shows the pixels each print needs, use the [shirt print size and placement chart](/t-shirt-print-size-guide?src=dpi-for-shirt-printing).
 

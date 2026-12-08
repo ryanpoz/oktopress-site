@@ -46,7 +46,6 @@ In direct-to-film printing, the design is typically printed, mirrored, in CMYK o
 
 A FESPA article (7 March 2024) also notes that DTF ink sits on top of the material, while DTG ink can penetrate the fabric, which can give a more natural feel.<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup>
 
-[[FIG dtg-vs-dtf]]
 
 ## Which fabrics suit DTG or DTF?
 

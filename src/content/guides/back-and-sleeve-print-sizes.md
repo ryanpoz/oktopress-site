@@ -63,7 +63,6 @@ A 2026 equipment guide places a full-back print 3 to 4 inches down from the coll
 
 <!-- FLAG: a 2024 figure that placed back prints "about 6 inches down from the hem" is omitted, because it isn't clear which hem that means. Upper-back (12 × 4 in, 4 in down from the rear collar in the 2026 guide) is left out of the body to keep this article on full back and sleeves. -->
 
-[[FIG back-sleeve-placement]]
 
 ## How big should a sleeve print be?
 

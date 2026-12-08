@@ -57,7 +57,6 @@ DTF prints white ink and adhesive under every visible pixel, so a white or color
 
 All visible parts of the design should be fully opaque, and everything that should not print should be fully transparent — not a pale gray, and not a background you hoped would disappear.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
 
-[[FIG dtf-white-box]]
 
 ## Why do soft shadows and glows print badly on DTF?
 

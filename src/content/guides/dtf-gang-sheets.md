@@ -50,7 +50,6 @@ The same article says the space between graphics is up to the user. The speciali
 >
 > At 300 DPI, the 11 inch design in that example needs 3,300 pixels across (11 × 300); each 4 inch design needs 1,200 pixels; each 3 inch design needs 900 pixels.
 
-[[FIG gang-sheet]]
 
 For typical shirt transfer sizes to plan those designs, see [DTF transfer sizes for shirts](/guides/dtf-transfer-sizes?src=dtf-gang-sheets). Check each file with the [DTF artwork checklist](/guides/dtf-artwork-checklist?src=dtf-gang-sheets) rules — transparent background, no soft shadows — because a problem on one design is still a problem when it shares a sheet.
 
