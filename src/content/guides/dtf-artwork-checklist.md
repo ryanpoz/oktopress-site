@@ -4,6 +4,7 @@ tag: dtf
 title: "DTF Artwork Checklist"
 summary: "Send a PNG with a transparent background at 300 DPI at the transfer size. Avoid soft shadows and glows, and keep lines thick enough."
 pubDate: 2026-11-17
+updatedDate: 2026-12-08
 draft: false
 pillar: true
 startHereOrder: 4
@@ -31,9 +32,7 @@ sources:
     url: "https://www.oktopress.com/guides/dpi-for-shirt-printing"
 ---
 
-**[Check my DTF file →](/dpi-checker?src=dtf-artwork-checklist)** Pick DTF and type the transfer width. Free, no sign-up. It's an estimate, and your shop confirms on the proof.
-
-<!-- NEW TOOL SLOT: /dtf-checker (planned; 404 today). Interim: the checker link above. -->
+**[Check my DTF file →](/dtf-checker?src=dtf-artwork-checklist)** Upload your file and type the transfer width to test the background, soft edges, resolution, gang sheet fit and thin lines. Free, no sign-up. It's an estimate, and your shop confirms on the proof.
 
 > **Run a print shop? Add this check to your DTF order form so customers fix art before they send it.** → [Start free](/for-shops?src=dtf-artwork-checklist)
 >

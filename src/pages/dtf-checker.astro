@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import ToolExtras from '../components/ToolExtras.astro';
+import { SITE } from '../site';
+import { faqLd } from '../lib/schema';
+import copy from '../copy/dtf-checker.json';
+import { Content } from '../copy/dtf-checker.md';
+const app = { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: 'OKtoPress free DTF artwork checker', url: SITE.url + '/dtf-checker',
+  description: copy.description, applicationCategory: 'DesignApplication', operatingSystem: 'Any (web browser)',
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, author: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url },
+  publisher: { '@type': 'Organization', name: 'OKtoPress', url: SITE.url }, dateModified: '2026-12-08' };
+---
+<Base title={copy.title} suffix={copy.title.length + 12 <= 60} description={copy.description} jsonld={[app, faqLd(copy.faqs)]}>
+<div class="wrap tool">
+  <h1>{copy.h1}</h1>
+  <p class="tool-intro">{copy.intro}</p>
+  <iframe id="checker" class="checker" data-pass-src src={SITE.checker + '/dtf-checker?embed=1'} title="OKtoPress free DTF artwork checker" loading="lazy"></iframe>
+  <script is:inline>
+  // The checker reports its height; the frame grows and shrinks to fit the result instead of scrolling inside a box.
+  // Also pass the page's UTM tags and the site that linked here, so tool usage can show where runs came from (no personal data).
+  (function(){var f=document.getElementById('checker');if(!f)return;var o;try{o=new URL(f.getAttribute('src'),location.href).origin}catch(e){return}
+  try{var q=new URLSearchParams(location.search),u=new URL(f.getAttribute('src'),location.href);
+   ['utm_source','utm_medium','utm_campaign'].forEach(function(k){if(q.get(k))u.searchParams.set(k,q.get(k))});
+   if(document.referrer){var rh=new URL(document.referrer).host;if(rh&&rh!==location.host)u.searchParams.set('ref',rh)}
+   f.setAttribute('src',u.toString())}catch(e){}
+  addEventListener('message',function(e){if(e.origin!==o||e.source!==f.contentWindow||!e.data||e.data.type!=='artchecker:height')return;
+   var h=Math.max(520,Math.min(6000,+e.data.h||0));f.style.height=(h+2)+'px'})})();
+  </script>
+  <div class="narrow prose">
+    <h2>{copy.answerHeading}</h2>
+    <p class="answer" set:html={copy.directAnswer} />
+    <Content />
+    <Faq faqs={copy.faqs} />
+    <p class="ctas"><a class="btn" href="#checker">Check my file</a> <a class="btn alt" data-pass-src href="/?src=dtf-checker">Start free</a></p>
+    <ToolExtras tool="dtf-checker" sources={copy.sources} />
+    <p class="byline small">By the OKtoPress team · Last updated December 8, 2026</p>
+  </div>
+</div>
+</Base>

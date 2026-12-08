@@ -34,9 +34,7 @@ sources:
   - text: "No sourced, dated DTF price per size or per sheet was verified for this draft. The gang-sheet *method* (sheet cost divided by the number of designs) is explained in /guides/dtf-gang-sheets, which ships with this batch. Read 2026-12-03."
 ---
 
-**[Check my file at the transfer size →](/dpi-checker?src=dtf-transfer-sizes)** Pick DTF and type the width. For other sizes, use the [pixels to inches calculator](/pixels-to-inches?src=dtf-transfer-sizes).
-
-<!-- NEW TOOL SLOT: /dtf-checker (planned; 404 today) and /t-shirt-print-size-guide (placement; 404 today). Interim: the links above, with DTF selected. -->
+**[Check my file at the transfer size →](/dtf-checker?src=dtf-transfer-sizes)** Upload your file and type the width. For other sizes, use the [pixels to inches calculator](/pixels-to-inches?src=dtf-transfer-sizes).
 
 ## What size should a DTF transfer be?
 
@@ -73,7 +71,7 @@ That is the same rule as any other shirt print: a 3.5 inch left-chest transfer n
 > **Worked example** (example numbers)
 > A customer of Example Print Co. (demo) wants a DTF transfer for a 12 inch full front. Their PNG is 2,400 pixels across. That's 2,400 ÷ 12 = 200 DPI at the transfer size, which the checker shows as amber (150 to 299). The same file would be 300 DPI up to 8 inches (2,400 ÷ 300), so it would be fine for a smaller placement, but Example Print Co. would ask for a bigger file or a vector before pressing a 12 inch transfer.
 
-In the [free art checker](/dpi-checker?src=dtf-transfer-sizes), pick DTF and type the transfer width. When you pick DTF, the checker also looks for soft shadows and glows, lines thinner than 0.5 mm at your print size, and a file without a transparent background.<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a></sup>
+In the [free DTF artwork checker](/dtf-checker?src=dtf-transfer-sizes), upload your file and type the transfer width. The [free art checker](/dpi-checker?src=dtf-transfer-sizes) does the same for other print methods. When you pick DTF there, it also looks for soft shadows and glows, lines thinner than 0.5 mm at your print size, and a file without a transparent background.<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a></sup>
 
 The rest of the artwork checks (transparent backgrounds, thin lines, and so on) belong in the [DTF artwork checklist](/guides/dtf-artwork-checklist?src=dtf-transfer-sizes).
 

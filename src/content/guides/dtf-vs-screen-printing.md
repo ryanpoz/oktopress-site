@@ -4,6 +4,7 @@ tag: dtf
 title: "DTF vs Screen Printing for Your Design"
 summary: "Screen printing suits larger runs of a few solid colors, because each color is a screen. DTF prints on film and heat-presses it, so full-color art and short runs don't need screens."
 pubDate: 2026-11-23
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, dtf-checker, screen-print-color-counter]
@@ -29,9 +30,9 @@ sources:
     url: "https://www.oktopress.com/dpi-checker"
 ---
 
-**[Check my file →](/dpi-checker?src=dtf-vs-screen-printing)** Pick DTF or screen print. Free, no sign-up. Your shop confirms the method on the proof.
+**[Check my DTF file →](/dtf-checker?src=dtf-vs-screen-printing)** Free, no sign-up. For screen printing, use the [art checker](/dpi-checker?src=dtf-vs-screen-printing). Your shop confirms the method on the proof.
 
-<!-- NEW TOOL SLOT: /dtf-checker and /screen-print-color-counter (planned; 404 today). Interim: the checker above. -->
+<!-- NEW TOOL SLOT: /screen-print-color-counter (planned; 404 today). Interim: the art checker above. -->
 
 ## Is DTF or screen printing better for my design?
 

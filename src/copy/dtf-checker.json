@@ -1,0 +1,88 @@
+{
+  "title": "Free DTF Artwork Checker",
+  "description": "Upload a PNG, JPG, SVG or PDF and check it for DTF: transparent background, soft shadows, resolution at print size, gang sheet fit and thin lines. Free.",
+  "h1": "DTF artwork checker",
+  "intro": "Upload your file and type the print width. You get a pass, warning or fail for the background, soft edges, resolution, gang sheet fit and thin lines.",
+  "answerHeading": "How do I check my artwork for DTF?",
+  "directAnswer": "<strong>A DTF file needs a transparent background, no semi-transparent pixels, and enough pixels for the print size: 300 DPI is the target and 150 DPI is the practical minimum.</strong> The checker tests all of that on your file, plus whether the design fits common gang sheet widths and whether any lines are thinner than 0.5 mm. Each check shows pass, warning or fail in plain words, with the fix.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a>, <a href=\"#source-3\" aria-label=\"Source 3\">3</a></sup>",
+  "faqs": [
+    {
+      "q": "What does a DTF file need?",
+      "a": "Suppliers ask for a PNG with a transparent background, built at the exact print size at 300 DPI. They also ask for no soft shadows, glows or fades, and lines no thinner than about 0.5 mm (Wellington House) or 1 pt (Punch Transfers)."
+    },
+    {
+      "q": "Why do semi-transparent pixels cause problems?",
+      "a": "DTF prints a white layer under the colours. A pixel that is only partly opaque can still get white ink and adhesive, so a shadow or glow can show up as a halo, a whitish border or a grey patch. Suppliers say to keep every visible pixel fully opaque, or use a halftone dot pattern for fades."
+    },
+    {
+      "q": "Can I use a JPG for DTF?",
+      "a": "You can upload one here, but it will fail the background check. A JPG cannot hold transparency, so its background prints as a solid box. Export the art as a PNG with a transparent background."
+    },
+    {
+      "q": "What DPI should a DTF file be?",
+      "a": "300 DPI at the final print size is the target, and the checker shows green from 300 DPI up. Punch Transfers calls 150 DPI the practical minimum, so 150 to 299 shows amber and under 150 shows red. Changing the DPI number in an editor does not add detail, only more real pixels do."
+    },
+    {
+      "q": "What gang sheet widths does it compare against?",
+      "a": "13, 16, 22 and 24.5 inches, which are film widths that suppliers list on their gang sheet pages, plus 20 inches, the widest design one supplier prints. 22 inches is the most common in our sources. Widths and usable print area vary by supplier, so ask yours."
+    },
+    {
+      "q": "Does it check color mode?",
+      "a": "No. Suppliers disagree: Punch Transfers asks for RGB, while Wellington House recommends CMYK. Ask your shop which they want."
+    },
+    {
+      "q": "What happens to my upload?",
+      "a": "Art you upload is used only to make your report. See the privacy page for details."
+    },
+    {
+      "q": "Is the checker free?",
+      "a": "Yes. It is free to use, with no sign-up."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Punch Transfers, \"How to Prepare Artwork for DTF Printing: File Types, Resolution, and DPI\", October 25, 2026 (PNG with a transparent background; any non-transparent pixel prints; JPG has no transparency; 300 DPI at the final print size and 150 DPI the practical minimum; avoid semi-transparent pixels, soft shadows, glows and feathered edges; lines at least about 1 pt, roughly 0.35 mm; 0.25 to 0.5 in between gang sheet designs; typical placement widths; gang sheets 22 in wide). Read 2026-12-08.",
+      "url": "https://punchtransfers.com/blogs/tips-tricks/how-to-prepare-artwork-for-dtf-printing"
+    },
+    {
+      "text": "Wellington House, \"Artwork Guidelines for DTF\" (backgrounds in the file will print; JPG files have solid backgrounds; PNG or PDF can hold transparency; hard edges, and transparencies show white ink; minimum line thickness 0.02 in or 0.5 mm; widest DTF transfer 20 in; raster files best at 300 dpi at the desired size; recommends CMYK values). Read 2026-12-08.",
+      "url": "https://www.housedtf.com/resources/artwork-guidelines.html"
+    },
+    {
+      "text": "TPOP Help Center, \"Technical Constraints\" (DTF prints a white ink underlayer, so semi-transparent pixels may get white ink and adhesive and cause halos, whitish borders or grey areas; all visible parts should be 100% opaque or fully transparent; gradients are fine while every colour stays opaque). Their separate 2,000 px at 150 DPI production note is not used as a target here. Read 2026-12-08.",
+      "url": "https://help.tpop.com/en/impression-a-la-demande/on-demand-products/technical-constraints"
+    },
+    {
+      "text": "Ginny Mumm, \"Gang Sheets and ROI\", Roland DGA, November 27, 2024 (specialist prefers 0.5 in between graphics; some print-for-you services specify 0.25 to 0.5 in; gang sheet width is typically the printer's maximum media width). Read 2026-12-08.",
+      "url": "https://www.rolanddga.com/blog/gang-sheets-and-roi"
+    },
+    {
+      "text": "Gimme Vibes, \"DTF Gang Sheet Builder, 13 in wide\" (sheet width fixed at 13 in; 300 DPI recommended). Read 2026-12-08.",
+      "url": "https://gimmevibes.com/products/custom-dtf-gang-sheet-builder"
+    },
+    {
+      "text": "A One Printing Supplies, \"16\\\" Gang Sheet Builder\" (all transfers printed on a 16 in wide roll). Read 2026-12-08.",
+      "url": "https://dtfsuppliesonline.com/products/build-a-gang-sheet"
+    },
+    {
+      "text": "Merch Unlimited, \"DTF Gang Sheet Builder\" (every gang sheet is 22 in wide, lengths 12 to 240 in; 300 DPI at the size you plan to press; transparent PNG gives the cleanest results). Read 2026-12-08.",
+      "url": "https://merchunlimited.com/pages/gang-sheet-builder"
+    },
+    {
+      "text": "Teddy Transfers, \"DTF Gang Sheet Builder\" (22 in wide fixed, any length from 5 to 150 in; PNG with a transparent background at 300 DPI, 22 in wide max; avoid JPEGs and lines thinner than 1 pt). Read 2026-12-08.",
+      "url": "https://www.teddytransfers.com/gang-sheet/"
+    },
+    {
+      "text": "Rolled Up Printing, \"DTF Gang Sheet Builder\" (22 in wide film; transparent PNG recommended; submit at 300 PPI at the final print size; remove unwanted backgrounds; avoid semi-transparent pixels unless intended). Read 2026-12-08.",
+      "url": "https://rolledupprinting.com/products/build-your-own-dtf-gang-sheet"
+    },
+    {
+      "text": "U Press Transfers, \"Gang Sheet Builder 24.5\" (24.5 in wide film, lengths 12 to 120 in; transparent PNG files at 300 DPI print best). Read 2026-12-08.",
+      "url": "https://upresstransfers.com/products/gang-sheet-builder"
+    },
+    {
+      "text": "OKtoPress, DPI checker rating bands (green at 300 DPI or more, amber 150 to 299, red under 150; DPI = pixel width ÷ print width) and the DTF artwork checklist guide. The share cut-offs for soft pixels and thin lines on this page are OKtoPress rules of thumb, not supplier numbers. Reopened 2026-12-08.",
+      "url": "https://www.oktopress.com/guides/dtf-artwork-checklist"
+    }
+  ]
+}

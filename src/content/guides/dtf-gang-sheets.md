@@ -4,6 +4,7 @@ tag: dtf
 title: "DTF Gang Sheets: How Many Designs Fit"
 summary: "A gang sheet puts several designs on one length of transfer film. How many fit depends on each design's size and the sheet width. Cost per design is the sheet cost divided by the number of designs."
 pubDate: 2026-11-20
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, dtf-checker]
@@ -25,9 +26,7 @@ sources:
   - text: "Arithmetic only: cost per design = sheet cost ÷ number of designs cut from the sheet. No dollar rate is cited. Read 2026-12-03."
 ---
 
-**[Check a design at its size →](/dpi-checker?src=dtf-gang-sheets)** Pick DTF and type each transfer width. OKtoPress does not build gang sheets.
-
-<!-- NEW TOOL SLOT: a gang-sheet fit/cost calculator is planned for later and has no URL yet. Interim: the checker above, to check each design at its transfer size. -->
+**[Check a design at its size →](/dtf-checker?src=dtf-gang-sheets)** Upload a design and type its transfer width to see its DPI and whether it fits the film widths suppliers list. OKtoPress does not build gang sheets.
 
 ## What is a DTF gang sheet?
 

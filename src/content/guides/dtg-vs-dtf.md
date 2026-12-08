@@ -4,6 +4,7 @@ tag: dtf
 title: "DTG vs DTF"
 summary: "DTG prints water-based ink onto the garment and usually needs pre-treatment. DTF prints on film with a white backing and adhesive, then heat-presses the transfer."
 pubDate: 2026-11-24
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, dtf-checker]
@@ -32,9 +33,7 @@ sources:
     url: "https://www.oktopress.com/dpi-checker"
 ---
 
-**[Check my file →](/dpi-checker?src=dtg-vs-dtf)** Pick DTF if that's the method. Free, no sign-up. Your shop confirms the process on the proof.
-
-<!-- NEW TOOL SLOT: /dtf-checker (planned; 404 today). Interim: the checker above. -->
+**[Check my DTF file →](/dtf-checker?src=dtg-vs-dtf)** Free, no sign-up. For DTG or other methods, use the [art checker](/dpi-checker?src=dtg-vs-dtf). Your shop confirms the process on the proof.
 
 ## What is the difference between DTG and DTF?
 
