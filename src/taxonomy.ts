@@ -22,5 +22,5 @@ export const TOOLS: Record<ToolSlug, { name: string; blurb: string; live: boolea
   'vector-checker': { name: 'Vector file checker', blurb: 'Check whether a file is true vector art.', live: false },
   't-shirt-print-size-guide': { name: 'Shirt print size and placement guide', blurb: 'Typical print sizes and placements by shirt size, with the pixels needed at 300 DPI.', live: true },
   'dtf-checker': { name: 'DTF artwork checker', blurb: 'Check a DTF file at the transfer size for a transparent background, soft shadows, DPI, gang sheet fit and thin lines.', live: true },
-  'screen-print-color-counter': { name: 'Screen-print color counter', blurb: 'Count the ink colors in a screen-print design.', live: false },
+  'screen-print-color-counter': { name: 'Screen print color counter', blurb: 'Estimate the ink colors and screens a screen print needs, with the underbase for dark shirts, and flag gradients and close shades.', live: true },
 };

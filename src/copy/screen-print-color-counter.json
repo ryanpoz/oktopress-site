@@ -1,0 +1,80 @@
+{
+  "title": "Free Screen Print Color Counter",
+  "description": "Upload your art to estimate how many ink colors and screens a screen print needs, with the white underbase for dark shirts. Flags gradients and close shades. Free.",
+  "h1": "Screen print color counter",
+  "intro": "Upload your design and pick the shirt color. You get an estimate of the ink colors and screens, the main colors with swatches, and flags for gradients, close shades and tiny color areas.",
+  "answerHeading": "How many colors is my design for screen printing?",
+  "directAnswer": "<strong>Count each distinct solid ink in the design: each one needs its own screen. On a dark shirt, add one more for the white underbase printed first.</strong> So a 2-color logo is 2 screens on a white shirt and usually 3 on a navy one. Photos, gradients and soft shadows don't count this way, because they print with halftone dots or simulated process. The counter does this on your file and says which case you're in.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a>, <a href=\"#source-4\" aria-label=\"Source 4\">4</a>, <a href=\"#source-5\" aria-label=\"Source 5\">5</a></sup>",
+  "faqs": [
+    {
+      "q": "How do I count the colors in my design?",
+      "a": "Count each distinct solid ink color you can see. Each one needs its own screen. The shirt color doesn't count, because those areas are the bare shirt. White counts if it prints as part of the design."
+    },
+    {
+      "q": "Does the white underbase count as a color?",
+      "a": "Usually, yes. An underbase is a white layer printed first so colors stay bright on a dark shirt, and many shops quote it as an extra color: a 2-color design on a navy shirt is printed as 3. Some shops build it into their price instead, so ask yours."
+    },
+    {
+      "q": "Why does my logo show more colors than I can see?",
+      "a": "Saved images have blended pixels along every edge (anti-aliasing), and JPG files add small color noise. The counter folds edge blends into the nearest ink, ignores colors under 0.5% of the art, and treats near-identical shades as one color, so the count is closer to the inks you'd actually print."
+    },
+    {
+      "q": "Can it count the colors in a photo?",
+      "a": "Not as a spot-color count. A photo or a gradient can't print as a few flat inks; shops print it with halftone dots, often as simulated process. The counter flags this and shows the main colors it found, but your shop decides the inks."
+    },
+    {
+      "q": "What is a highlight white?",
+      "a": "On dark shirts, some shops print white twice: the underbase first and a second white last, which brightens the print. If your art has white and the shirt is dark, the counter notes that this can add a screen."
+    },
+    {
+      "q": "Does it make color separations?",
+      "a": "No. It estimates the count and shows the main colors. Your shop or a separator makes the separations and confirms the final ink count on the proof."
+    },
+    {
+      "q": "What happens to my upload?",
+      "a": "Art you upload is used only to make your report. See the privacy page for details."
+    },
+    {
+      "q": "Is the color counter free?",
+      "a": "Yes. It is free to use, with no sign-up."
+    }
+  ],
+  "sources": [
+    {
+      "text": "Jacelyn Wedman, \"How to Show Your Customers the Importance of Printing an Underbase\", ScreenPrinting.com, January 21, 2022 (quote the underbase too: a two-color print on a navy shirt is really three colors; an underbase keeps colors vibrant on a dark shirt; it is printed first and flashed). Read 2026-12-08.",
+      "url": "https://www.screenprinting.com/blogs/news/how-to-show-your-customers-the-importance-of-printing-an-underbase"
+    },
+    {
+      "text": "Monster Press, \"How To - Check Print Colours\" (each distinct colour in a solid design needs its own screen; an underbase is a white layer printed first, essential for light colours on dark garments; with gradients, halftones or shading the count depends on the print technique; each screen adds setup, materials and labour). Read 2026-12-08.",
+      "url": "https://monsterpress.co.uk/how-artwork-effects-cost-screen-printing"
+    },
+    {
+      "text": "SMPLFD Printing Co., \"How Do I Count the Colors in My Art?\" (count each separate ink; white counts if it is part of the design; the shirt color does not count, since matching areas are the shirt showing through; this shop builds the underbase into its price; photos, gradients and shading can print with halftones or suit DTF). Read 2026-12-08.",
+      "url": "https://smplfd.com/printing/info/counting-colors"
+    },
+    {
+      "text": "Ryonet, \"A Crash Course in Halftones for Screen Printing\", ScreenPrinting.com, February 24, 2025 (halftones turn tones into dots of varying size; designs with drop shadows, shading or realistic effects need halftones; most screen print designs are one to three flat colors). Read 2026-12-08.",
+      "url": "https://www.screenprinting.com/blogs/news/a-crash-course-in-halftones-for-screen-printing"
+    },
+    {
+      "text": "Sage Larson, \"CMYK vs. Spot Color vs. Simulated Process Printing\", ScreenPrinting.com, May 6, 2022 (spot color suits logos, text and line art and doesn't work for photographic designs; simulated process uses halftones and opaque spot inks for photos and complex tonal art, on any garment color thanks to a white base). Read 2026-12-08.",
+      "url": "https://www.screenprinting.com/blogs/news/cmyk-vs-spot-vs-simulated-process-whats"
+    },
+    {
+      "text": "Scott Fresener, \"Secrets to High-End Printing on Dark Shirts\", T-Biz Network, February 1, 2021 (flash cure after the underbase; the highlight white is printed last and brightens the print). Read 2026-12-08.",
+      "url": "https://t-biznetwork.com/blogs/scottfresener/secrets-to-high-end-printing-on-dark-shirts-by-scott-fresener/"
+    },
+    {
+      "text": "Wikipedia, \"Color difference\" (ΔE*ab, the CIE76 distance in Lab color space; a difference of about 2.3 is a just noticeable difference). Read 2026-12-08.",
+      "url": "https://en.wikipedia.org/wiki/Color_difference"
+    },
+    {
+      "text": "Wikipedia, \"Spatial anti-aliasing\" (anti-aliasing smooths jagged edges in computer graphics). Read 2026-12-08.",
+      "url": "https://en.wikipedia.org/wiki/Spatial_anti-aliasing"
+    },
+    {
+      "text": "OKtoPress, \"How Many Colors Is My Design for Screen Printing?\" and the free DPI and ink color checker, which uses the same color engine (likely-ink grouping, white background removal, photo and gradient flag). The cut-offs listed as rules of thumb on this page are OKtoPress settings, not numbers from a source. Reopened 2026-12-08.",
+      "url": "https://www.oktopress.com/guides/how-many-colors-screen-printing"
+    }
+  ]
+}

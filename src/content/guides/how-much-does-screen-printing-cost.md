@@ -4,9 +4,10 @@ tag: colors-and-screen-printing
 title: "How Much Does Screen Printing Cost?"
 summary: "Screen printing cost depends mainly on the number of colors (screens), plus the quantity and the garment. Each extra color adds a screen and a press pass. Shops set their own prices."
 pubDate: 2026-12-01
+updatedDate: 2026-12-08
 draft: false
 cta: shop
-relatedTools: [dpi-checker]
+relatedTools: [dpi-checker, screen-print-color-counter]
 directAnswer: "<strong>Screen printing cost depends mainly on the number of colors (screens), the quantity and the garment.</strong> Each extra color adds a screen and a press pass. Shops set their own prices, so this page has no dollar figures and no sample rate card. Ask your shop for a quote on your art, quantity and shirts.<sup class=\"cite\"><a href=\"#source-1\" aria-label=\"Source 1\">1</a>, <a href=\"#source-2\" aria-label=\"Source 2\">2</a></sup>"
 faqs:
   - q: "Why is a one-colour print cheaper?"
@@ -30,7 +31,7 @@ sources:
     url: "https://www.oktopress.com/pricing"
 ---
 
-**[Count my colors first →](/dpi-checker?src=how-much-does-screen-printing-cost)** Free, no sign-up. The ink count is an estimate; your shop confirms it on the proof, then prices the job.
+**[Count my colors first →](/screen-print-color-counter?src=how-much-does-screen-printing-cost)** Free, no sign-up. The ink count is an estimate; your shop confirms it on the proof, then prices the job.
 
 ## What decides the cost of screen printing?
 

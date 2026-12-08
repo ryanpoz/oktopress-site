@@ -4,6 +4,7 @@ tag: colors-and-screen-printing
 title: "Screen Printing Color Separation Explained"
 summary: "Color separation splits a design into one layer per ink, and each layer becomes its own screen. Spot-color logos use a few solid layers; photos and gradients use halftone dots."
 pubDate: 2026-11-30
+updatedDate: 2026-12-08
 draft: false
 cta: customer
 relatedTools: [dpi-checker, screen-print-color-counter]
@@ -36,9 +37,7 @@ sources:
     url: "https://www.oktopress.com/guides/how-many-colors-screen-printing"
 ---
 
-**[Count my colors →](/dpi-checker?src=screen-printing-color-separation)** Free, no sign-up. It’s an estimate; your shop confirms the final ink count and separations on your proof.
-
-<!-- NEW TOOL SLOT: /screen-print-color-counter (planned; 404 today). Interim: the checker above. -->
+**[Count my colors →](/screen-print-color-counter?src=screen-printing-color-separation)** Free, no sign-up. It’s an estimate; your shop confirms the final ink count and separations on your proof.
 
 ## What is color separation for screen printing?
 

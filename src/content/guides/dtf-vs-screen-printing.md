@@ -30,9 +30,7 @@ sources:
     url: "https://www.oktopress.com/dpi-checker"
 ---
 
-**[Check my DTF file →](/dtf-checker?src=dtf-vs-screen-printing)** Free, no sign-up. For screen printing, use the [art checker](/dpi-checker?src=dtf-vs-screen-printing). Your shop confirms the method on the proof.
-
-<!-- NEW TOOL SLOT: /screen-print-color-counter (planned; 404 today). Interim: the art checker above. -->
+**[Check my DTF file →](/dtf-checker?src=dtf-vs-screen-printing)** Free, no sign-up. For screen printing, [count the colors and screens](/screen-print-color-counter?src=dtf-vs-screen-printing). Your shop confirms the method on the proof.
 
 ## Is DTF or screen printing better for my design?
 

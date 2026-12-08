@@ -4,7 +4,7 @@ tag: colors-and-screen-printing
 title: "How Many Colors Is My Design for Screen Printing?"
 summary: "Each ink is its own screen. Count the solid colors in your logo, expect a white underbase on dark shirts, and preview it with fewer inks for free."
 pubDate: 2026-11-27
-updatedDate: 2026-12-03
+updatedDate: 2026-12-08
 draft: false
 pillar: true
 startHereOrder: 2
@@ -45,9 +45,7 @@ sources:
     url: "https://www.printing.org/docs/default-source/default-document-library/journal/09-3-popular-garment-printing-techniques.pdf"
 ---
 
-**[Count my colors for free →](/dpi-checker?src=how-many-colors-screen-printing)** It's an estimate, and your shop confirms the final ink count on your proof.
-
-<!-- NEW TOOL SLOT: /screen-print-color-counter (planned; 404 today). Interim: the checker above. -->
+**[Count my colors for free →](/screen-print-color-counter?src=how-many-colors-screen-printing)** Pick the shirt color to see the screens, underbase included. It's an estimate, and your shop confirms the final ink count on your proof.
 
 ## How many colors is my logo for screen printing?
 
