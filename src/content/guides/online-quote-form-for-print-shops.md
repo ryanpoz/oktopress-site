@@ -107,6 +107,8 @@ Send the quote as a link and let the customer approve it by typing their name. O
 
 If the customer wants changes, they can ask for them instead of approving, and you send a revised quote link.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>
 
+For what an artwork proof should show and how to handle change requests and versions, see [art approval and proofs for print shops](/guides/art-approval-and-proofs-for-print-shops?src=online-quote-form-for-print-shops).
+
 ## How do you keep the form looking like your website?
 
 Style it with your own colors, font and corners from your dashboard.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> The form sits on your site with one line of code. On WordPress, install the OKtoPress plugin and use the `[oktopress]` shortcode or the block. Wix support is planned, not built.<sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>

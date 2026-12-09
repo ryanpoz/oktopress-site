@@ -32,7 +32,7 @@ sources:
     url: "https://www.oktopress.com/guides/dtf-gang-sheets"
   - text: "OKtoPress, \"DTF Shirt Size Chart: Transfer Sizes\" (about 3.5 in left chest, 11 to 12 in adult full front; no price quoted) (live; reopened 2026-12-08)"
     url: "https://www.oktopress.com/guides/dtf-transfer-sizes"
-  - text: "OKtoPress, \"Free DTF Artwork Checker\" (compares with 13, 16, 22 and 24.5 in film widths that suppliers list; 22 in is the most common in its sources; usable print area can be smaller than the film) (live; reopened 2026-12-08)"
+  - text: "OKtoPress, \"Free DTF Artwork Checker\" (compares with film widths that suppliers list, such as 13, 16, 22 and 24.5 in; 22 in is the most common in its sources; usable print area can be smaller than the film) (live; reopened 2026-12-08)"
     url: "https://www.oktopress.com/dtf-checker"
   - text: "DTF Ghost, \"DTF Transfer Pricing Guide\" (DTF transfers by size $0.03 per sq in; gang sheets from $9.80; 22 × 12 in $9.80, 22 × 24 in $11.60; \"USD list prices captured November 10, 2026\") (read 2026-12-08)"
     url: "https://dtfghost.com/pages/dtf-transfer-pricing"
@@ -89,7 +89,7 @@ A gang sheet is one length of film with many designs on it, printed together and
 
 Two things move that number. The first is how full the sheet is, because unused film still costs the same. The second is how the designs sit across the width.
 
-A Roland DGA application specialist says the width of a gang sheet is typically the printer's maximum media width, and the length is up to the user. The same article prefers a 0.5 in gap between designs, and notes that some print-for-you services specify 0.25 to 0.5 in. <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> The free [DTF checker](/dtf-checker?src=dtf-pricing) compares a design with 13, 16, 22 and 24.5 in film widths that suppliers list, and 22 in is the most common in its sources. Usable print area can be a little smaller than the film, so ask your supplier before you lay out a sheet. <sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>
+A Roland DGA application specialist says the width of a gang sheet is typically the printer's maximum media width, and the length is up to the user. The same article prefers a 0.5 in gap between designs, and notes that some print-for-you services specify 0.25 to 0.5 in. <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> The free [DTF checker](/dtf-checker?src=dtf-pricing) compares a design with film widths that suppliers list, such as 13, 16, 22 and 24.5 in, and 22 in is the most common in its sources. Usable print area can be a little smaller than the film, so ask your supplier before you lay out a sheet. <sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>
 
 To see how many designs fit across, use this arithmetic: designs across = the whole number of (sheet width + gap) ÷ (design width + gap). On a 22 in sheet with 0.5 in gaps, 3.5 in logos fit 5 across ((22 + 0.5) ÷ 4 = 5.6), but two 11 in designs do not fit across ((22 + 0.5) ÷ 11.5 = 1.96), because two 11 in designs and a gap need 22.5 in.
 

@@ -19,7 +19,7 @@ faqs:
   - q: "How many pixels do I need for a 12-inch print?"
     a: "3,600 pixels across (12 × 300). At 150 DPI it's 1,800 pixels, and the print will look softer up close."
   - q: "Can I change a 72 DPI image to 300 DPI?"
-    a: "You can change the setting, but it won't add detail. What matters is how many pixels you have across the print width. If the file is too small, find a bigger original or a vector file."
+    a: "You can change the setting, but it won't add detail. What matters is how many pixels you have across the print width. If the file is too small, find a bigger original or a vector file. For what changes when you do, see <a href=\"/guides/change-72-dpi-to-300-dpi?src=dpi-for-shirt-printing\">Can you change a 72 DPI image to 300 DPI?</a>"
   - q: "Will a phone photo work on a full-front print?"
     a: "Often, yes, if it's the original full-size photo. Divide its pixel width by 12: if you get 300 or more, it's enough for a 12 inch print. If the photo was copied, sent or downloaded from somewhere, check the file you actually have, since a copy can be smaller than the original."
   - q: "How big can I print my image at 300 DPI?"
@@ -151,6 +151,8 @@ Find a bigger original or a vector version, because changing the DPI setting won
 3. **Ask your shop.** Some shops can redraw or clean up a small logo. Ask what it costs before you order.
 
 Images made for screens often look fine there but print small, because a sharp print needs far more pixels per inch than a screen shows. An image that fills a screen may only have enough pixels for a small print.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>
+
+For more on each fix, see [Can you change a 72 DPI image to 300 DPI?](/guides/change-72-dpi-to-300-dpi?src=dpi-for-shirt-printing) and [How to vectorize a logo for printing](/guides/how-to-vectorize-a-logo?src=dpi-for-shirt-printing).
 
 ## How do I check my file?
 

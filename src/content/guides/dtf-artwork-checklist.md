@@ -15,11 +15,11 @@ faqs:
   - q: "What file is best for DTF?"
     a: "A PNG with a transparent background, at 300 DPI at the transfer size, or a vector file (SVG, or a PDF of shapes and outlined text). A JPG usually cannot store transparency, so a background box can transfer with the design."
   - q: "Why is there a white outline around my DTF design?"
-    a: "Usually because the file has a solid background, or semi-transparent edges, instead of a clean transparent background. DTF prints white ink and adhesive under every visible pixel, so that background or halo transfers too. Export a PNG with fully opaque art and full transparency around it."
+    a: "Usually because the file has a solid background, leftover pixels or semi-transparent edges instead of a clean transparent background. For the causes, how to check and how to fix it, see <a href=\"#why-does-my-dtf-transfer-have-a-white-box-around-it\">Why does my DTF transfer have a white box around it?</a> above."
   - q: "What size should my DTF transfer be?"
     a: "The same size as the print it becomes on the shirt. A left-chest transfer is usually about 3.5 inches wide; an adult full-front is about 11 to 12 inches. See DTF transfer sizes for shirts, and check the file at 300 DPI at that size."
   - q: "Does the checker check DTF files?"
-    a: "Yes. Pick DTF and type the transfer width. The free checker looks for soft shadows and glows, lines thinner than 0.5 mm at your print size, CMYK color mode, and a missing transparent background. Your shop confirms the file on the proof."
+    a: "Yes. Use the free <a href=\"/dtf-checker?src=dtf-artwork-checklist\">DTF artwork checker</a>: upload the file and type the transfer width. It checks the transparent background, soft edges such as shadows and glows, resolution at print size, gang sheet fit and thin lines. Your shop confirms the file on the proof."
   - q: "Can I use a colour gradient in a DTF file?"
     a: "Yes, if the gradient stays fully opaque — for example one solid color blending into another. Avoid a fade out to transparency, or a soft shadow or glow. Those semi-transparent pixels can pick up white ink and adhesive."
 sources:
@@ -30,6 +30,12 @@ sources:
     url: "https://www.w3.org/TR/png-3/"
   - text: "OKtoPress live /dpi-checker (pick DTF: flags soft shadows and glows / semi-transparent areas, lines thinner than 0.5 mm at print size, CMYK color mode, and a missing transparent background; green at 300 DPI or more) and the live shirt DPI guide (300 DPI at print size; pixels = width × 300): https://www.oktopress.com/dpi-checker and. Reopened 2026-12-03."
     url: "https://www.oktopress.com/guides/dpi-for-shirt-printing"
+  - text: "Punch Transfers, \"How to Prepare Artwork for DTF Printing: File Types, Resolution, and DPI\", October 25, 2026 (a white box means the file's background wasn't transparent, so the printer treated it as part of the design: remove the background and re-export as a PNG with transparency turned on; background removal tools often leave faint pixels at the edges or loose specks that print too, so zoom in to 200% or more and clean up edges; open your PNG on a dark background to see whether the background is transparent; a white area in the file prints white ink, and if you wanted the shirt to show through that area needs to be transparent; Photoshop and Illustrator export steps; JPG has no transparency) (read 2026-12-08)"
+    url: "https://punchtransfers.com/blogs/tips-tricks/how-to-prepare-artwork-for-dtf-printing"
+  - text: "Wellington House, \"Artwork Guidelines for DTF\" (\"Backgrounds In Artwork Will Be Printed\": any backgrounds included in the artwork file will print, even if they are just to represent the substrate color; if you do not want a solid background printed, save the file in a format that allows transparencies, .PDF or .PNG; JPG and JPEG files have solid backgrounds) (read 2026-12-08)"
+    url: "https://www.housedtf.com/resources/artwork-guidelines.html"
+  - text: "OKtoPress, \"Free DTF Artwork Checker\" (Transparent background check: whether the file has an alpha channel and how much of it is transparent; every opaque pixel prints; pass: at least 1% of the file is transparent; warning: the outer edge is solid, so there may be a box; fail: no alpha channel or the background is opaque; a JPG fails the background check; the checker cannot measure the background of an SVG or PDF) (live; reopened 2026-12-08)"
+    url: "https://www.oktopress.com/dtf-checker"
 ---
 
 **[Check my DTF file →](/dtf-checker?src=dtf-artwork-checklist)** Upload your file and type the transfer width to test the background, soft edges, resolution, gang sheet fit and thin lines. Free, no sign-up. It's an estimate, and your shop confirms on the proof.
@@ -54,7 +60,21 @@ A white box prints when the file has a solid background instead of transparency.
 
 DTF prints white ink and adhesive under every visible pixel, so a white or colored background transfers too. Export a PNG with a transparent background. PNG files can store transparency as an alpha channel. A JPG usually cannot, so a JPG of a logo on a white canvas will bring that box with it.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
 
+**What else can cause a white box?** A few file problems look like a background even when the designer thought it was gone: <sup class="cite"><a href="#source-5" aria-label="Source 5">5</a>, <a href="#source-6" aria-label="Source 6">6</a></sup>
+
+- **A background that was only there to show the shirt color.** Wellington House says any background included in the artwork file will print, "even if they are just to represent the substrate color". If you don't want a solid background printed, save the file as a PNG or PDF, which can hold transparency. <sup class="cite"><a href="#source-6" aria-label="Source 6">6</a></sup>
+- **Leftover pixels after background removal.** Background removal tools often leave faint pixels at the edges or loose specks around the design, and those print too. <sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
+- **White parts of the design that should show the shirt.** A white area in the file prints white ink. If you wanted the shirt to show through, that area needs to be transparent instead. <sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
+
 All visible parts of the design should be fully opaque, and everything that should not print should be fully transparent — not a pale gray, and not a background you hoped would disappear.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
+
+**How can I check for a white box before I order?** You can check two ways.
+
+By eye: open your PNG on a dark background. If you see a white or colored box around the design, the background isn't transparent yet. To look for leftover specks, zoom in to 200% or more and clean up the edges before you export. <sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
+
+With the free [DTF artwork checker](/dtf-checker?src=dtf-artwork-checklist): upload the file and type the print width. Its "Transparent background" check looks at whether the file has an alpha (transparency) channel and how much of it is transparent, because every opaque pixel prints. It gives a pass when at least 1% of the file is transparent, a warning when the outer edge is solid ("there may be a box"), and a fail when there is no alpha channel or the background is opaque. A JPG fails the background check, because it cannot hold transparency. The checker cannot measure the background of an SVG or PDF, so export a transparent PNG at print size to have it measured. <sup class="cite"><a href="#source-7" aria-label="Source 7">7</a></sup>
+
+**How do I fix a white box?** Remove the background and export the file again as a PNG with transparency turned on. <sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup> One guide gives the steps for common tools: in Photoshop, delete or hide the background layer and export as PNG with Transparency checked; in Illustrator, export as PNG and set the background to Transparent. If your file is a JPG, it cannot hold transparency, so convert it to a transparent PNG first. <sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
 
 
 ## Why do soft shadows and glows print badly on DTF?
