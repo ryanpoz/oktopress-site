@@ -44,7 +44,7 @@ You need 300 DPI at the transfer size, which is the size of the print it becomes
 
 That is the same rule as other shirt prints, and it's where the OKtoPress checker turns green. A 12 inch full-front transfer needs 3,600 pixels across (12 × 300). A 3.5 inch left-chest transfer needs 1,050 pixels. A vector file (SVG, or a PDF of shapes and outlined text) does not need a DPI, because it scales to the transfer size.<sup class="cite"><a href="#source-4" aria-label="Source 4">4</a></sup>
 
-For typical widths by placement, see [DTF transfer sizes for shirts](/guides/dtf-transfer-sizes?src=dtf-artwork-checklist). If you don't know the final width yet, plan the file for the largest size you might want.
+For typical widths by placement, see [DTF transfer sizes for shirts](/guides/dtf-transfer-sizes?src=dtf-artwork-checklist) or the [T-shirt print size chart](/guides/t-shirt-print-size-chart?src=dtf-artwork-checklist). If you don't know the final width yet, plan the file for the largest size you might want.
 
 In direct-to-film printing, the design is typically printed, mirrored, in CMYK on a PET film, then given a white-ink backing and an adhesive powder, and heat-pressed onto the garment. The carrier film is peeled after the press. So the file has to be right at the size that ends up on the shirt.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>
 

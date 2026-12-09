@@ -114,6 +114,8 @@ The last column is the biggest typical width times 300, so a file that size cove
 
 Width is only half of placement. The two supplier systems do not measure from the same point, so both are shown in the table rather than combined into one offset. For the left-chest comparison in more detail, see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dpi-for-shirt-printing). For back and sleeve, see [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dpi-for-shirt-printing).<sup class="cite"><a href="#source-8" aria-label="Source 8">8</a>, <a href="#source-10" aria-label="Source 10">10</a>, <a href="#source-11" aria-label="Source 11">11</a></sup> For every placement in one chart, with youth and 2XL+ ranges and a picker that shows the pixels each print needs, use the [shirt print size and placement chart](/t-shirt-print-size-guide?src=dpi-for-shirt-printing).
 
+For more detail by garment and placement, see the [T-shirt print size chart](/guides/t-shirt-print-size-chart?src=dpi-for-shirt-printing), [full-front print size and placement](/guides/full-front-print-size-and-placement?src=dpi-for-shirt-printing), [hoodie print size and placement](/guides/hoodie-print-size-and-placement?src=dpi-for-shirt-printing) and [hat and cap logo size and placement](/guides/hat-and-cap-logo-size-and-placement?src=dpi-for-shirt-printing).
+
 If you don't know the width yet, plan for the biggest size you might want. A file that's sharp at 12 inches is also sharp at 4 inches. It doesn't work the other way round.<sup class="cite"><a href="#source-5" aria-label="Source 5">5</a></sup>
 
 > **Run a print shop? Put this size chart and the art checker on your own website.** → [Start free](/for-shops?src=dpi-for-shirt-printing)

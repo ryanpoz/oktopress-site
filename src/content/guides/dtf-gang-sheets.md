@@ -56,7 +56,7 @@ For typical shirt transfer sizes to plan those designs, see [DTF transfer sizes 
 
 Divide the cost of the printed sheet by the number of designs you actually cut from it.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>
 
-If a sheet costs *S* and you cut *N* usable transfers from it, the cost per design is *S* ÷ *N*. In the Roland 16 × 18 example above, *N* is 10, so each design's share is one tenth of whatever that shop charges for the sheet. Designs that take more of the sheet still count as one “design” in a simple split; some shops instead price by the area each design occupies. Ask which method they use.
+If a sheet costs *S* and you cut *N* usable transfers from it, the cost per design is *S* ÷ *N*. In the Roland 16 × 18 example above, *N* is 10, so each design's share is one tenth of whatever that shop charges for the sheet. Designs that take more of the sheet still count as one “design” in a simple split; some shops instead price by the area each design occupies. Ask which method they use. For per-square-inch, per-design and gang sheet pricing side by side, see [DTF pricing](/guides/dtf-pricing?src=dtf-gang-sheets).
 
 This page does not quote a sheet price or a per-design rate. No sourced, dated transfer-sheet price list was used. Roland's article also gives sample retail prices for finished jerseys and hats, and links to a marketing chart of estimated costs and profit; those figures are not transfer-sheet rates, so they are not repeated here.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>
 

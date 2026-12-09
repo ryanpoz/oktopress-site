@@ -51,7 +51,7 @@ It's often 10 to 14 inches wide, with a published maximum imprint area of 12 × 
 | Sleeve (left or right) | Imprint area 3.5 × 3.5 in | Not listed | Stahls' <sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup> |
 | Long sleeve | Up to 2.5 in wide × 14 in long | Stops about 3.5 in above the cuff | ScreenPrinting.com, 2026 <sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> |
 
-To compare back, sleeve, front and nape prints side by side, by shirt size, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=back-and-sleeve-print-sizes).
+To compare back, sleeve, front and nape prints side by side, by shirt size, see the [shirt print size and placement chart](/t-shirt-print-size-guide?src=back-and-sleeve-print-sizes). See the full [T-shirt print size chart](/guides/t-shirt-print-size-chart?src=back-and-sleeve-print-sizes).
 
 ScreenPrinting.com's 2024 guide lists that 10 to 14 inch range (6 to 15 inches tall) and calls 12 inches wide a good rule of thumb for 13 × 19 inch film. Its 2026 guide lists a standard full-back size of 12 × 14 inches, and an oversized range up to 13 × 16 inches. Those are starting points; the length you can print also depends on the shop's equipment and the shirt.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
 

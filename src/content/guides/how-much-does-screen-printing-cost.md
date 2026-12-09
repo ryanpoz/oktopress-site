@@ -39,7 +39,7 @@ The sourced drivers on this page are the number of inks (each one is a screen an
 
 In printing generally, cost and complexity go up as you add more spot colors — more inks, more films or plates, and more runs per finished print. In garment screen printing, that shows up as more screens to make and more colors to print.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a></sup>
 
-This page does not list other fees, because no sourced, dated rate card was opened. Print locations (for example a chest print plus a back print) can mean more setups; that is something to ask your shop, not a figure published here.
+This page does not list other fees, because no sourced, dated rate card was opened. Print locations (for example a chest print plus a back print) can mean more setups; that is something to ask your shop, not a figure published here. For what that screen charge covers and how to work it out, see [screen print setup fees](/guides/screen-printing-setup-fees?src=how-much-does-screen-printing-cost).
 
 ## How does color count change the price?
 

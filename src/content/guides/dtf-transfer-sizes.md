@@ -59,7 +59,7 @@ For published size ranges by placement and shirt size, with youth and 2XL+, see 
 | Full back | 10 to 14 in<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> (12 in max area also listed<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>) | 4,200 px (14 in) |
 | Sleeve | 1 to 4 in<sup class="cite"><a href="#source-3" aria-label="Source 3">3</a></sup> (3.5 in area also listed<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a></sup>) | 1,200 px (4 in) |
 
-The last column is the biggest typical width times 300, so a file that size covers the whole range. Sizes still vary by shop, shirt size and design. For left-chest position see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dtf-transfer-sizes); for back and sleeve, [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dtf-transfer-sizes). The full chart lives on [What DPI do you need for a shirt print?](/guides/dpi-for-shirt-printing?src=dtf-transfer-sizes).
+The last column is the biggest typical width times 300, so a file that size covers the whole range. Sizes still vary by shop, shirt size and design. For left-chest position see [Left-chest logo size and placement](/guides/left-chest-logo-size?src=dtf-transfer-sizes); for back and sleeve, [Back and sleeve print sizes](/guides/back-and-sleeve-print-sizes?src=dtf-transfer-sizes). See the full [T-shirt print size chart](/guides/t-shirt-print-size-chart?src=dtf-transfer-sizes) for front, back, sleeve and youth sizes. The full chart lives on [What DPI do you need for a shirt print?](/guides/dpi-for-shirt-printing?src=dtf-transfer-sizes).
 
 
 ## How many pixels does a DTF transfer need at that size?
