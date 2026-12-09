@@ -1,8 +1,8 @@
 ---
 type: article
 tag: placement
-title: "Back and Sleeve Print Size Chart"
-summary: "A typical full-back print is 10 to 14 inches wide; a typical sleeve print is 1 to 4 inches. Starting positions from supplier guides."
+title: "Back and Sleeve Print Size and Logo Dimensions"
+summary: "Sleeve logo dimensions (typically 1 to 4 inches) and full-back print sizes (10 to 14 inches wide), from published supplier screen printing placement guidelines."
 pubDate: 2026-12-02
 updatedDate: 2026-12-08
 draft: false
@@ -66,7 +66,7 @@ A 2026 equipment guide places a full-back print 3 to 4 inches down from the coll
 
 ## How big should a sleeve print be?
 
-Typical published widths are 1 to 4 inches, and a 3.5 × 3.5 inch sleeve imprint area is also listed. ScreenPrinting.com's 2024 guide also says to keep sleeve prints no wider than 3 inches so they don't exceed the platen. Its 2026 guide lists a standard short-sleeve size of 2.5 × 1 inches, and a vertical long-sleeve size up to 2.5 inches wide by 14 inches long.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
+Sleeve logo dimensions are typically 1 to 4 inches, and a 3.5 × 3.5 inch sleeve imprint area is also listed. ScreenPrinting.com's 2024 guide also says to keep sleeve prints no wider than 3 inches so they don't exceed the platen. Its 2026 guide lists a standard short-sleeve size of 2.5 × 1 inches, and a vertical long-sleeve size up to 2.5 inches wide by 14 inches long.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a>, <a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
 
 Stahls' also publishes a larger *sweatshirt* sleeve size (adult 2 × 11.5 inches). That figure is for sweatshirts, not for a short-sleeve T-shirt, so it isn't used as a T-shirt size here.<sup class="cite"><a href="#source-1" aria-label="Source 1">1</a></sup>
 

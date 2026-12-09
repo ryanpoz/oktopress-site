@@ -1,8 +1,8 @@
 ---
 type: article
 tag: dtf
-title: "DTF Transfer Size Chart for Shirts"
-summary: "A DTF transfer is the size of the print it becomes. Typical shirt widths by placement, and the pixels you need at 300 DPI."
+title: "DTF Shirt Size Chart: Transfer Sizes"
+summary: "DTF shirt size chart: typical DTF transfer sizes for left chest, full front, full back and sleeve, plus the pixels you need at 300 DPI."
 pubDate: 2026-11-18
 updatedDate: 2026-12-08
 draft: false
@@ -44,7 +44,7 @@ In direct-to-film printing, the design is printed on a film — typically mirror
 
 You still have to pick that width. Use the placement as the starting point, then confirm with your shop. A file that's sharp at a larger size is also sharp when it's printed smaller; it doesn't work the other way round.
 
-## Which transfer size fits each shirt placement?
+## DTF transfer size chart by shirt placement
 
 Use the same typical widths as other shirt prints, from published supplier placement guides.<sup class="cite"><a href="#source-2" aria-label="Source 2">2</a>, <a href="#source-3" aria-label="Source 3">3</a></sup>
 
