@@ -1,15 +1,82 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base title="Privacy" description="How OKtoPress handles your uploads and waitlist email.">
-<div class="wrap narrow"><h1>Privacy</h1>
-<p>Plain and short:</p>
+<Base title="Privacy" description="How OKtoPress handles personal information from print shops, their customers and visitors.">
+<div class="wrap narrow">
+<h1>Privacy</h1>
+<p>Last updated: December 10, 2026</p>
+<p>OKtoPress is based in Nelson, British Columbia, Canada. For any privacy question or request, email <a href="mailto:ryan@oktopress.com">ryan@oktopress.com</a>.</p>
+
+<h2>Who this note covers</h2>
+<p>This note covers three kinds of people:</p>
 <ul>
-<li><strong>Uploads:</strong> art you upload to the checker is used only to make your report.</li>
-<li><strong>Waitlist:</strong> if you join the waitlist, we store the email and any optional details you type (shop name, website, country, platform) so we can contact you about launch. Ask us and we'll delete it.</li>
-<li><strong>Counts, not people:</strong> we count checks and embed loads per shop. We don't store IP addresses, user agents or tracking cookies ourselves.</li>
-<li>We don't sell your data.</li>
-<li><strong>Site analytics:</strong> we use Vercel Web Analytics to count aggregate page views (it does not use cookies), and Google Analytics 4 on this site and the OKtoPress app to see how those pages are used. Google Analytics sets first-party cookies and may process your IP address. We do not load Google Analytics on the quote form shops embed for their customers.</li>
+<li><strong>Print shops</strong> that have an OKtoPress account and use the dashboard.</li>
+<li><strong>Customers of those shops</strong>, who use a shop's quote form on the shop's website (added with our embed code or the OKtoPress WordPress plugin), or who get a quote, proof or estimate from a shop through OKtoPress.</li>
+<li><strong>Visitors</strong> to oktopress.com and to our free tools.</li>
 </ul>
-<p class="muted">OKtoPress is made in Nelson, BC, Canada. This notice is from the OKtoPress team.</p></div>
+
+<h2>Shops and their customers' details</h2>
+<p>When a shop's customer uses the shop's quote form, what they enter (their contact details, job details and artwork) goes from their browser to the OKtoPress service. The WordPress plugin only places the form on the shop's site. It does not save customer details or files in the shop's WordPress database.</p>
+<p>The shop decides how it uses its customers' details, and is responsible for them. OKtoPress stores and processes that information for the shop, so the shop can check the art, reply, send quotes and proofs, and keep a record of each job. We do not sell it, and we do not use it for our own marketing. If you are a shop's customer and want to see, correct or delete your details, contact the shop. You can also email us, and we will pass your request to the shop or help with it.</p>
+
+<h2>Artwork uploads and checks</h2>
+<ul>
+<li>Uploaded artwork goes to OKtoPress's private file storage (Vercel Blob, run by Vercel Inc.), never to the website you found it on. It is used only to produce your report.</li>
+<li>For the shop whose checker you used, we keep a short record of each check (time, file name, resolution, colour count and pass/warn/fail) so the shop can see its checks.</li>
+</ul>
+
+<h2>Abuse protection</h2>
+<p>To rate-limit uploads and sign-ups, the app stores a keyed hash of your IP address (the key changes every day, so it can't be linked across days) with a request count. The IP address itself is never stored, and these counters are deleted within 2 days.</p>
+
+<h2>Requests, estimates, quotes and approvals</h2>
+<ul>
+<li>If you choose to send your report to a shop, we pass your email, optional name and note, and the report summary to that shop, and store them so the shop can follow up. If you tick the follow-up box, we record that consent and when you gave it. The box is never ticked for you.</li>
+<li>If the shop offers instant estimates and you ask for one, we pass your name, email, optional phone and note, the job details you chose (garment, quantity, print locations, colours, print method) and the art check result to that shop, show you a rough price range, and email the shop an alert. The shop uses this to reply about your job; it is not a final quote. The follow-up box works the same way and is never ticked for you. The shop is responsible for how it uses your details after that.</li>
+<li>When a shop sends you a quote or proof through OKtoPress, we store the quote, the proof file and your name and email, and email you the link. We also record when the quote link is opened, so the shop knows you have seen it.</li>
+<li>If you approve a quote online, we keep an approval record for the shop: the name you typed, the date and time, your IP address and browser details, and a copy of the quote and proof you approved. The app does not change or remove these records.</li>
+</ul>
+
+<h2>Shop accounts</h2>
+<ul>
+<li>We store the shop name, email, website domains and a one-way hash of the password (never the password itself). Email confirmation and password reset links are stored only as a hash and expire (reset links after 30 minutes). Failed sign-in attempts are counted against a keyed hash of the email for up to two days to stop password guessing.</li>
+<li>Shops that sign in to their dashboard get one sign-in cookie, plus a small "signed in" flag (no personal data) so oktopress.com can show "Go to dashboard". The checker itself sets no cookies.</li>
+<li>If a shop signs up for a paid plan, payment is handled by Stripe. Stripe collects the card details; OKtoPress does not store card numbers.</li>
+</ul>
+
+<h2>Waitlist</h2>
+<p>If you join the waitlist, we store the email, shop name, website, country and platform you give us, only to contact you about the product. Ask us to delete it any time.</p>
+
+<h2>Cookies and analytics</h2>
+<ul>
+<li>The quote form shops host for their customers does not load Google Analytics and sets no cookies. Our own usage counts (checks, embed loads and sign-ups per shop ID and host website) do not store IP addresses, user agents or personal IDs.</li>
+<li>We use Vercel Web Analytics to count aggregate page views on OKtoPress pages (it does not use cookies). We also use Google Analytics 4 on the marketing site and the OKtoPress app (the free checker, sign-up, log-in and dashboard), but not on the shop-hosted quote form. Google Analytics sets first-party cookies and may process your IP address.</li>
+<li>If a shop picks certain fonts in its form's look and feel, the form loads that font from Google Fonts, and Google receives the visitor's IP address as part of that request.</li>
+</ul>
+
+<h2>Service providers</h2>
+<p>We use these providers to run OKtoPress:</p>
+<ul>
+<li><strong>Vercel</strong> hosts the website and app, and stores uploaded artwork and proof files in Vercel Blob.</li>
+<li><strong>Neon</strong> hosts the Postgres database that holds accounts, requests, quotes and records.</li>
+<li><strong>Resend</strong> sends our emails, such as account emails, new-request alerts, and quotes sent to a shop's customers.</li>
+<li><strong>Stripe</strong> handles payments for paid plans.</li>
+<li><strong>Google</strong> provides Google Analytics 4, and Google Fonts on some shop forms.</li>
+<li><strong>ImprovMX</strong> forwards email sent to our contact address.</li>
+</ul>
+<p>Some of these providers may store or process information outside Canada, including in the United States.</p>
+<p>We don't sell your data.</p>
+
+<h2>Your choices and requests</h2>
+<p>You can ask us to see, correct or delete personal information we hold about you by emailing <a href="mailto:ryan@oktopress.com">ryan@oktopress.com</a>. If you are a shop's customer, the shop is responsible for your details, and we will pass your request to the shop or help with it.</p>
+<p>If you have a privacy concern, please contact us first. You can also contact:</p>
+<ul>
+<li>the <a href="https://www.priv.gc.ca">Office of the Privacy Commissioner of Canada</a>, or</li>
+<li>the <a href="https://www.oipc.bc.ca">Office of the Information and Privacy Commissioner for British Columbia</a>.</li>
+</ul>
+
+<h2>Reports and estimates</h2>
+<p>Reports are estimates; the shop confirms on proof.</p>
+
+<p>See also our <a href="/terms">terms of use</a>.</p>
+</div>
 </Base>

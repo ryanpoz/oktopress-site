@@ -42,7 +42,7 @@ const cur = (p: string) => (path === p || path.startsWith(p + '/')) ? 'page' : u
 </div>) : <Nav />}
 <main><slot /></main>
 <footer class="foot w"><div class="fl"><a class="logo" href="/"><img src="/brand/okp-icon-mono.svg" alt="" width="24" height="24">OKtoPress</a><p>Software for small print shops. Built in Nelson, BC.</p></div>
-  <nav class="flinks" aria-label="Footer"><a href="/pricing">Pricing</a><a href="/tools-and-guides">Tools &amp; guides</a><a href="/for-shops">Install</a><a href={SITE.login}>Log in</a><a href="/rss.xml">RSS</a><a href="/privacy">Privacy</a></nav>
+  <nav class="flinks" aria-label="Footer"><a href="/pricing">Pricing</a><a href="/tools-and-guides">Tools &amp; guides</a><a href="/for-shops">Install</a><a href={SITE.login}>Log in</a><a href="/rss.xml">RSS</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
 </footer>
 <script is:inline>
 /* Pass ?src= through to iframes and internal links that opt in */
